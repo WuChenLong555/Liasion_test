@@ -1,0 +1,1750 @@
+{
+  "SI1006.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SI1006.wav",
+    "original_text": "Quince seed gum is the main ingredient in wave-setting lotions.",
+    "original_phones": "k w ɪ n s s iː d ɡ ʌ m ɪ z ð ə m eɪ n ɪ ŋ ɡ ɹ iː d iə n t ɪ n w eɪ v s ɛ ɾ ɪ ŋ l oʊ ʃ ə n z",
+    "decoded_text": "k w ɪ n t s s iː d ɡ ʌ m ɪ z ð ə m eɪ n ɪ n ɡ ɹ iː d ə n t ɪ n w eɪ v s ɛ ɾ ɪ ŋ l oʊ ʃ ə n z",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 41,
+      "substitution": 2,
+      "deletion": 0,
+      "insertion": 1
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 79,
+          "pos2": 83,
+          "from": "ŋ",
+          "to": "n",
+          "text":"标准音素错误,就是/ɪnˈɡriː.di.ənt/"
+        },
+        {
+          "pos1": 99,
+          "pos2": 103,
+          "from": "iə",
+          "to": "ə"
+        }
+      ],
+      "deletions": [],
+      "insertions": [
+        {
+          "pos2": 19,
+          "phone": "t"
+        }
+      ]
+    },
+    "lengths": {
+      "standard_phones_len": 43,
+      "decoded_phones_len": 44
+    },
+    "accuracy": 0.9534883720930233,
+    "cost_per_phone": 0.09642365197998376
+  },
+  "SI1292.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SI1292.wav",
+    "original_text": "Our aim must be to learn as much as we teach.",
+    "original_phones": "aʊ ɚ ɹ eɪ m m ʌ s t b iː t ə l ɜː n æ z m ʌ tʃ æ z w iː t iː tʃ",
+    "decoded_text": "ɑːɹ ɹ eɪ m ʌ s t b iː t ə l ɜː n æ z m ʌ tʃ æ z w iː t iː tʃ",
+    "IS_LINKING": true,
+    "counts": {
+      "match": 25,
+      "substitution": 1,
+      "deletion": 2,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 3,
+          "pos2": 3,
+          "from": "aʊ",
+          "to": "ɑːɹ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 7,
+          "phone": "ɚ"
+        },
+        {
+          "pos1": 23,
+          "phone": "m"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 28,
+      "decoded_phones_len": 26
+    },
+    "accuracy": 0.8928571428571429,
+    "cost_per_phone": 0.15152288168283162
+  },
+  "SI1367.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SI1367.wav",
+    "original_text": "The battery median grade-equivalent was used in data analysis in this study.",
+    "original_phones": "ð ə b æ ɾ ɚ ɹ i m iː d iː ə n ɡ ɹ eɪ d ɪ k w ɪ v ə l ə n t w ʌ z j uː z d ɪ n d eɪ ɾ ə ɐ n æ l ə s ɪ s ɪ n ð ɪ s s t ʌ d i",
+    "decoded_text": "ð ə b æ ɾ ɚ ɹ i m iː ɾ ə n ɡ ɹ eɪ ɾ ᵻ k w ɪ v l ə n t w ʌ z j uː z d ɪ n d æ ɾ ɚ ɐ n æ l ə s ɪ s ɪ n ð ɪ s t ʌ ɾ i",
+    "IS_LINKING": true,
+    "counts": {
+      "match": 50,
+      "substitution": 6,
+      "deletion": 3,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 43,
+          "pos2": 43,
+          "from": "d",
+          "to": "ɾ"
+        },
+        {
+          "pos1": 71,
+          "pos2": 67,
+          "from": "d",
+          "to": "ɾ"
+        },
+        {
+          "pos1": 75,
+          "pos2": 71,
+          "from": "ɪ",
+          "to": "ᵻ"
+        },
+        {
+          "pos1": 155,
+          "pos2": 147,
+          "from": "eɪ",
+          "to": "æ"
+        },
+        {
+          "pos1": 163,
+          "pos2": 155,
+          "from": "ə",
+          "to": "ɚ"
+        },
+        {
+          "pos1": 231,
+          "pos2": 219,
+          "from": "d",
+          "to": "ɾ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 47,
+          "phone": "iː"
+        },
+        {
+          "pos1": 95,
+          "phone": "ə"
+        },
+        {
+          "pos1": 219,
+          "phone": "s"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 59,
+      "decoded_phones_len": 56
+    },
+    "accuracy": 0.847457627118644,
+    "cost_per_phone": 0.21572749256538742
+  },
+  "SI1831.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SI1831.wav",
+    "original_text": "Behind him, his mates stirred without waking.",
+    "original_phones": "b ᵻ h aɪ n d h ɪ m h ɪ z m eɪ t s s t ɜː d w ɪ ð aʊ t w eɪ k ɪ ŋ",
+    "decoded_text": "b ɪ h aɪ n d h ɪ m h ɪ z m eɪ t s t ɜː d w ɪ ð aʊ t w eɪ k ɪ ŋ",
+    "IS_LINKING": true,
+    "counts": {
+      "match": 28,
+      "substitution": 1,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 7,
+          "pos2": 7,
+          "from": "ᵻ",
+          "to": "ɪ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 67,
+          "phone": "s"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 30,
+      "decoded_phones_len": 29
+    },
+    "accuracy": 0.9333333333333333,
+    "cost_per_phone": 0.09428090415820635
+  },
+  "SI1922.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SI1922.wav",
+    "original_text": "Or maybe you just don't feel like a cigar?",
+    "original_phones": "ɔːɹ m eɪ b iː j uː dʒ ʌ s t d oʊ n t f iː l l aɪ k ɐ s ᵻ ɡ ɑːɹ",
+    "decoded_text": "ɔːɹ m eɪ b i j uː dʒ ʌ s d oʊ n t f iː l aɪ k ɐ s ɪ ɡ ɑːɹ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 22,
+      "substitution": 2,
+      "deletion": 2,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 19,
+          "pos2": 19,
+          "from": "iː",
+          "to": "i"
+        },
+        {
+          "pos1": 95,
+          "pos2": 87,
+          "from": "ᵻ",
+          "to": "ɪ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 43,
+          "phone": "t",
+          "text":"爆破音省略"
+        },
+        {
+          "pos1": 75,
+          "phone": "l"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 26,
+      "decoded_phones_len": 24
+    },
+    "accuracy": 0.8461538461538461,
+    "cost_per_phone": 0.21757131728816848
+  },
+  "SI2138.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SI2138.wav",
+    "original_text": "Why should this suddenly assail her?",
+    "original_phones": "w aɪ ʃ ʊ d ð ɪ s s ʌ d ə n l i ɐ s eɪ l h ɜː",
+    "decoded_text": "w aɪ ʃ ʊ d ð ɪ s s ʌ d ə n l i ɐ s eɪ l h ɚ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 20,
+      "substitution": 1,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 83,
+          "pos2": 83,
+          "from": "ɜː",
+          "to": "ɚ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 21,
+      "decoded_phones_len": 21
+    },
+    "accuracy": 0.9523809523809523,
+    "cost_per_phone": 0.06734350297014739
+  },
+  "SI2195.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SI2195.wav",
+    "original_text": "\"Virus infection nothing!\", she'd scream at him.",
+    "original_phones": "v aɪ ɹ ə s ɪ n f ɛ k ʃ ə n n ʌ θ ɪ ŋ ʃ iː d s k ɹ iː m æ t h ɪ m",
+    "decoded_text": "v aɪ ɹ ə s ɪ n f ɛ k ʃ ə n n ʌ θ ɪ ŋ ʃ iː d s k ɹ iː m æ ɾ h ɪ m",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 30,
+      "substitution": 1,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 111,
+          "pos2": 111,
+          "from": "t",
+          "to": "ɾ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 31,
+      "decoded_phones_len": 31
+    },
+    "accuracy": 0.967741935483871,
+    "cost_per_phone": 0.04561979233461597
+  },
+  "SI2229.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SI2229.wav",
+    "original_text": "How's your sunburn now?",
+    "original_phones": "h aʊ z j ʊɹ s ʌ n b ɜː n n aʊ",
+    "decoded_text": "h aʊ z j ɔːɹ s ʌ n b ɜː n n aʊ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 12,
+      "substitution": 1,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 19,
+          "pos2": 19,
+          "from": "ʊɹ",
+          "to": "ɔːɹ",
+          "text":"your的音标,有弱化的,直接读j er,发ʊɹ的时候,听起来像ɔːɹ,也有人这么教瑞秋英语,"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 13,
+      "decoded_phones_len": 13
+    },
+    "accuracy": 0.9230769230769231,
+    "cost_per_phone": 0.10878565864408424
+  },
+  "SI2277.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SI2277.wav",
+    "original_text": "Another stock vaudeville gag ran: mother is home sick in bed with the doctor.",
+    "original_phones": "ɐ n ʌ ð ɚ s t ɑː k v ɔː d v ɪ l ɡ æ ɡ ɹ æ n m ʌ ð ɚ ɹ ɪ z h oʊ m s ɪ k ɪ n b ɛ d w ɪ ð ð ə d ɑː k t ɚ",
+    "decoded_text": "ɐ n ʌ ð ɚ s t ɑː k v ɑː d v ɪ l ɡ æ ɡ ɹ æ n m ʌ ð ɚ ɹ ɪ z h oʊ m s ɪ k ɪ n b ɛ d w ɪ ð ə d ɑː k t ɚ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 47,
+      "substitution": 1,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 43,
+          "pos2": 43,
+          "from": "ɔː",
+          "to": "ɑː"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 171,
+          "phone": "ð"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 49,
+      "decoded_phones_len": 48
+    },
+    "accuracy": 0.9591836734693877,
+    "cost_per_phone": 0.05772300254584062
+  },
+  "SI2283.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SI2283.wav",
+    "original_text": "In news items a man is less often shot in the body or head than in the suburbs.",
+    "original_phones": "ɪ n n uː z aɪ ɾ ə m z ɐ m æ n ɪ z l ɛ s ɔ f ə n ʃ ɑː t ɪ n ð ə b ɑː d i ɔːɹ h ɛ d ð ɐ n ɪ n ð ə s ʌ b ɜː b z",
+    "decoded_text": "ɪ n n uː z aɪ ɾ ə m z ɐ m æ n ɪ z l ɛ s ɑː f ə n ʃ ɑː ɾ ɪ n ð ə b ɑː d i ɔːɹ ɹ h ɛ d ð æ n ɪ n ð ə s ʌ b ɚ b z",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 47,
+      "substitution": 4,
+      "deletion": 0,
+      "insertion": 1
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 79,
+          "pos2": 79,
+          "from": "ɔ",
+          "to": "ɑː"
+        },
+        {
+          "pos1": 103,
+          "pos2": 103,
+          "from": "t",
+          "to": "ɾ"
+        },
+        {
+          "pos1": 159,
+          "pos2": 163,
+          "from": "ɐ",
+          "to": "æ"
+        },
+        {
+          "pos1": 195,
+          "pos2": 199,
+          "from": "ɜː",
+          "to": "ɚ"
+        }
+      ],
+      "deletions": [],
+      "insertions": [
+        {
+          "pos2": 143,
+          "phone": "ɹ"
+        }
+      ]
+    },
+    "lengths": {
+      "standard_phones_len": 51,
+      "decoded_phones_len": 52
+    },
+    "accuracy": 0.9215686274509803,
+    "cost_per_phone": 0.1359820733051053
+  },
+  "SI655.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SI655.wav",
+    "original_text": "Yet the spirit which lives in community is not identical with the community.",
+    "original_phones": "j ɛ t ð ə s p ɪ ɹ ɪ t w ɪ tʃ l ɪ v z ɪ n k ə m j uː n ᵻ ɾ i ɪ z n ɑː t aɪ d ɛ n t ɪ k əl w ɪ ð ð ə k ə m j uː n ᵻ ɾ i",
+    "decoded_text": "j ɛ t ð ə s p ɪ ɹ ɪ t w ɪ tʃ l ɪ v z ɪ n k ə m j uː n ɪ ɾ i ɪ z n ɑː ɾ aɪ d ɛ n ɪ k əl w ɪ ð ð ə k ə m j uː n ɪ ɾ i",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 52,
+      "substitution": 3,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 107,
+          "pos2": 107,
+          "from": "ᵻ",
+          "to": "ɪ"
+        },
+        {
+          "pos1": 135,
+          "pos2": 135,
+          "from": "t",
+          "to": "ɾ"
+        },
+        {
+          "pos1": 215,
+          "pos2": 211,
+          "from": "ᵻ",
+          "to": "ɪ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 155,
+          "phone": "t"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 56,
+      "decoded_phones_len": 55
+    },
+    "accuracy": 0.9285714285714286,
+    "cost_per_phone": 0.10101525445522108
+  },
+  "SI663.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SI663.wav",
+    "original_text": "Satellites, sputniks, rockets, balloons; what next?",
+    "original_phones": "s æ ɾ ə l aɪ t s s p ʌ t n ɪ k s ɹ ɑː k ɪ t s b ə l uː n z w ʌ t n ɛ k s t",
+    "decoded_text": "s æ ɾ ᵻ l aɪ t s b ʌ t n ɪ k s ɹ ɑː k ɪ t s b ə l uː n z w ʌ t n ɛ k s t",
+    "IS_LINKING": true,
+    "counts": {
+      "match": 33,
+      "substitution": 2,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 15,
+          "pos2": 15,
+          "from": "ə",
+          "to": "ᵻ"
+        },
+        {
+          "pos1": 35,
+          "pos2": 35,
+          "from": "s",
+          "to": "b",
+          "text":"检测算法错误,当连续两个发生删除和替换的时候会有问题"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 39,
+          "phone": "p"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 36,
+      "decoded_phones_len": 35
+    },
+    "accuracy": 0.9166666666666666,
+    "cost_per_phone": 0.11785113019775793
+  },
+  "SI697.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SI697.wav",
+    "original_text": "But from the start they had two important ingredients: sincerity and realism.",
+    "original_phones": "b ʌ t f ɹ ʌ m ð ə s t ɑːɹ t ð eɪ h æ d t uː ɪ m p ɔːɹ t ə n t ɪ ŋ ɡ ɹ iː d iə n t s s ɪ n s ɛ ɹ ᵻ ɾ i æ n d ɹ iː ə l ɪ z ə m",
+    "decoded_text": "b ʌ t f ɹ ʌ m ð ə s t ɑːɹ t ð eɪ h æ d t uː ɪ m p ɔːɹ t ə n ɪ ŋ ɡ ɹ eɪ d ɪ ə n t s ɪ n s ɛ ɹ ɪ ɾ i æ n d ɹ iː əl l ɪ z ə m",
+    "IS_LINKING": true,
+    "counts": {
+      "match": 52,
+      "substitution": 4,
+      "deletion": 2,
+      "insertion": 1
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 131,
+          "pos2": 127,
+          "from": "iː",
+          "to": "eɪ"
+        },
+        {
+          "pos1": 139,
+          "pos2": 135,
+          "from": "iə",
+          "to": "ɪ"
+        },
+        {
+          "pos1": 179,
+          "pos2": 175,
+          "from": "ᵻ",
+          "to": "ɪ"
+        },
+        {
+          "pos1": 211,
+          "pos2": 207,
+          "from": "ə",
+          "to": "əl"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 111,
+          "phone": "t"
+        },
+        {
+          "pos1": 155,
+          "phone": "s"
+        }
+      ],
+      "insertions": [
+        {
+          "pos2": 139,
+          "phone": "ə"
+        }
+      ]
+    },
+    "lengths": {
+      "standard_phones_len": 58,
+      "decoded_phones_len": 57
+    },
+    "accuracy": 0.896551724137931,
+    "cost_per_phone": 0.17068094718295979
+  },
+  "SI916.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SI916.wav",
+    "original_text": "Some make beautiful chairs, cabinets, chests, doll houses, etc..",
+    "original_phones": "s ʌ m m eɪ k b j uː ɾ i f əl tʃ ɛɹ z k æ b ᵻ n ə t s tʃ ɛ s t s d ɑː l h aʊ z ᵻ z ɛ t s ɛ t ɹ ə",
+    "decoded_text": "s ʌ m m eɪ k b j uː ɾ ɪ f əl tʃ eɪ z k æ b ə n ə t s tʃ ɛ s d ɑː l h aʊ z ᵻ z ɛ t s ɛ t ɹ ə",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 39,
+      "substitution": 3,
+      "deletion": 2,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 43,
+          "pos2": 43,
+          "from": "i",
+          "to": "ɪ"
+        },
+        {
+          "pos1": 59,
+          "pos2": 59,
+          "from": "ɛɹ",
+          "to": "eɪ"
+        },
+        {
+          "pos1": 79,
+          "pos2": 79,
+          "from": "ᵻ",
+          "to": "ə"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 111,
+          "phone": "t"
+        },
+        {
+          "pos1": 115,
+          "phone": "s",
+          "text":"s后加ts可以省略"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 44,
+      "decoded_phones_len": 42
+    },
+    "accuracy": 0.8863636363636364,
+    "cost_per_phone": 0.16070608663330627
+  },
+  "SI963.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SI963.wav",
+    "original_text": "However, this inaugural feast did its sponsors no good whatever.",
+    "original_phones": "h aʊ ɛ v ɚ ð ɪ s ɪ n ɔː ɡ j ʊɹ ɹ əl f iː s t d ɪ d ɪ t s s p ɑː n s ɚ z n oʊ ɡ ʊ d w ʌ t ɛ v ɚ",
+    "decoded_text": "h aʊ ɛ v ɚ ð ɪ s ɪ n ɑː ɡ ɚ ɹ əl f iː s t d ɪ d ɪ t s p ɑː n s ɚ z n oʊ ɡ ʊ d w ʌ ɾ ɛ v ɚ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 39,
+      "substitution": 3,
+      "deletion": 2,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 43,
+          "pos2": 43,
+          "from": "ɔː",
+          "to": "ɑː"
+        },
+        {
+          "pos1": 51,
+          "pos2": 51,
+          "from": "j",
+          "to": "ɚ"
+        },
+        {
+          "pos1": 163,
+          "pos2": 155,
+          "from": "t",
+          "to": "ɾ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 55,
+          "phone": "ʊɹ"
+        },
+        {
+          "pos1": 107,
+          "phone": "s"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 44,
+      "decoded_phones_len": 42
+    },
+    "accuracy": 0.8863636363636364,
+    "cost_per_phone": 0.16070608663330627
+  },
+  "SI976.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SI976.wav",
+    "original_text": "Now a distinguished old man called on nine divinities to come and join us.",
+    "original_phones": "n aʊ ɐ d ɪ s t ɪ ŋ ɡ w ɪ ʃ t oʊ l d m æ n k ɔː l d ɔ n n aɪ n d ᵻ v ɪ n ᵻ ɾ i z t ə k ʌ m æ n d dʒ ɔɪ n ʌ s",
+    "decoded_text": "n aʊ ɐ d ɪ s t ɪ ŋ ɡ w ɪ ʃ t oʊ l d m æ n k ɑː l d ɑː n n aɪ n d ᵻ v ɪ n ɪ ɾ i z t ə k ʌ m æ n d dʒ oɪ n ɐ s",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 46,
+      "substitution": 5,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 87,
+          "pos2": 87,
+          "from": "ɔː",
+          "to": "ɑː"
+        },
+        {
+          "pos1": 99,
+          "pos2": 99,
+          "from": "ɔ",
+          "to": "ɑː"
+        },
+        {
+          "pos1": 139,
+          "pos2": 139,
+          "from": "ᵻ",
+          "to": "ɪ"
+        },
+        {
+          "pos1": 191,
+          "pos2": 191,
+          "from": "ɔɪ",
+          "to": "oɪ"
+        },
+        {
+          "pos1": 199,
+          "pos2": 199,
+          "from": "ʌ",
+          "to": "ɐ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 51,
+      "decoded_phones_len": 51
+    },
+    "accuracy": 0.9019607843137255,
+    "cost_per_phone": 0.1386483884679505
+  },
+  "SX123.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SX123.wav",
+    "original_text": "A screwdriver is made from vodka and orange juice.",
+    "original_phones": "ɐ s k ɹ uː d ɹ aɪ v ɚ ɹ ɪ z m eɪ d f ɹ ʌ m v ɑː d k ə æ n d ɔ ɹ ɪ n dʒ dʒ uː s",
+    "decoded_text": "ɐ s k ɹ uː d aɪ v ɚ ɹ ɪ z m eɪ d f ɹ ʌ m v ɑː d k ɪ n ɔːɹ ɪ n dʒ dʒ uː s",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 30,
+      "substitution": 2,
+      "deletion": 4,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 99,
+          "pos2": 95,
+          "from": "ə",
+          "to": "ɪ"
+        },
+        {
+          "pos1": 111,
+          "pos2": 103,
+          "from": "d",
+          "to": "ɔːɹ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 27,
+          "phone": "ɹ"
+        },
+        {
+          "pos1": 103,
+          "phone": "æ"
+        },
+        {
+          "pos1": 115,
+          "phone": "ɔ"
+        },
+        {
+          "pos1": 119,
+          "phone": "ɹ"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 36,
+      "decoded_phones_len": 32
+    },
+    "accuracy": 0.8333333333333334,
+    "cost_per_phone": 0.23570226039551587
+  },
+  "SX125.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SX125.wav",
+    "original_text": "Westchester is a county in New York.",
+    "original_phones": "w ɛ s t tʃ ɛ s t ɚ ɹ ɪ z ɐ k aʊ n t i ɪ n n uː j ɔːɹ k",
+    "decoded_text": "w ɛ s t tʃ ɛ s t ɚ ɹ ɪ z ɐ k aʊ n t i ɪ n n uː j oːɹ k",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 24,
+      "substitution": 1,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 95,
+          "pos2": 95,
+          "from": "ɔːɹ",
+          "to": "oːɹ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 25,
+      "decoded_phones_len": 25
+    },
+    "accuracy": 0.96,
+    "cost_per_phone": 0.0565685424949238
+  },
+  "SX151.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SX151.wav",
+    "original_text": "The previous speaker presented ambiguous results.",
+    "original_phones": "ð ə p ɹ iː v iə s s p iː k ɚ p ɹ ɪ z ɛ n t ᵻ d æ m b ɪ ɡ j uː ə s ɹ ɪ z ʌ l t s",
+    "decoded_text": "ð ə p ɹ iː v i ə s p iː k ɚ p ɹ ᵻ z ɛ n t ᵻ d æ m b ɪ ɡ j uː ə s ɹ ᵻ z ʌ l t s",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 34,
+      "substitution": 4,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 27,
+          "pos2": 27,
+          "from": "iə",
+          "to": "i"
+        },
+        {
+          "pos1": 31,
+          "pos2": 31,
+          "from": "s",
+          "to": "ə"
+        },
+        {
+          "pos1": 63,
+          "pos2": 63,
+          "from": "ɪ",
+          "to": "ᵻ"
+        },
+        {
+          "pos1": 131,
+          "pos2": 131,
+          "from": "ɪ",
+          "to": "ᵻ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 38,
+      "decoded_phones_len": 38
+    },
+    "accuracy": 0.8947368421052632,
+    "cost_per_phone": 0.1488645855129574
+  },
+  "SX154.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SX154.wav",
+    "original_text": "Orange juice tastes funny after toothpaste.",
+    "original_phones": "ɔ ɹ ɪ n dʒ dʒ uː s t eɪ s t s f ʌ n i æ f t ɚ t uː θ p eɪ s t",
+    "decoded_text": "ɔː n dʒ dʒ uː s t eɪ s t f ʌ n i æ f t ɚ t uː θ p eɪ s t",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 24,
+      "substitution": 1,
+      "deletion": 3,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 3,
+          "pos2": 3,
+          "from": "ɔ",
+          "to": "ɔː"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 7,
+          "phone": "ɹ"
+        },
+        {
+          "pos1": 11,
+          "phone": "ɪ",
+          "text": "读者发音问题"
+
+        },
+        {
+          "pos1": 51,
+          "phone": "s"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 28,
+      "decoded_phones_len": 25
+    },
+    "accuracy": 0.8571428571428571,
+    "cost_per_phone": 0.20203050891044216
+  },
+  "SX17.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SX17.wav",
+    "original_text": "Carl lives in a lively home.",
+    "original_phones": "k ɑːɹ l l aɪ v z ɪ n ɐ l aɪ v l i h oʊ m",
+    "decoded_text": "k ɑːɹ əl l ɪ v z ɪ n ɐ l aɪ v l i h oʊ m",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 16,
+      "substitution": 2,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 11,
+          "pos2": 11,
+          "from": "l",
+          "to": "əl"
+        },
+        {
+          "pos1": 19,
+          "pos2": 19,
+          "from": "aɪ",
+          "to": "ɪ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 18,
+      "decoded_phones_len": 18
+    },
+    "accuracy": 0.8888888888888888,
+    "cost_per_phone": 0.15713484026367724
+  },
+  "SX170.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SX170.wav",
+    "original_text": "The Mayan neoclassic scholar disappeared while surveying ancient ruins.",
+    "original_phones": "ð ə m aɪə n n iː oʊ k l æ s ɪ k s k ɑː l ɚ d ɪ s ɐ p ɪɹ d w aɪ l s ɚ v eɪ ɪ ŋ eɪ n tʃ ə n t ɹ uː ɪ n z",
+    "decoded_text": "ð ə m aɪ ə n iː oʊ k l æ s ɪ k s k ɑː l ɚ d ɪ s ə p ɪɹ d w aɪ l s ɜː v eɪ ɪ ŋ eɪ n tʃ ə n t ɹ uː ɪ n z",
+    "IS_LINKING": true,
+    "counts": {
+      "match": 44,
+      "substitution": 2,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 95,
+          "pos2": 91,
+          "from": "ɐ",
+          "to": "ə"
+        },
+        {
+          "pos1": 127,
+          "pos2": 123,
+          "from": "ɚ",
+          "to": "ɜː"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 27,
+          "phone": "n"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 47,
+      "decoded_phones_len": 46
+    },
+    "accuracy": 0.9361702127659575,
+    "cost_per_phone": 0.09026895078977204
+  },
+  "SX195.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SX195.wav",
+    "original_text": "Would you allow acts of violence?",
+    "original_phones": "w ʊ d j uː ɐ l aʊ æ k t s ʌ v v aɪə l ə n s",
+    "decoded_text": "w ʊ d j uː ɐ l aʊ æ k t s ʌ v v aɪ l ə n s",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 20,
+      "substitution": 0,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [],
+      "deletions": [
+        {
+          "pos1": 67,
+          "phone": "ə"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 21,
+      "decoded_phones_len": 20
+    },
+    "accuracy": 0.9523809523809523,
+    "cost_per_phone": 0.06734350297014739
+  },
+  "SX238.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SX238.wav",
+    "original_text": "A doctor was in the ambulance with the patient.",
+    "original_phones": "ɐ d ɑː k t ɚ w ʌ z ɪ n ð ɪ æ m b j ʊ l ə n s w ɪ ð ð ə p eɪ ʃ ə n t",
+    "decoded_text": "ɐ d ɑː k t ɚ w ʌ z ɪ n ð ɪ æ m b j uː l ə n s w ɪ ð ð ə p eɪ ʃ ə n t",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 32,
+      "substitution": 1,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 71,
+          "pos2": 71,
+          "from": "ʊ",
+          "to": "uː"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 33,
+      "decoded_phones_len": 33
+    },
+    "accuracy": 0.9696969696969697,
+    "cost_per_phone": 0.04285495643554834
+  },
+  "SX246.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SX246.wav",
+    "original_text": "How ancient is this subway escalator?",
+    "original_phones": "h aʊ eɪ n tʃ ə n t ɪ z ð ɪ s s ʌ b w eɪ ɛ s k ɐ l eɪ ɾ ɚ",
+    "decoded_text": "h aʊ eɪ n tʃ ə n t ɪ z ð ɪ s s ʌ b w eɪ ɛ s k ə l eɪ ɾ ɚ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 25,
+      "substitution": 1,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 87,
+          "pos2": 87,
+          "from": "ɐ",
+          "to": "ə"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 26,
+      "decoded_phones_len": 26
+    },
+    "accuracy": 0.9615384615384616,
+    "cost_per_phone": 0.05439282932204212
+  },
+  "SX249.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SX249.wav",
+    "original_text": "I ate every oyster on Nora's plate.",
+    "original_phones": "aɪ eɪ t ɛ v ɹ i ɔɪ s t ɚ ɹ ɔ n n ɔː ɹ ə z p l eɪ t",
+    "decoded_text": "aɪ eɪ t ɛ v ɹ i oːɹ s t ɚ ɑː n n oːɹ ɹ ə z p l eɪ t",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 19,
+      "substitution": 3,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 31,
+          "pos2": 31,
+          "from": "ɔɪ",
+          "to": "oːɹ"
+        },
+        {
+          "pos1": 47,
+          "pos2": 47,
+          "from": "ɹ",
+          "to": "ɑː"
+        },
+        {
+          "pos1": 63,
+          "pos2": 59,
+          "from": "ɔː",
+          "to": "oːɹ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 51,
+          "phone": "ɔ"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 23,
+      "decoded_phones_len": 22
+    },
+    "accuracy": 0.8260869565217391,
+    "cost_per_phone": 0.2459501847605383
+  },
+  "SX272.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SX272.wav",
+    "original_text": "Allow each child to have an ice pop.",
+    "original_phones": "ɐ l aʊ iː tʃ tʃ aɪ l d t ə h æ v ɐ n aɪ s p ɑː p",
+    "decoded_text": "ɐ l aʊ iː tʃ tʃ aɪ l d d ə h æ v ɐ n aɪ s p ɑː p",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 20,
+      "substitution": 1,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 39,
+          "pos2": 39,
+          "from": "t",
+          "to": "d"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 21,
+      "decoded_phones_len": 21
+    },
+    "accuracy": 0.9523809523809523,
+    "cost_per_phone": 0.06734350297014739
+  },
+  "SX335.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SX335.wav",
+    "original_text": "Gus saw pine trees and redwoods on his walk through Sequoia National Forest.",
+    "original_phones": "ɡ ʌ s s ɔː p aɪ n t ɹ iː z æ n d ɹ ɛ d w ʊ d z ɔ n h ɪ z w ɔː k θ ɹ uː s ɛ k w ɔɪ ə n æ ʃ ə n əl f ɔː ɹ ɪ s t",
+    "decoded_text": "ɡ ʌ s s ɑː p aɪ n t ɹ iː z æ n d ɹ ɛ d w ʊ d z ɔ n h ɪ z w ɑː k θ ɹ uː s ə k w aɪ ɐ n æ ʃ ə n əl f ɔːɹ ɹ ɪ s t",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 45,
+      "substitution": 6,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 19,
+          "pos2": 19,
+          "from": "ɔː",
+          "to": "ɑː"
+        },
+        {
+          "pos1": 115,
+          "pos2": 115,
+          "from": "ɔː",
+          "to": "ɑː"
+        },
+        {
+          "pos1": 139,
+          "pos2": 139,
+          "from": "ɛ",
+          "to": "ə"
+        },
+        {
+          "pos1": 151,
+          "pos2": 151,
+          "from": "ɔɪ",
+          "to": "aɪ",
+          "text":"模型问题"
+        },
+        {
+          "pos1": 155,
+          "pos2": 155,
+          "from": "ə",
+          "to": "ɐ"
+        },
+        {
+          "pos1": 187,
+          "pos2": 187,
+          "from": "ɔː",
+          "to": "ɔːɹ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 51,
+      "decoded_phones_len": 51
+    },
+    "accuracy": 0.8823529411764706,
+    "cost_per_phone": 0.1663780661615406
+  },
+  "SX337.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SX337.wav",
+    "original_text": "Bob bandaged both wounds with the skill of a doctor.",
+    "original_phones": "b ɑː b b æ n d ɪ dʒ d b oʊ θ w uː n d z w ɪ ð ð ə s k ɪ l ə v ə d ɑː k t ɚ",
+    "decoded_text": "p ɑː b æ n d ɪ dʒ b oʊ θ w uː n d z w ɪ ð ə s k ɪ l ʌ v ɐ d ɑː k t ɚ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 29,
+      "substitution": 3,
+      "deletion": 3,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 3,
+          "pos2": 3,
+          "from": "b",
+          "to": "p"
+        },
+        {
+          "pos1": 111,
+          "pos2": 99,
+          "from": "ə",
+          "to": "ʌ"
+        },
+        {
+          "pos1": 119,
+          "pos2": 107,
+          "from": "ə",
+          "to": "ɐ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 15,
+          "phone": "b"
+        },
+        {
+          "pos1": 39,
+          "phone": "d"
+        },
+        {
+          "pos1": 87,
+          "phone": "ð"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 35,
+      "decoded_phones_len": 32
+    },
+    "accuracy": 0.8285714285714286,
+    "cost_per_phone": 0.2424366106925306
+  },
+  "SX359.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SX359.wav",
+    "original_text": "The system may break down soon, so save your files frequently.",
+    "original_phones": "ð ə s ɪ s t ə m m eɪ b ɹ eɪ k d aʊ n s uː n s oʊ s eɪ v j ʊɹ f aɪ l z f ɹ iː k w ə n t l i",
+    "decoded_text": "ð ə s ɪ s t ə m eɪ b ɹ eɪ k d aʊ n s uː n s oʊ s eɪ v j ɚ f aɪ l z f ɹ iː k w ə n t l i",
+    "IS_LINKING": true,
+    "counts": {
+      "match": 39,
+      "substitution": 1,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 107,
+          "pos2": 103,
+          "from": "ʊɹ",
+          "to": "ɚ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 35,
+          "phone": "m"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 41,
+      "decoded_phones_len": 40
+    },
+    "accuracy": 0.9512195121951219,
+    "cost_per_phone": 0.06898602743283391
+  },
+  "SX360.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SX360.wav",
+    "original_text": "I assume moisture will damage this ship's hull.",
+    "original_phones": "aɪ ɐ s uː m m ɔɪ s tʃ ɚ w ɪ l d æ m ɪ dʒ ð ɪ s ʃ ɪ p s h ʌ l",
+    "decoded_text": "aɪ ɐ s uː m m oɪ s t ɚ w ɪ l d æ m ɪ dʒ ð ɪ ʃ ʃ ɪ p s h oʊ l",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 24,
+      "substitution": 4,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 27,
+          "pos2": 27,
+          "from": "ɔɪ",
+          "to": "oɪ"
+        },
+        {
+          "pos1": 35,
+          "pos2": 35,
+          "from": "tʃ",
+          "to": "t"
+        },
+        {
+          "pos1": 83,
+          "pos2": 83,
+          "from": "s",
+          "to": "ʃ"
+        },
+        {
+          "pos1": 107,
+          "pos2": 107,
+          "from": "ʌ",
+          "to": "oʊ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 28,
+      "decoded_phones_len": 28
+    },
+    "accuracy": 0.8571428571428571,
+    "cost_per_phone": 0.20203050891044216
+  },
+  "SX361.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SX361.wav",
+    "original_text": "The speech symposium might begin Monday.",
+    "original_phones": "ð ə s p iː tʃ s ɪ m p oʊ s iə m m aɪ t b ɪ ɡ ɪ n m ʌ n d eɪ",
+    "decoded_text": "ð ə s p iː tʃ s ɪ m p oʊ z ɪ ə m m aɪ t b ɪ ɡ ɪ n m ʌ n d eɪ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 25,
+      "substitution": 2,
+      "deletion": 0,
+      "insertion": 1
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 47,
+          "pos2": 47,
+          "from": "s",
+          "to": "z"
+        },
+        {
+          "pos1": 51,
+          "pos2": 51,
+          "from": "iə",
+          "to": "ɪ"
+        }
+      ],
+      "deletions": [],
+      "insertions": [
+        {
+          "pos2": 55,
+          "phone": "ə"
+        }
+      ]
+    },
+    "lengths": {
+      "standard_phones_len": 27,
+      "decoded_phones_len": 28
+    },
+    "accuracy": 0.9259259259259259,
+    "cost_per_phone": 0.15152288168283162
+  },
+  "SX381.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SX381.wav",
+    "original_text": "We welcome many new students each year.",
+    "original_phones": "w iː w ɛ l k ʌ m m ɛ n i n uː s t uː d ə n t s iː tʃ j ɪɹ",
+    "decoded_text": "w iː w ɛ l k ə m m ɛ n i n uː s t uː d ə n t s iː tʃ j ɪɹ ɹ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 25,
+      "substitution": 1,
+      "deletion": 0,
+      "insertion": 1
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 27,
+          "pos2": 27,
+          "from": "ʌ",
+          "to": "ə"
+        }
+      ],
+      "deletions": [],
+      "insertions": [
+        {
+          "pos2": 107,
+          "phone": "ɹ"
+        }
+      ]
+    },
+    "lengths": {
+      "standard_phones_len": 26,
+      "decoded_phones_len": 27
+    },
+    "accuracy": 0.9615384615384616,
+    "cost_per_phone": 0.10475656017578483
+  },
+  "SX384.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SX384.wav",
+    "original_text": "Please shorten this skirt for Joyce.",
+    "original_phones": "p l iː z ʃ ɔːɹ ʔ n̩ ð ɪ s s k ɜː t f ɔːɹ dʒ ɔɪ s",
+    "decoded_text": "p l eɪ ʃ ɔːɹ t ə n d ɐ s k ɑːɹ t f ɜː dʒ oːɹ s",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 10,
+      "substitution": 9,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 11,
+          "pos2": 11,
+          "from": "iː",
+          "to": "eɪ"
+        },
+        {
+          "pos1": 27,
+          "pos2": 23,
+          "from": "ʔ",
+          "to": "t"
+        },
+        {
+          "pos1": 31,
+          "pos2": 27,
+          "from": "n̩",
+          "to": "ə"
+        },
+        {
+          "pos1": 35,
+          "pos2": 31,
+          "from": "ð",
+          "to": "n"
+        },
+        {
+          "pos1": 39,
+          "pos2": 35,
+          "from": "ɪ",
+          "to": "d"
+        },
+        {
+          "pos1": 43,
+          "pos2": 39,
+          "from": "s",
+          "to": "ɐ"
+        },
+        {
+          "pos1": 55,
+          "pos2": 51,
+          "from": "ɜː",
+          "to": "ɑːɹ"
+        },
+        {
+          "pos1": 67,
+          "pos2": 63,
+          "from": "ɔːɹ",
+          "to": "ɜː"
+        },
+        {
+          "pos1": 75,
+          "pos2": 71,
+          "from": "ɔɪ",
+          "to": "oːɹ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 15,
+          "phone": "z"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 20,
+      "decoded_phones_len": 19
+    },
+    "accuracy": 0.5,
+    "cost_per_phone": 0.7071067811865477
+  },
+  "SX386.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SX386.wav",
+    "original_text": "Which church do the Smiths worship in?",
+    "original_phones": "w ɪ tʃ tʃ ɜː tʃ d uː ð ə s m ɪ θ s w ɜː ʃ ɪ p ɪ n",
+    "decoded_text": "w ɪ tʃ tʃ ɜː tʃ d uː ð ə s m ɪ θ s w ɜː ʃ ɪ p ɪ n",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 22,
+      "substitution": 0,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 22,
+      "decoded_phones_len": 22
+    },
+    "accuracy": 1.0,
+    "cost_per_phone": 0.0
+  },
+  "SX391.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SX391.wav",
+    "original_text": "They all like long hot showers.",
+    "original_phones": "ð eɪ ɔː l l aɪ k l ɔ ŋ h ɑː t ʃ aʊ ɚ z",
+    "decoded_text": "ð eɪ ɑː l aɪ k l ɑː ŋ h ɑː t ʃ aʊ ɚ z",
+    "IS_LINKING": true,
+    "counts": {
+      "match": 14,
+      "substitution": 2,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 11,
+          "pos2": 11,
+          "from": "ɔː",
+          "to": "ɑː"
+        },
+        {
+          "pos1": 35,
+          "pos2": 31,
+          "from": "ɔ",
+          "to": "ɑː"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 19,
+          "phone": "l"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 17,
+      "decoded_phones_len": 16
+    },
+    "accuracy": 0.8235294117647058,
+    "cost_per_phone": 0.2495670992423109
+  },
+  "SX392.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SX392.wav",
+    "original_text": "A young mouse scampered across the field and disappeared.",
+    "original_phones": "ɐ j ʌ ŋ m aʊ s s k æ m p ɚ d ə k ɹ ɑː s ð ə f iː l d æ n d d ɪ s ɐ p ɪɹ d",
+    "decoded_text": "ɐ j ʌ ŋ m aʊ s s k æ m p ɚ d ɐ k ɹ ɑː s ð ə f iː l d æ n d ɪ s ə p ɪ d",
+    "IS_LINKING": true,
+    "counts": {
+      "match": 31,
+      "substitution": 3,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 59,
+          "pos2": 59,
+          "from": "ə",
+          "to": "ɐ"
+        },
+        {
+          "pos1": 127,
+          "pos2": 123,
+          "from": "ɐ",
+          "to": "ə"
+        },
+        {
+          "pos1": 135,
+          "pos2": 131,
+          "from": "ɪɹ",
+          "to": "ɪ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 115,
+          "phone": "d"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 35,
+      "decoded_phones_len": 34
+    },
+    "accuracy": 0.8857142857142857,
+    "cost_per_phone": 0.16162440712835374
+  },
+  "SX426.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SX426.wav",
+    "original_text": "A moth zig-zagged along the path through Otto's garden.",
+    "original_phones": "ɐ m ɑː θ z ɪ ɡ z æ ɡ d ɐ l ɔ ŋ ð ə p æ θ θ ɹ uː ɑː ɾ oʊ z ɡ ɑːɹ d ə n",
+    "decoded_text": "ɐ m ɑː θ z ɪ ɡ z æ ɡ d ə l ɔ ŋ ð ə p æ θ θ ɹ uː ɑː d oʊ z ɡ ɑːɹ d ə n",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 30,
+      "substitution": 2,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 47,
+          "pos2": 47,
+          "from": "ɐ",
+          "to": "ə"
+        },
+        {
+          "pos1": 99,
+          "pos2": 99,
+          "from": "ɾ",
+          "to": "d"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 32,
+      "decoded_phones_len": 32
+    },
+    "accuracy": 0.9375,
+    "cost_per_phone": 0.08838834764831845
+  },
+  "SX452.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SX452.wav",
+    "original_text": "In developing film, many toxic chemicals are used.",
+    "original_phones": "ɪ n d ɪ v ɛ l ə p ɪ ŋ f ɪ l m m ɛ n i t ɑː k s ɪ k k ɛ m ɪ k əl z ɑːɹ j uː z d",
+    "decoded_text": "ɪ n d ᵻ v ɛ l ə p ɪ ŋ f ɪ l m m ɛ n i t ɑː k s ɪ k ɛ m ɪ k əl z ɑːɹ j uː z d",
+    "IS_LINKING": true,
+    "counts": {
+      "match": 35,
+      "substitution": 1,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 15,
+          "pos2": 15,
+          "from": "ɪ",
+          "to": "ᵻ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 103,
+          "phone": "k"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 37,
+      "decoded_phones_len": 36
+    },
+    "accuracy": 0.9459459459459459,
+    "cost_per_phone": 0.07644397634449163
+  },
+  "SX90.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\SAME_CONSONANT\\SX90.wav",
+    "original_text": "The Thinker is a famous sculpture.",
+    "original_phones": "ð ə θ ɪ ŋ k ɚ ɹ ɪ z ɐ f eɪ m ə s s k ʌ l p tʃ ɚ",
+    "decoded_text": "ð ə θ ɪ ŋ k ɚ ɹ ɪ z ɐ f eɪ m ə s k ʌ l p tʃ ɚ",
+    "IS_LINKING": true,
+    "counts": {
+      "match": 22,
+      "substitution": 0,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [],
+      "deletions": [
+        {
+          "pos1": 67,
+          "phone": "s"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 23,
+      "decoded_phones_len": 22
+    },
+    "accuracy": 0.9565217391304348,
+    "cost_per_phone": 0.06148754619013457
+  }
+}

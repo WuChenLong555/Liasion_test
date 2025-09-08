@@ -1,0 +1,149 @@
+{
+  "EVERYONE-OUGHT": {
+    "is_liaison": false,
+    "full_info": "EVERYONE-OUGHT: n-ɔː (CONSONANT_VOWEL, 0.080s)",
+    "gap_duration": 0.08047904191616762,
+    "features": {
+      "during_ratio": 1.0,
+      "f0_slope": -0.6739009447290453,
+      "f0_delta_mean": -0.8560806668759398,
+      "f0_delta2_mean": -0.5792659055413623,
+      "energy_slope": 0.004876186572281379,
+      "energy_delta_mean": 0.005488498602062464,
+      "energy_delta2_mean": 0.004268298856914043,
+      "energy_delta_std": 0.0056392727419734,
+      "spectral_flux": 0.039935145527124405,
+      "zcr_mean": 0.11474609375,
+      "f1_target_deviation": 0.3170855779953462,
+      "f1_transition_velocity_mean": 0.14257734027925892,
+      "f1_transition_velocity_std": 0.19689052676252114,
+      "f1_transition_r2": 0.08421854505988458,
+      "f2_target_deviation": 0.4031097200269243,
+      "f2_transition_velocity_mean": 0.17274137594965064,
+      "f2_transition_velocity_std": 0.2562235159117787,
+      "f2_transition_r2": 0.13343257195551605,
+      "f3_target_deviation": 0.3507101564136316,
+      "f3_transition_velocity_mean": 0.2358243756429159,
+      "f3_transition_velocity_std": 0.3655041723296137,
+      "f3_transition_r2": 0.2671885768526093,
+      "f1_f2_transition_r2": 0.10882555850770032,
+      "gap_to_nonliaison_mean": 0.9999999999999998,
+      "gap": 0.10059880239520957
+    },
+    "phonemes": {
+      "word1_last": {
+        "token": "n",
+        "duration": 0.04023952095808392,
+        "score": 0.9278584718704224
+      },
+      "word2_first": {
+        "token": "ɔː",
+        "duration": 0.12071856287425153,
+        "score": 0.091825470328331
+      }
+    },
+    "file_info": {
+      "audio_file": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\CONSONANT_VOWEL\\014200342.wav",
+      "speaker": "CONSONANT_VOWEL",
+      "timestamp": "2025-05-19T05:56:47.407531"
+    }
+  },
+  "OUGHT-TO": {
+    "is_liaison": true,
+    "full_info": "OUGHT-TO: t-t (SAME_CONSONANT, 0.060s)",
+    "gap_duration": 0.060359281437125656,
+    "features": {
+      "during_ratio": 2.999999999999989,
+      "f0_slope": -1.1586347403579205,
+      "f0_delta_mean": -0.437543827717909,
+      "f0_delta2_mean": 0.4185991656508849,
+      "energy_slope": -0.0012938088870474245,
+      "energy_delta_mean": 0.0021013678051531315,
+      "energy_delta2_mean": 0.0016477114986628294,
+      "energy_delta_std": 0.0022144964896142483,
+      "spectral_flux": -0.021154066547751427,
+      "zcr_mean": 0.22230747767857142,
+      "f1_target_deviation": 0.3178126931272654,
+      "f1_transition_velocity_mean": 0.18693812651799802,
+      "f1_transition_velocity_std": 0.24921731147987294,
+      "f1_transition_r2": 0.10910714527395249,
+      "f2_target_deviation": 0.34380601825920165,
+      "f2_transition_velocity_mean": 0.13036486920440649,
+      "f2_transition_velocity_std": 0.16650565035129927,
+      "f2_transition_r2": 0.32584568938466907,
+      "f3_target_deviation": 0.30204414651849515,
+      "f3_transition_velocity_mean": 0.12861989346989505,
+      "f3_transition_velocity_std": 0.15367813594828347,
+      "f3_transition_r2": 0.45753298996211744,
+      "f1_f2_transition_r2": 0.21747641732931078,
+      "gap_to_nonliaison_mean": 0.9999999999999976,
+      "gap": 0.10059880239520935
+    },
+    "phonemes": {
+      "word1_last": {
+        "token": "t",
+        "duration": 0.060359281437125656,
+        "score": 0.02338348887860775
+      },
+      "word2_first": {
+        "token": "t",
+        "duration": 0.04023952095808392,
+        "score": 0.9367321729660034
+      }
+    },
+    "file_info": {
+      "audio_file": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\CONSONANT_VOWEL\\014200342.wav",
+      "speaker": "CONSONANT_VOWEL",
+      "timestamp": "2025-05-19T05:56:51.329287"
+    }
+  },
+  "HAVE-A": {
+    "is_liaison": false,
+    "full_info": "HAVE-A: v-ɐ (CONSONANT_VOWEL, 0.000s)",
+    "gap_duration": 0.0,
+    "features": {
+      "during_ratio": 1.9999999999999558,
+      "f0_slope": -0.7805079960107147,
+      "f0_delta_mean": -1.1167429685578032,
+      "f0_delta2_mean": -0.6954391845574781,
+      "energy_slope": -0.0006284551694989266,
+      "energy_delta_mean": 0.0019073544535785913,
+      "energy_delta2_mean": 0.0015894620446488261,
+      "energy_delta_std": 0.002077996963635087,
+      "spectral_flux": 0.0001948941935552284,
+      "zcr_mean": 0.0916748046875,
+      "f1_target_deviation": 0.35667290005546043,
+      "f1_transition_velocity_mean": 0.12496069404324264,
+      "f1_transition_velocity_std": 0.20882305381502658,
+      "f1_transition_r2": 0.332000807039579,
+      "f2_target_deviation": 0.3430127655988669,
+      "f2_transition_velocity_mean": 0.12146526277290529,
+      "f2_transition_velocity_std": 0.16808308257441187,
+      "f2_transition_r2": 0.6081022006900529,
+      "f3_target_deviation": 0.3195254584278704,
+      "f3_transition_velocity_mean": 0.0884924755812194,
+      "f3_transition_velocity_std": 0.1543610079520828,
+      "f3_transition_r2": 0.40363235575124545,
+      "f1_f2_transition_r2": 0.470051503864816,
+      "gap_to_nonliaison_mean": 0.19999999999999818,
+      "gap": 0.020119760479041737
+    },
+    "phonemes": {
+      "word1_last": {
+        "token": "v",
+        "duration": 0.040239520958083475,
+        "score": 0.9862316250801086
+      },
+      "word2_first": {
+        "token": "ɐ",
+        "duration": 0.04023952095808392,
+        "score": 0.9475364089012146
+      }
+    },
+    "file_info": {
+      "audio_file": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\CONSONANT_VOWEL\\014200342.wav",
+      "speaker": "CONSONANT_VOWEL",
+      "timestamp": "2025-05-19T05:57:01.388412"
+    }
+  }
+}

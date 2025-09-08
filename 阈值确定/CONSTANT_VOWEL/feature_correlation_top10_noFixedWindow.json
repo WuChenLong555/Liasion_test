@@ -1,0 +1,82 @@
+[
+  {
+    "feature": "mfcc_sma_de[10]_meanPeakDist",
+    "correlation": -0.75603,
+    "p_value": 1.92797e-05,
+    "t_stat": -4.788977,
+    "t_p_value": 0.000524746,
+    "explanation": ""
+  },
+  {
+    "feature": "audSpec_Rfilt_sma[14]_qregc3",
+    "correlation": -0.714193,
+    "p_value": 8.85971e-05,
+    "t_stat": -4.117061,
+    "t_p_value": 0.00207159,
+    "explanation": ""
+  },
+  {
+    "feature": "pcm_zcr_sma_skewness",
+    "correlation": -0.711996,
+    "p_value": 9.52861e-05,
+    "t_stat": -4.398805,
+    "t_p_value": 0.000617807,
+    "explanation": ""
+  },
+  {
+    "feature": "pcm_fftMag_spectralRollOff25.0_sma_qregc3",
+    "correlation": -0.710061,
+    "p_value": 0.000101538,
+    "t_stat": -4.231102,
+    "t_p_value": 0.00118688,
+    "explanation": ""
+  },
+  {
+    "feature": "audSpec_Rfilt_sma_de[9]_quartile1",
+    "correlation": 0.708458,
+    "p_value": 0.000106987,
+    "t_stat": 4.1561,
+    "t_p_value": 0.0015366,
+    "explanation": ""
+  },
+  {
+    "feature": "pcm_fftMag_spectralEntropy_sma_stddevFallingSlope",
+    "correlation": -0.69871,
+    "p_value": 0.000145976,
+    "t_stat": -3.836253,
+    "t_p_value": 0.00398934,
+    "explanation": ""
+  },
+  {
+    "feature": "pcm_fftMag_spectralRollOff50.0_sma_de_kurtosis",
+    "correlation": -0.685388,
+    "p_value": 0.000219028,
+    "t_stat": -3.994445,
+    "t_p_value": 0.00163704,
+    "explanation": ""
+  },
+  {
+    "feature": "mfcc_sma_de[10]_peakDistStddev",
+    "correlation": -0.675908,
+    "p_value": 0.00028875,
+    "t_stat": -3.782807,
+    "t_p_value": 0.00301947,
+    "explanation": ""
+  },
+  {
+    "feature": "pcm_fftMag_spectralEntropy_sma_de_stddevFallingSlope",
+    "correlation": -0.67414,
+    "p_value": 0.000303696,
+    "t_stat": -3.5851,
+    "t_p_value": 0.00588366,
+    "explanation": ""
+  },
+  {
+    "feature": "mfcc_sma_de[7]_peakDistStddev",
+    "correlation": -0.673202,
+    "p_value": 0.000311892,
+    "t_stat": -3.575974,
+    "t_p_value": 0.00596821,
+    "explanation": ""
+  }
+]

@@ -1,0 +1,142 @@
+{
+  "IN THE": {
+    "phonemes": "ɪ-n-ð-ə",
+    "phoneme_seg": "ɪ-n ð-ə"
+  },
+  "FOR THE": {
+    "phonemes": "f-ɚ-ð-ə",
+    "phoneme_seg": "f-ɚ ð-ə"
+  },
+  "OF THE": {
+    "phonemes": "ʌ-v-ð-ə",
+    "phoneme_seg": "ʌ-v ð-ə"
+  },
+  "NO ONE": {
+    "phonemes": "n-oʊ-w-ʌ-n",
+    "phoneme_seg": "n-oʊ w-ʌ-n"
+  },
+  "ON THE": {
+    "phonemes": "ɔ-n-ð-ə",
+    "phoneme_seg": "ɔ-n ð-ə"
+  },
+  "THERE ARE": {
+    "phonemes": "ð-ɛ-ɹ-ɑːɹ",
+    "phoneme_seg": "ð-ɛ-ɹ ɑːɹ"
+  },
+  "HAVE NOT": {
+    "phonemes": "h-ɐ-v-n-ɑː-t",
+    "phoneme_seg": "h-ɐ-v n-ɑː-t"
+  },
+  "SHOULD HAVE": {
+    "phonemes": "ʃ-ʊ-d-h-æ-v",
+    "phoneme_seg": "ʃ-ʊ-d h-æ-v"
+  },
+  "THERE WAS": {
+    "phonemes": "ð-ɛɹ-w-ʌ-z",
+    "phoneme_seg": "ð-ɛɹ w-ʌ-z"
+  },
+  "WAS A": {
+    "phonemes": "w-ʌ-z-ɐ",
+    "phoneme_seg": "w-ʌ-z ɐ"
+  },
+  "THIS ONE": {
+    "phonemes": "ð-ɪ-s-w-ʌ-n",
+    "phoneme_seg": "ð-ɪ-s w-ʌ-n"
+  },
+  "FROM THE": {
+    "phonemes": "f-ɹ-ʌ-m-ð-ə",
+    "phoneme_seg": "f-ɹ-ʌ-m ð-ə"
+  },
+  "THAT THE": {
+    "phonemes": "ð-æ-t-ð-ə",
+    "phoneme_seg": "ð-æ-t ð-ə"
+  },
+  "FOR A": {
+    "phonemes": "f-ɚ-ɹ-ə",
+    "phoneme_seg": "f-ɚ-ɹ ə"
+  },
+  "OUT OF": {
+    "phonemes": "aʊ-ɾ-ə-v",
+    "phoneme_seg": "aʊ-ɾ ə-v"
+  },
+  "HAD TO": {
+    "phonemes": "h-æ-d-t-uː",
+    "phoneme_seg": "h-æ-d t-uː"
+  },
+  "WAS THE": {
+    "phonemes": "w-ʌ-z-ð-ə",
+    "phoneme_seg": "w-ʌ-z ð-ə"
+  },
+  "WOULD HAVE": {
+    "phonemes": "w-ʊ-d-h-æ-v",
+    "phoneme_seg": "w-ʊ-d h-æ-v"
+  },
+  "THERE IS": {
+    "phonemes": "ð-ɛ-ɹ-ɪ-z",
+    "phoneme_seg": "ð-ɛ-ɹ ɪ-z"
+  },
+  "OF A": {
+    "phonemes": "ə-v-ə",
+    "phoneme_seg": "ə-v ə"
+  },
+  "AT ONCE": {
+    "phonemes": "ɐ-t-w-ʌ-n-s",
+    "phoneme_seg": "ɐ-t w-ʌ-n-s"
+  },
+  "DO NOT": {
+    "phonemes": "d-uː-n-ɑː-t",
+    "phoneme_seg": "d-uː n-ɑː-t"
+  },
+  "MUST HAVE": {
+    "phonemes": "m-ʌ-s-t-h-æ-v",
+    "phoneme_seg": "m-ʌ-s-t h-æ-v"
+  },
+  "WITH THE": {
+    "phonemes": "w-ɪ-ð-ð-ə",
+    "phoneme_seg": "w-ɪ-ð ð-ə"
+  },
+  "AT IT": {
+    "phonemes": "æ-ɾ-ɪ-t",
+    "phoneme_seg": "æ-ɾ ɪ-t"
+  },
+  "THAN A": {
+    "phonemes": "ð-æ-n-ə",
+    "phoneme_seg": "ð-æ-n ə"
+  },
+  "I AM": {
+    "phonemes": "aɪ-æ-m",
+    "phoneme_seg": "aɪ æ-m"
+  },
+  "THAT IT": {
+    "phonemes": "ð-æ-t-ɪ-t",
+    "phoneme_seg": "ð-æ-t ɪ-t"
+  },
+  "THERE WERE": {
+    "phonemes": "ð-ɛɹ-w-ɜː",
+    "phoneme_seg": "ð-ɛɹ w-ɜː"
+  },
+  "I SHALL": {
+    "phonemes": "aɪ-ʃ-æ-l",
+    "phoneme_seg": "aɪ-ʃ-æ-l"
+  },
+  "WE SHALL": {
+    "phonemes": "w-iː-ʃ-æ-l",
+    "phoneme_seg": "w-iː ʃ-æ-l"
+  },
+  "NO MORE": {
+    "phonemes": "n-oʊ-m-ɔːɹ",
+    "phoneme_seg": "n-oʊ m-ɔːɹ"
+  },
+  "DID NOT": {
+    "phonemes": "d-ɪ-d-n-ɑː-t",
+    "phoneme_seg": "d-ɪ-d n-ɑː-t"
+  },
+  "TO BE": {
+    "phonemes": "t-ə-b-i",
+    "phoneme_seg": "t-ə b-i"
+  },
+  "NOT A": {
+    "phonemes": "n-ɑː-ɾ-ə",
+    "phoneme_seg": "n-ɑː-ɾ ə"
+  }
+}

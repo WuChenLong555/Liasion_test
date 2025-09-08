@@ -1,0 +1,1736 @@
+{
+  "000010145.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\000010145.wav",
+    "original_text": "MARK LIVED IN NEW YORK",
+    "original_phones": "m ɑːɹ k l ɪ v d ɪ n n uː j ɔːɹ k",
+    "decoded_text": "m ɑːɹ k l ɪ v d ɪ n n uː j ɔːɹ k",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 14,
+      "substitution": 0,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 14,
+      "decoded_phones_len": 14
+    },
+    "accuracy": 1.0,
+    "cost_per_phone": 0.0
+  },
+  "000240116.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\000240116.wav",
+    "original_text": "LOVELY TO MAKE YOUR ACQUAINTANCE SIR",
+    "original_phones": "l ʌ v l i t ə m eɪ k j ʊ ɹ ɐ k w eɪ n t ə n s s ɜː",
+    "decoded_text": "l ʌ v l i t ə m eɪ k j oːɹ ɹ ɐ k w eɪ n t ə n s s ɚ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 22,
+      "substitution": 2,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 47,
+          "pos2": 47,
+          "from": "ʊ",
+          "to": "oːɹ"
+        },
+        {
+          "pos1": 95,
+          "pos2": 95,
+          "from": "ɜː",
+          "to": "ɚ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 24,
+      "decoded_phones_len": 24
+    },
+    "accuracy": 0.9166666666666666,
+    "cost_per_phone": 0.11785113019775793
+  },
+  "000260033.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\000260033.wav",
+    "original_text": "THREE ONE SEVEN NINE",
+    "original_phones": "θ ɹ iː w ʌ n s ɛ v ə n n aɪ n",
+    "decoded_text": "s ɹ iː w ʌ ŋ s ɛ v ə n n aɪ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 11,
+      "substitution": 2,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 3,
+          "pos2": 3,
+          "from": "θ",
+          "to": "s"
+        },
+        {
+          "pos1": 23,
+          "pos2": 23,
+          "from": "n",
+          "to": "ŋ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 55,
+          "phone": "n"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 14,
+      "decoded_phones_len": 13
+    },
+    "accuracy": 0.7857142857142857,
+    "cost_per_phone": 0.30304576336566325
+  },
+  "000260052.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\000260052.wav",
+    "original_text": "SIX EIGHT SIX SEVEN",
+    "original_phones": "s ɪ k s eɪ t s ɪ k s s ɛ v ə n",
+    "decoded_text": "s ɪ k s eɪ t s ɪ k s s ɛ v ə n",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 15,
+      "substitution": 0,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 15,
+      "decoded_phones_len": 15
+    },
+    "accuracy": 1.0,
+    "cost_per_phone": 0.0
+  },
+  "000260096.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\000260096.wav",
+    "original_text": "JOHN NEEDS NEW T SHIRT",
+    "original_phones": "dʒ ɑː n n iː d z n uː t iː ʃ ɜː t",
+    "decoded_text": "dʒ ɔ ŋ n iː d z n uː t iː ʃ ɚ d",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 10,
+      "substitution": 4,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 7,
+          "pos2": 7,
+          "from": "ɑː",
+          "to": "ɔ"
+        },
+        {
+          "pos1": 11,
+          "pos2": 11,
+          "from": "n",
+          "to": "ŋ"
+        },
+        {
+          "pos1": 51,
+          "pos2": 51,
+          "from": "ɜː",
+          "to": "ɚ"
+        },
+        {
+          "pos1": 55,
+          "pos2": 55,
+          "from": "t",
+          "to": "d"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 14,
+      "decoded_phones_len": 14
+    },
+    "accuracy": 0.7142857142857143,
+    "cost_per_phone": 0.4040610178208843
+  },
+  "000490052.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\000490052.wav",
+    "original_text": "NINE NINE EIGHT FIVE",
+    "original_phones": "n aɪ n n aɪ n eɪ t f aɪ v",
+    "decoded_text": "n aɪ n aɪ eɪ t f aɪ v",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 9,
+      "substitution": 0,
+      "deletion": 2,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [],
+      "deletions": [
+        {
+          "pos1": 15,
+          "phone": "n"
+        },
+        {
+          "pos1": 23,
+          "phone": "n"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 11,
+      "decoded_phones_len": 9
+    },
+    "accuracy": 0.8181818181818182,
+    "cost_per_phone": 0.25712973861329
+  },
+  "000530054.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\000530054.wav",
+    "original_text": "ONE NINE FOUR",
+    "original_phones": "w ʌ n n aɪ n f ɔːɹ",
+    "decoded_text": "w ʌ n n aɪ n f ɔːɹ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 8,
+      "substitution": 0,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 8,
+      "decoded_phones_len": 8
+    },
+    "accuracy": 1.0,
+    "cost_per_phone": 0.0
+  },
+  "000940027.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\000940027.wav",
+    "original_text": "TWO NINE NINE TWO",
+    "original_phones": "t uː n aɪ n n aɪ n t uː",
+    "decoded_text": "t uː n aɪ n n aɪ n t uː",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 10,
+      "substitution": 0,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 10,
+      "decoded_phones_len": 10
+    },
+    "accuracy": 1.0,
+    "cost_per_phone": 0.0
+  },
+  "000940147.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\000940147.wav",
+    "original_text": "JACK LIVES IN BERLIN NOW",
+    "original_phones": "dʒ æ k l aɪ v z ɪ n b ɜː l ɪ n n aʊ",
+    "decoded_text": "dʒ ɛ k l ɪ v s ɪ m b ɜː dʒ n aʊ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 9,
+      "substitution": 5,
+      "deletion": 2,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 7,
+          "pos2": 7,
+          "from": "æ",
+          "to": "ɛ"
+        },
+        {
+          "pos1": 19,
+          "pos2": 19,
+          "from": "aɪ",
+          "to": "ɪ"
+        },
+        {
+          "pos1": 27,
+          "pos2": 27,
+          "from": "z",
+          "to": "s"
+        },
+        {
+          "pos1": 35,
+          "pos2": 35,
+          "from": "n",
+          "to": "m"
+        },
+        {
+          "pos1": 47,
+          "pos2": 47,
+          "from": "l",
+          "to": "dʒ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 51,
+          "phone": "ɪ"
+        },
+        {
+          "pos1": 59,
+          "phone": "n"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 16,
+      "decoded_phones_len": 14
+    },
+    "accuracy": 0.5625,
+    "cost_per_phone": 0.6187184335382292
+  },
+  "001140046.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\001140046.wav",
+    "original_text": "EIGHT SEVEN SIX SIX",
+    "original_phones": "eɪ t s ɛ v ə n s ɪ k s s ɪ k s",
+    "decoded_text": "eɪ t s ɛ ɹ oʊ s ɪ k s s ɪ k s",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 12,
+      "substitution": 2,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 19,
+          "pos2": 19,
+          "from": "v",
+          "to": "ɹ"
+        },
+        {
+          "pos1": 23,
+          "pos2": 23,
+          "from": "ə",
+          "to": "oʊ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 27,
+          "phone": "n"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 15,
+      "decoded_phones_len": 14
+    },
+    "accuracy": 0.8,
+    "cost_per_phone": 0.28284271247461906
+  },
+  "001490032.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\001490032.wav",
+    "original_text": "FOUR TWO SIX SIX",
+    "original_phones": "f ɔːɹ t uː s ɪ k s s ɪ k s",
+    "decoded_text": "f ɔːɹ t uː s ɪ k s s ɪ k s",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 12,
+      "substitution": 0,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 12,
+      "decoded_phones_len": 12
+    },
+    "accuracy": 1.0,
+    "cost_per_phone": 0.0
+  },
+  "004820005.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\004820005.wav",
+    "original_text": "OUR WISH IS TO LIVE THROUGH THIS SEASON",
+    "original_phones": "aʊ ɚ w ɪ ʃ ɪ z t ə l ɪ v θ ɹ uː ð ɪ s s iː z ə n",
+    "decoded_text": "aʊ w ɪ ʃ ɪ z t ə l ɪ v θ ɹ uː ð ɪ s s iː z ə n",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 22,
+      "substitution": 0,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [],
+      "deletions": [
+        {
+          "pos1": 7,
+          "phone": "ɚ"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 23,
+      "decoded_phones_len": 22
+    },
+    "accuracy": 0.9565217391304348,
+    "cost_per_phone": 0.06148754619013457
+  },
+  "008110209.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\008110209.wav",
+    "original_text": "IN THE POLICE STATE NONE OF US ARE SAFE",
+    "original_phones": "ɪ n ð ə p ə l iː s s t eɪ t n ʌ n ʌ v ʌ s ɑːɹ s eɪ f",
+    "decoded_text": "ɪ n ð ə p ɚ l iː s t eɪ t n ʌ n ʌ v ʌ s ɑːɹ s eɪ f",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 22,
+      "substitution": 1,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 23,
+          "pos2": 23,
+          "from": "ə",
+          "to": "ɚ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 39,
+          "phone": "s"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 24,
+      "decoded_phones_len": 23
+    },
+    "accuracy": 0.9166666666666666,
+    "cost_per_phone": 0.11785113019775793
+  },
+  "010120008.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\010120008.wav",
+    "original_text": "IT'S SOMETHING TO WATCH FOR",
+    "original_phones": "ɪ t s s ʌ m θ ɪ ŋ t ə w ɑː tʃ f ɔːɹ",
+    "decoded_text": "ɪ z s ʌ m θ ɪ ŋ t ə w ɑː tʃ f ɔːɹ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 14,
+      "substitution": 1,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 7,
+          "pos2": 7,
+          "from": "t",
+          "to": "z"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 15,
+          "phone": "s"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 16,
+      "decoded_phones_len": 15
+    },
+    "accuracy": 0.875,
+    "cost_per_phone": 0.1767766952966369
+  },
+  "010290341.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\010290341.wav",
+    "original_text": "NOTHING COMES FROM A SINGLE CAUSE BUT FROM MANY",
+    "original_phones": "n ʌ θ ɪ ŋ k ʌ m z f ɹ ʌ m ɐ s ɪ ŋ ɡ əl k ɔː z b ʌ t f ɹ ʌ m m ɛ n i",
+    "decoded_text": "n ʌ θ ɪ ŋ k ʌ m z f ɹ ʌ m ɐ s ɪ ŋ ɡ ɚ k oʊ z b ʌ t f ɹ ʌ m m ɛ n i",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 31,
+      "substitution": 2,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 75,
+          "pos2": 75,
+          "from": "əl",
+          "to": "ɚ"
+        },
+        {
+          "pos1": 83,
+          "pos2": 83,
+          "from": "ɔː",
+          "to": "oʊ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 33,
+      "decoded_phones_len": 33
+    },
+    "accuracy": 0.9393939393939394,
+    "cost_per_phone": 0.08570991287109668
+  },
+  "010300316.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\010300316.wav",
+    "original_text": "HERE IS MY PHONE NUMBER IF YOU EVER NEED ANYTHING",
+    "original_phones": "h ɪ ɹ ɪ z m aɪ f oʊ n n ʌ m b ɚ ɪ f j uː ɛ v ɚ n iː d ɛ n ɪ θ ɪ ŋ",
+    "decoded_text": "h ɪ ɹ ɪ z m aɪ f oʊ n n ʌ m b ɚ ɪ f j uː ɛ v ɚ n iː d æ n ə s ɪ ŋ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 28,
+      "substitution": 3,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 103,
+          "pos2": 103,
+          "from": "ɛ",
+          "to": "æ"
+        },
+        {
+          "pos1": 111,
+          "pos2": 111,
+          "from": "ɪ",
+          "to": "ə"
+        },
+        {
+          "pos1": 115,
+          "pos2": 115,
+          "from": "θ",
+          "to": "s"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 31,
+      "decoded_phones_len": 31
+    },
+    "accuracy": 0.9032258064516129,
+    "cost_per_phone": 0.13685937700384793
+  },
+  "010330206.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\010330206.wav",
+    "original_text": "WAS THERE REASON FOR THAT PARTICULAR AMOUNT OF VIEWINGS",
+    "original_phones": "w ʌ z ð ɛɹ ɹ iː z ə n f ɔːɹ ð æ t p ɚ t ɪ k j ʊ l ɚ ɹ ɐ m aʊ n t ʌ v v j uː ɪ ŋ z",
+    "decoded_text": "w ʌ z ð ɛ ɐ ɹ iː z ə n f ɔːɹ ð æ t p ɚ t ɪ k əl ɚ ɐ m aʊ n t ʌ v f iː l ɪ ŋ z",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 30,
+      "substitution": 5,
+      "deletion": 3,
+      "insertion": 1
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 19,
+          "pos2": 19,
+          "from": "ɛɹ",
+          "to": "ɛ"
+        },
+        {
+          "pos1": 83,
+          "pos2": 87,
+          "from": "j",
+          "to": "əl"
+        },
+        {
+          "pos1": 131,
+          "pos2": 123,
+          "from": "v",
+          "to": "f"
+        },
+        {
+          "pos1": 135,
+          "pos2": 127,
+          "from": "j",
+          "to": "iː"
+        },
+        {
+          "pos1": 139,
+          "pos2": 131,
+          "from": "uː",
+          "to": "l"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 87,
+          "phone": "ʊ"
+        },
+        {
+          "pos1": 91,
+          "phone": "l"
+        },
+        {
+          "pos1": 99,
+          "phone": "ɹ"
+        }
+      ],
+      "insertions": [
+        {
+          "pos2": 23,
+          "phone": "ɐ"
+        }
+      ]
+    },
+    "lengths": {
+      "standard_phones_len": 38,
+      "decoded_phones_len": 36
+    },
+    "accuracy": 0.7894736842105263,
+    "cost_per_phone": 0.3349453174041542
+  },
+  "010390039.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\010390039.wav",
+    "original_text": "WELL LET'S TAKE A LOOK",
+    "original_phones": "w ɛ l l ɛ t s t eɪ k ɐ l ʊ k",
+    "decoded_text": "w ɑː l ɛ s t eɪ k ɐ l ø k",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 10,
+      "substitution": 2,
+      "deletion": 2,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 7,
+          "pos2": 7,
+          "from": "ɛ",
+          "to": "ɑː"
+        },
+        {
+          "pos1": 51,
+          "pos2": 43,
+          "from": "ʊ",
+          "to": "ø"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 15,
+          "phone": "l"
+        },
+        {
+          "pos1": 23,
+          "phone": "t"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 14,
+      "decoded_phones_len": 12
+    },
+    "accuracy": 0.7142857142857143,
+    "cost_per_phone": 0.4040610178208843
+  },
+  "010990087.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\010990087.wav",
+    "original_text": "THEY OUGHT TO TAKE A LITTLE OF THIS CHRISTMAS SPIRIT",
+    "original_phones": "ð eɪ ɔː t t ə t eɪ k ɐ l ɪ ɾ əl ʌ v ð ɪ s k ɹ ɪ s m ə s s p ɪ ɹ ɪ t",
+    "decoded_text": "ð eɪ ɔː l t ə t eɪ k ɐ l ɪ ð ɚ ɹ ʌ v ð ɪ s k ɹ ɪ s m ə s s p ɪ ɹ ɪ t",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 29,
+      "substitution": 3,
+      "deletion": 0,
+      "insertion": 1
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 15,
+          "pos2": 15,
+          "from": "t",
+          "to": "l"
+        },
+        {
+          "pos1": 51,
+          "pos2": 51,
+          "from": "ɾ",
+          "to": "ð"
+        },
+        {
+          "pos1": 55,
+          "pos2": 55,
+          "from": "əl",
+          "to": "ɚ"
+        }
+      ],
+      "deletions": [],
+      "insertions": [
+        {
+          "pos2": 59,
+          "phone": "ɹ"
+        }
+      ]
+    },
+    "lengths": {
+      "standard_phones_len": 32,
+      "decoded_phones_len": 33
+    },
+    "accuracy": 0.90625,
+    "cost_per_phone": 0.17141982574219336
+  },
+  "010990267.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\010990267.wav",
+    "original_text": "IT'S SINGLE OF THE WEEK NEXT WEEK",
+    "original_phones": "ɪ t s s ɪ ŋ ɡ əl ʌ v ð ə w iː k n ɛ k s t w iː k",
+    "decoded_text": "ɪ t s ɪ ŋ ɡ əl ʌ v ð ə w iː k n ɛ k s t w iː k",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 22,
+      "substitution": 0,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [],
+      "deletions": [
+        {
+          "pos1": 15,
+          "phone": "s"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 23,
+      "decoded_phones_len": 22
+    },
+    "accuracy": 0.9565217391304348,
+    "cost_per_phone": 0.06148754619013457
+  },
+  "011970042.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\011970042.wav",
+    "original_text": "NINE SIX SIX ONE",
+    "original_phones": "n aɪ n s ɪ k s s ɪ k s w ʌ n",
+    "decoded_text": "n aɪ s s ɪ k s s ɪ k s w ʌ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 12,
+      "substitution": 1,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 11,
+          "pos2": 11,
+          "from": "n",
+          "to": "s"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 55,
+          "phone": "n"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 14,
+      "decoded_phones_len": 13
+    },
+    "accuracy": 0.8571428571428571,
+    "cost_per_phone": 0.20203050891044216
+  },
+  "012030044.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\012030044.wav",
+    "original_text": "SIX THREE SEVEN NINE",
+    "original_phones": "s ɪ k s θ ɹ iː s ɛ v ə n n aɪ n",
+    "decoded_text": "s ɪ k s θ ɹ i s ɛ v ə n n aɪ n",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 14,
+      "substitution": 1,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 27,
+          "pos2": 27,
+          "from": "iː",
+          "to": "i"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 15,
+      "decoded_phones_len": 15
+    },
+    "accuracy": 0.9333333333333333,
+    "cost_per_phone": 0.09428090415820635
+  },
+  "014200177.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\014200177.wav",
+    "original_text": "WHAT'S SEEMS TO BE THE PROBLEM",
+    "original_phones": "w ʌ t s s iː m z t ə b i ð ə p ɹ ɑː b l ə m",
+    "decoded_text": "w ʌ t s iː m z t ə b iː ð ə p ɹ ɑː b l ɪ m",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 18,
+      "substitution": 2,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 47,
+          "pos2": 43,
+          "from": "i",
+          "to": "iː"
+        },
+        {
+          "pos1": 79,
+          "pos2": 75,
+          "from": "ə",
+          "to": "ɪ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 19,
+          "phone": "s"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 21,
+      "decoded_phones_len": 20
+    },
+    "accuracy": 0.8571428571428571,
+    "cost_per_phone": 0.20203050891044216
+  },
+  "014650032.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\014650032.wav",
+    "original_text": "SIX SEVEN EIGHT NINE",
+    "original_phones": "s ɪ k s s ɛ v ə n eɪ t n aɪ n",
+    "decoded_text": "s ɪ k s s ɛ v ə eɪ n t n aɪ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 12,
+      "substitution": 0,
+      "deletion": 2,
+      "insertion": 1
+    },
+    "details": {
+      "substitutions": [],
+      "deletions": [
+        {
+          "pos1": 39,
+          "phone": "eɪ"
+        },
+        {
+          "pos1": 55,
+          "phone": "n"
+        }
+      ],
+      "insertions": [
+        {
+          "pos2": 35,
+          "phone": "eɪ"
+        }
+      ]
+    },
+    "lengths": {
+      "standard_phones_len": 14,
+      "decoded_phones_len": 13
+    },
+    "accuracy": 0.8571428571428571,
+    "cost_per_phone": 0.30304576336566325
+  },
+  "020020295.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\020020295.wav",
+    "original_text": "I FEEL LIKE IT WAS MORE THAN JUST MONEY",
+    "original_phones": "aɪ f iː l l aɪ k ɪ t w ʌ z m ɔːɹ ð ɐ n dʒ ʌ s t m ʌ n i",
+    "decoded_text": "aɪ f iː l æ ɡ eɪ w ʌ z m ɔːɹ ð ə n dʒ ʌ s t m ɑː n i",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 18,
+      "substitution": 5,
+      "deletion": 2,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 19,
+          "pos2": 19,
+          "from": "l",
+          "to": "æ"
+        },
+        {
+          "pos1": 23,
+          "pos2": 23,
+          "from": "aɪ",
+          "to": "ɡ"
+        },
+        {
+          "pos1": 27,
+          "pos2": 27,
+          "from": "k",
+          "to": "eɪ"
+        },
+        {
+          "pos1": 63,
+          "pos2": 55,
+          "from": "ɐ",
+          "to": "ə"
+        },
+        {
+          "pos1": 91,
+          "pos2": 83,
+          "from": "ʌ",
+          "to": "ɑː"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 31,
+          "phone": "ɪ"
+        },
+        {
+          "pos1": 35,
+          "phone": "t"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 25,
+      "decoded_phones_len": 23
+    },
+    "accuracy": 0.72,
+    "cost_per_phone": 0.3959797974644667
+  },
+  "020160131.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\020160131.wav",
+    "original_text": "JUST DOWN THE STREET FROM MY OFFICE",
+    "original_phones": "dʒ ʌ s t d aʊ n ð ə s t ɹ iː t f ɹ ʌ m m aɪ ɑː f ɪ s",
+    "decoded_text": "dʒ ʌ s t t d aʊ n ð ə s t ɹ iː t f ɹ ʌ m m aɪ ɑː f ɪ s",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 24,
+      "substitution": 0,
+      "deletion": 0,
+      "insertion": 1
+    },
+    "details": {
+      "substitutions": [],
+      "deletions": [],
+      "insertions": [
+        {
+          "pos2": 19,
+          "phone": "t"
+        }
+      ]
+    },
+    "lengths": {
+      "standard_phones_len": 24,
+      "decoded_phones_len": 25
+    },
+    "accuracy": 1.0,
+    "cost_per_phone": 0.0565685424949238
+  },
+  "020310219.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\020310219.wav",
+    "original_text": "I'M LOOKING FOR A GIRL LIKE YOU",
+    "original_phones": "aɪ m l ʊ k ɪ ŋ f ɚ ɹ ə ɡ ɜː l l aɪ k j uː",
+    "decoded_text": "æ m l ʊ k ɪ ŋ f ɔːɹ ʌ ɡ ɚ l aɪ k uː",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 12,
+      "substitution": 4,
+      "deletion": 3,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 3,
+          "pos2": 3,
+          "from": "aɪ",
+          "to": "æ"
+        },
+        {
+          "pos1": 35,
+          "pos2": 35,
+          "from": "ɚ",
+          "to": "ɔːɹ"
+        },
+        {
+          "pos1": 39,
+          "pos2": 39,
+          "from": "ɹ",
+          "to": "ʌ"
+        },
+        {
+          "pos1": 51,
+          "pos2": 47,
+          "from": "ɜː",
+          "to": "ɚ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 43,
+          "phone": "ə"
+        },
+        {
+          "pos1": 59,
+          "phone": "l"
+        },
+        {
+          "pos1": 71,
+          "phone": "j"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 19,
+      "decoded_phones_len": 16
+    },
+    "accuracy": 0.631578947368421,
+    "cost_per_phone": 0.5210260492953509
+  },
+  "020890037.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\020890037.wav",
+    "original_text": "IT'S STILL THERE FOR ME",
+    "original_phones": "ɪ t s s t ɪ l ð ɛɹ f ɔːɹ m iː",
+    "decoded_text": "ɪ t s t eɪ ð ɛ ɹ f ɚ m eɪ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 7,
+      "substitution": 4,
+      "deletion": 2,
+      "insertion": 1
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 23,
+          "pos2": 19,
+          "from": "ɪ",
+          "to": "eɪ"
+        },
+        {
+          "pos1": 35,
+          "pos2": 27,
+          "from": "ɛɹ",
+          "to": "ɛ"
+        },
+        {
+          "pos1": 43,
+          "pos2": 39,
+          "from": "ɔːɹ",
+          "to": "ɚ"
+        },
+        {
+          "pos1": 51,
+          "pos2": 47,
+          "from": "iː",
+          "to": "eɪ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 15,
+          "phone": "s"
+        },
+        {
+          "pos1": 27,
+          "phone": "l"
+        }
+      ],
+      "insertions": [
+        {
+          "pos2": 31,
+          "phone": "ɹ"
+        }
+      ]
+    },
+    "lengths": {
+      "standard_phones_len": 13,
+      "decoded_phones_len": 12
+    },
+    "accuracy": 0.5384615384615384,
+    "cost_per_phone": 0.7614996105085898
+  },
+  "020890207.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\020890207.wav",
+    "original_text": "OFTEN NOT SO EASY TO DO",
+    "original_phones": "ɔ f ə n n ɑː t s oʊ iː z i t ə d uː",
+    "decoded_text": "ɑː f ə n n ɑː t s oʊ eɪ z i t ə d uː",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 14,
+      "substitution": 2,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 3,
+          "pos2": 3,
+          "from": "ɔ",
+          "to": "ɑː"
+        },
+        {
+          "pos1": 39,
+          "pos2": 39,
+          "from": "iː",
+          "to": "eɪ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 16,
+      "decoded_phones_len": 16
+    },
+    "accuracy": 0.875,
+    "cost_per_phone": 0.1767766952966369
+  },
+  "021680251.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\021680251.wav",
+    "original_text": "MAYBE IT'S THE SAME MENU",
+    "original_phones": "m eɪ b iː ɪ t s ð ə s eɪ m m ɛ n j uː",
+    "decoded_text": "m eɪ b i ɪ z ð ə s eɪ m m æ n uː",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 12,
+      "substitution": 3,
+      "deletion": 2,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 15,
+          "pos2": 15,
+          "from": "iː",
+          "to": "i"
+        },
+        {
+          "pos1": 23,
+          "pos2": 23,
+          "from": "t",
+          "to": "z"
+        },
+        {
+          "pos1": 55,
+          "pos2": 51,
+          "from": "ɛ",
+          "to": "æ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 27,
+          "phone": "s"
+        },
+        {
+          "pos1": 63,
+          "phone": "j"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 17,
+      "decoded_phones_len": 15
+    },
+    "accuracy": 0.7058823529411765,
+    "cost_per_phone": 0.4159451654038515
+  },
+  "021700232.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\021700232.wav",
+    "original_text": "THEY ARE STILL VERY MUCH U S CITIZENS",
+    "original_phones": "ð eɪ ɑːɹ s t ɪ l v ɛ ɹ i m ʌ tʃ j uː ɛ s s ɪ ɾ ɪ z ə n z",
+    "decoded_text": "ð eɪ ɹ ɑːɹ s t ɪ v ɛ ɹ i m ʌ tʃ j uː æ z s ɪ ɾ ɪ z ə n z",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 23,
+      "substitution": 2,
+      "deletion": 1,
+      "insertion": 1
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 67,
+          "pos2": 67,
+          "from": "ɛ",
+          "to": "æ"
+        },
+        {
+          "pos1": 71,
+          "pos2": 71,
+          "from": "s",
+          "to": "z"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 27,
+          "phone": "l"
+        }
+      ],
+      "insertions": [
+        {
+          "pos2": 11,
+          "phone": "ɹ"
+        }
+      ]
+    },
+    "lengths": {
+      "standard_phones_len": 26,
+      "decoded_phones_len": 26
+    },
+    "accuracy": 0.8846153846153846,
+    "cost_per_phone": 0.21757131728816848
+  },
+  "021790043.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\021790043.wav",
+    "original_text": "SEVEN NINE ZERO",
+    "original_phones": "s ɛ v ə n n aɪ n z iə ɹ oʊ",
+    "decoded_text": "s ɛ v ə n l aɪ n z ɪ ɹ oʊ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 10,
+      "substitution": 2,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 23,
+          "pos2": 23,
+          "from": "n",
+          "to": "l"
+        },
+        {
+          "pos1": 39,
+          "pos2": 39,
+          "from": "iə",
+          "to": "ɪ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 12,
+      "decoded_phones_len": 12
+    },
+    "accuracy": 0.8333333333333334,
+    "cost_per_phone": 0.23570226039551587
+  },
+  "023550233.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\023550233.wav",
+    "original_text": "CHILL DOWN WITH THE TALENT",
+    "original_phones": "tʃ ɪ l d aʊ n w ɪ ð ð ə t æ l ə n t",
+    "decoded_text": "tʃ iː dʒ ʌ ŋ w ɪ ð ð ə t æ l ə n t",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 12,
+      "substitution": 4,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 7,
+          "pos2": 7,
+          "from": "ɪ",
+          "to": "iː"
+        },
+        {
+          "pos1": 11,
+          "pos2": 11,
+          "from": "l",
+          "to": "dʒ"
+        },
+        {
+          "pos1": 15,
+          "pos2": 15,
+          "from": "d",
+          "to": "ʌ"
+        },
+        {
+          "pos1": 19,
+          "pos2": 19,
+          "from": "aʊ",
+          "to": "ŋ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 23,
+          "phone": "n"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 17,
+      "decoded_phones_len": 16
+    },
+    "accuracy": 0.7058823529411765,
+    "cost_per_phone": 0.4159451654038515
+  },
+  "024020233.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\024020233.wav",
+    "original_text": "SO THIS SEEMS LIKE A PRETTY BIG DEAL",
+    "original_phones": "s oʊ ð ɪ s s iː m z l aɪ k ɐ p ɹ ɪ ɾ i b ɪ ɡ d iː l",
+    "decoded_text": "s oʊ ð ɪ s s iː m z l aɪ k ɐ p ɹ iː d ɪ b ɛ k t eɪ l",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 17,
+      "substitution": 7,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 63,
+          "pos2": 63,
+          "from": "ɪ",
+          "to": "iː"
+        },
+        {
+          "pos1": 67,
+          "pos2": 67,
+          "from": "ɾ",
+          "to": "d"
+        },
+        {
+          "pos1": 71,
+          "pos2": 71,
+          "from": "i",
+          "to": "ɪ"
+        },
+        {
+          "pos1": 79,
+          "pos2": 79,
+          "from": "ɪ",
+          "to": "ɛ"
+        },
+        {
+          "pos1": 83,
+          "pos2": 83,
+          "from": "ɡ",
+          "to": "k"
+        },
+        {
+          "pos1": 87,
+          "pos2": 87,
+          "from": "d",
+          "to": "t"
+        },
+        {
+          "pos1": 91,
+          "pos2": 91,
+          "from": "iː",
+          "to": "eɪ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 24,
+      "decoded_phones_len": 24
+    },
+    "accuracy": 0.7083333333333334,
+    "cost_per_phone": 0.4124789556921528
+  },
+  "024270270.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\024270270.wav",
+    "original_text": "THIS IS NOT A NICE STORY IT'S TRUE",
+    "original_phones": "ð ɪ s ɪ z n ɑː ɾ ə n aɪ s s t ɔː ɹ i ɪ t s t ɹ uː",
+    "decoded_text": "ð ɪ s ɪ z n ɑː t ɐ n aɪ s t oʊ ɹ i ɪ t s t ɹ uː",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 19,
+      "substitution": 3,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 31,
+          "pos2": 31,
+          "from": "ɾ",
+          "to": "t"
+        },
+        {
+          "pos1": 35,
+          "pos2": 35,
+          "from": "ə",
+          "to": "ɐ"
+        },
+        {
+          "pos1": 59,
+          "pos2": 55,
+          "from": "ɔː",
+          "to": "oʊ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 51,
+          "phone": "s"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 23,
+      "decoded_phones_len": 22
+    },
+    "accuracy": 0.8260869565217391,
+    "cost_per_phone": 0.2459501847605383
+  },
+  "028970129.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\028970129.wav",
+    "original_text": "STUFF FOR THE OTHER ACCOUNT",
+    "original_phones": "s t ʌ f f ɚ ð ɪ ʌ ð ɚ ɹ ɐ k aʊ n t",
+    "decoded_text": "s t ʌ f f ɚ ð ɪ ʌ ð ɚ ɐ k aʊ n t",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 16,
+      "substitution": 0,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [],
+      "deletions": [
+        {
+          "pos1": 47,
+          "phone": "ɹ"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 17,
+      "decoded_phones_len": 16
+    },
+    "accuracy": 0.9411764705882353,
+    "cost_per_phone": 0.0831890330807703
+  },
+  "032080132.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\032080132.wav",
+    "original_text": "SHE HAS THAT FROM ME",
+    "original_phones": "ʃ iː h ɐ z ð æ t f ɹ ʌ m m iː",
+    "decoded_text": "ʃ iː h æ z ð æ t f ɹ ʌ m m i",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 12,
+      "substitution": 2,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 15,
+          "pos2": 15,
+          "from": "ɐ",
+          "to": "æ"
+        },
+        {
+          "pos1": 55,
+          "pos2": 55,
+          "from": "iː",
+          "to": "i"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 14,
+      "decoded_phones_len": 14
+    },
+    "accuracy": 0.8571428571428571,
+    "cost_per_phone": 0.20203050891044216
+  },
+  "051950075.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\051950075.wav",
+    "original_text": "I SHALL GO AND LOOK FOR SOME MONEY",
+    "original_phones": "aɪ ʃ æ l ɡ oʊ æ n d l ʊ k f ɔːɹ s ʌ m m ʌ n i",
+    "decoded_text": "aɪ ʃ ʌ ɡ oʊ æ n d l ʊ k f ɔːɹ s ʌ m m ʌ n i",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 19,
+      "substitution": 1,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 11,
+          "pos2": 11,
+          "from": "æ",
+          "to": "ʌ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 15,
+          "phone": "l"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 21,
+      "decoded_phones_len": 20
+    },
+    "accuracy": 0.9047619047619048,
+    "cost_per_phone": 0.13468700594029479
+  },
+  "085850024.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\085850024.wav",
+    "original_text": "ALL IN GOOD TIME MY DEAR",
+    "original_phones": "ɔː l ɪ n ɡ ʊ d t aɪ m m aɪ d ɪɹ",
+    "decoded_text": "f uo5 j i5 ŋ k u5 ts.h a5 n m ai5 t i5",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 1,
+      "substitution": 13,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 3,
+          "pos2": 3,
+          "from": "ɔː",
+          "to": "f"
+        },
+        {
+          "pos1": 7,
+          "pos2": 7,
+          "from": "l",
+          "to": "uo5"
+        },
+        {
+          "pos1": 11,
+          "pos2": 11,
+          "from": "ɪ",
+          "to": "j"
+        },
+        {
+          "pos1": 15,
+          "pos2": 15,
+          "from": "n",
+          "to": "i5"
+        },
+        {
+          "pos1": 19,
+          "pos2": 19,
+          "from": "ɡ",
+          "to": "ŋ"
+        },
+        {
+          "pos1": 23,
+          "pos2": 23,
+          "from": "ʊ",
+          "to": "k"
+        },
+        {
+          "pos1": 27,
+          "pos2": 27,
+          "from": "d",
+          "to": "u5"
+        },
+        {
+          "pos1": 31,
+          "pos2": 31,
+          "from": "t",
+          "to": "ts.h"
+        },
+        {
+          "pos1": 35,
+          "pos2": 35,
+          "from": "aɪ",
+          "to": "a5"
+        },
+        {
+          "pos1": 39,
+          "pos2": 39,
+          "from": "m",
+          "to": "n"
+        },
+        {
+          "pos1": 47,
+          "pos2": 47,
+          "from": "aɪ",
+          "to": "ai5"
+        },
+        {
+          "pos1": 51,
+          "pos2": 51,
+          "from": "d",
+          "to": "t"
+        },
+        {
+          "pos1": 55,
+          "pos2": 55,
+          "from": "ɪɹ",
+          "to": "i5"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 14,
+      "decoded_phones_len": 14
+    },
+    "accuracy": 0.07142857142857142,
+    "cost_per_phone": 1.3131983079178744
+  },
+  "090340007.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\filtered_prosodylab_corpus 2.0\\alignments_liaison_types\\SAME_CONSONANT\\090340007.wav",
+    "original_text": "OFFER HIM THAT FROM ME AND COME",
+    "original_phones": "ɔ f ɚ h ɪ m ð æ t f ɹ ʌ m m iː æ n d k ʌ m",
+    "decoded_text": "ɔ f ɚ h ɪ m ð ɛ t f ɹ ɔ m iː a n k ʌ ŋ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 15,
+      "substitution": 4,
+      "deletion": 2,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 31,
+          "pos2": 31,
+          "from": "æ",
+          "to": "ɛ"
+        },
+        {
+          "pos1": 47,
+          "pos2": 47,
+          "from": "ʌ",
+          "to": "ɔ"
+        },
+        {
+          "pos1": 63,
+          "pos2": 59,
+          "from": "æ",
+          "to": "a"
+        },
+        {
+          "pos1": 83,
+          "pos2": 75,
+          "from": "m",
+          "to": "ŋ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 55,
+          "phone": "m"
+        },
+        {
+          "pos1": 71,
+          "phone": "d"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 21,
+      "decoded_phones_len": 19
+    },
+    "accuracy": 0.7142857142857143,
+    "cost_per_phone": 0.4040610178208843
+  }
+}

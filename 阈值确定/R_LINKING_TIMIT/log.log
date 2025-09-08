@@ -1,0 +1,257 @@
+2025-07-10 23:04:40,943 - INFO - Successfully processed 008110159.wav
+2025-07-10 23:04:41,876 - INFO - gap单词: THIS - YOUR，同化音素: ʃ，最大概率: 0.0058
+2025-07-10 23:04:42,664 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\008110224_alignment.txt
+2025-07-10 23:04:42,664 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\008110224_alignment.png
+2025-07-10 23:04:42,665 - INFO - Successfully processed 008110224.wav
+2025-07-10 23:04:43,828 - INFO - gap单词: AND - YOU，同化音素: dʒ，最大概率: 0.0026
+2025-07-10 23:04:44,759 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\010120208_alignment.txt
+2025-07-10 23:04:44,759 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\010120208_alignment.png
+2025-07-10 23:04:44,762 - INFO - Successfully processed 010120208.wav
+2025-07-10 23:04:45,629 - INFO - gap单词: AND - YES，同化音素: dʒ，最大概率: 0.0131
+2025-07-10 23:04:46,462 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\010270294_alignment.txt
+2025-07-10 23:04:46,462 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\010270294_alignment.png
+2025-07-10 23:04:46,462 - INFO - Successfully processed 010270294.wav
+2025-07-10 23:04:47,454 - INFO - gap单词: BUT - YOU，同化音素: tʃ，最大概率: 0.0005
+2025-07-10 23:04:48,404 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\010290330_alignment.txt
+2025-07-10 23:04:48,405 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\010290330_alignment.png
+2025-07-10 23:04:48,405 - INFO - Successfully processed 010290330.wav
+2025-07-10 23:04:49,429 - INFO - gap单词: WHAT - YOU，同化音素: tʃ，最大概率: 0.0132
+2025-07-10 23:04:50,386 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\010300216_alignment.txt
+2025-07-10 23:04:50,386 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\010300216_alignment.png
+2025-07-10 23:04:50,388 - INFO - Successfully processed 010300216.wav
+2025-07-10 23:04:51,113 - WARNING - words count mismatch on 100.0% of the lines (1/1)
+2025-07-10 23:04:51,259 - WARNING - words count mismatch on 100.0% of the lines (1/1)
+2025-07-10 23:04:51,264 - INFO - gap单词: WOULD - YOU，同化音素: dʒ，最大概率: 0.6973
+2025-07-10 23:04:52,118 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\010370253_alignment.txt
+2025-07-10 23:04:52,118 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\010370253_alignment.png
+2025-07-10 23:04:52,123 - INFO - Successfully processed 010370253.wav
+2025-07-10 23:04:53,636 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\010390269_alignment.txt
+2025-07-10 23:04:53,636 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\010390269_alignment.png
+2025-07-10 23:04:53,636 - INFO - Successfully processed 010390269.wav
+2025-07-10 23:04:54,630 - INFO - gap单词: AS - USUAL，同化音素: ʒ，最大概率: 0.0010
+2025-07-10 23:04:55,465 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\011560320_alignment.txt
+2025-07-10 23:04:55,469 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\011560320_alignment.png
+2025-07-10 23:04:55,469 - INFO - Successfully processed 011560320.wav
+2025-07-10 23:04:57,371 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\012930051_alignment.txt
+2025-07-10 23:04:57,371 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\012930051_alignment.png
+2025-07-10 23:04:57,371 - INFO - Successfully processed 012930051.wav
+2025-07-10 23:04:59,142 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\020020174_alignment.txt
+2025-07-10 23:04:59,142 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\020020174_alignment.png
+2025-07-10 23:04:59,142 - INFO - Successfully processed 020020174.wav
+2025-07-10 23:04:59,974 - INFO - gap单词: AS - YOU，同化音素: ʒ，最大概率: 0.0091
+2025-07-10 23:05:00,803 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\020020204_alignment.txt
+2025-07-10 23:05:00,803 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\020020204_alignment.png
+2025-07-10 23:05:00,803 - INFO - Successfully processed 020020204.wav
+2025-07-10 23:05:01,768 - INFO - gap单词: THAT - YOU，同化音素: tʃ，最大概率: 0.0005
+2025-07-10 23:05:03,277 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\020020278_alignment.txt
+2025-07-10 23:05:03,277 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\020020278_alignment.png
+2025-07-10 23:05:03,277 - INFO - Successfully processed 020020278.wav
+2025-07-10 23:05:03,991 - WARNING - words count mismatch on 100.0% of the lines (1/1)
+2025-07-10 23:05:04,132 - WARNING - words count mismatch on 100.0% of the lines (1/1)
+2025-07-10 23:05:04,972 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\020310219_alignment.txt
+2025-07-10 23:05:04,972 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\020310219_alignment.png
+2025-07-10 23:05:04,974 - INFO - Successfully processed 020310219.wav
+2025-07-10 23:05:05,719 - INFO - gap单词: IS - YOURS，同化音素: ʒ，最大概率: 0.0011
+2025-07-10 23:05:06,509 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\020340140_alignment.txt
+2025-07-10 23:05:06,509 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\020340140_alignment.png
+2025-07-10 23:05:06,509 - INFO - Successfully processed 020340140.wav
+2025-07-10 23:05:07,453 - INFO - gap单词: WOULD - YOU，同化音素: dʒ，最大概率: 0.8775
+2025-07-10 23:05:08,321 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\020590359_alignment.txt
+2025-07-10 23:05:08,321 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\020590359_alignment.png
+2025-07-10 23:05:08,321 - INFO - Successfully processed 020590359.wav
+2025-07-10 23:05:09,234 - INFO - gap单词: GLAD - YOU，同化音素: dʒ，最大概率: 0.0827
+2025-07-10 23:05:10,108 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\020890259_alignment.txt
+2025-07-10 23:05:10,108 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\020890259_alignment.png
+2025-07-10 23:05:10,108 - INFO - Successfully processed 020890259.wav
+2025-07-10 23:05:11,226 - INFO - gap单词: WHAT - YOU，同化音素: tʃ，最大概率: 0.0014
+2025-07-10 23:05:12,110 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\021120164_alignment.txt
+2025-07-10 23:05:12,115 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\021120164_alignment.png
+2025-07-10 23:05:12,115 - INFO - Successfully processed 021120164.wav
+2025-07-10 23:05:12,956 - WARNING - words count mismatch on 100.0% of the lines (1/1)
+2025-07-10 23:05:13,095 - WARNING - words count mismatch on 100.0% of the lines (1/1)
+2025-07-10 23:05:13,104 - INFO - gap单词: COULD - YOU，同化音素: dʒ，最大概率: 0.7663
+2025-07-10 23:05:14,035 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\021290282_alignment.txt
+2025-07-10 23:05:14,035 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\021290282_alignment.png
+2025-07-10 23:05:14,040 - INFO - Successfully processed 021290282.wav
+2025-07-10 23:05:15,037 - INFO - gap单词: GET - YOUR，同化音素: tʃ，最大概率: 0.0665
+2025-07-10 23:05:15,858 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\021680154_alignment.txt
+2025-07-10 23:05:15,858 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\021680154_alignment.png
+2025-07-10 23:05:15,858 - INFO - Successfully processed 021680154.wav
+2025-07-10 23:05:17,076 - INFO - gap单词: NOT - USE，同化音素: tʃ，最大概率: 0.0006
+2025-07-10 23:05:18,374 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\021790168_alignment.txt
+2025-07-10 23:05:18,374 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\021790168_alignment.png
+2025-07-10 23:05:18,374 - INFO - Successfully processed 021790168.wav
+2025-07-10 23:05:19,305 - INFO - gap单词: WOULD - YOU，同化音素: dʒ，最大概率: 0.0048
+2025-07-10 23:05:20,170 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\022520067_alignment.txt
+2025-07-10 23:05:20,170 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\022520067_alignment.png
+2025-07-10 23:05:20,175 - INFO - Successfully processed 022520067.wav
+2025-07-10 23:05:20,998 - WARNING - words count mismatch on 100.0% of the lines (1/1)
+2025-07-10 23:05:21,142 - WARNING - words count mismatch on 100.0% of the lines (1/1)
+2025-07-10 23:05:21,152 - INFO - gap单词: COULD - YOU，同化音素: dʒ，最大概率: 0.8264
+2025-07-10 23:05:21,968 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\024300063_alignment.txt
+2025-07-10 23:05:21,968 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\024300063_alignment.png
+2025-07-10 23:05:21,973 - INFO - Successfully processed 024300063.wav
+2025-07-10 23:05:22,911 - INFO - gap单词: WHAT - YOU，同化音素: tʃ，最大概率: 0.0008
+2025-07-10 23:05:24,130 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\024500139_alignment.txt
+2025-07-10 23:05:24,135 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\024500139_alignment.png
+2025-07-10 23:05:24,135 - INFO - Successfully processed 024500139.wav
+2025-07-10 23:05:25,321 - INFO - gap单词: DIFFERENCE - YOU，同化音素: ʃ，最大概率: 0.0032
+2025-07-10 23:05:26,442 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\024510224_alignment.txt
+2025-07-10 23:05:26,442 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\024510224_alignment.png
+2025-07-10 23:05:26,447 - INFO - Successfully processed 024510224.wav
+2025-07-10 23:05:27,508 - INFO - gap单词: ROAST - YET，同化音素: tʃ，最大概率: 0.0001
+2025-07-10 23:05:28,753 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\025380152_alignment.txt
+2025-07-10 23:05:28,753 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\025380152_alignment.png
+2025-07-10 23:05:28,753 - INFO - Successfully processed 025380152.wav
+2025-07-10 23:05:30,883 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\027400146_alignment.txt
+2025-07-10 23:05:30,883 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\027400146_alignment.png
+2025-07-10 23:05:30,884 - INFO - Successfully processed 027400146.wav
+2025-07-10 23:05:31,968 - INFO - gap单词: IT - YOURSELF，同化音素: tʃ，最大概率: 0.00072025-07-10 23:05:32,890 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\028920235_alignment.txt
+2025-07-10 23:05:32,890 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\028920235_alignment.png
+2025-07-10 23:05:32,891 - INFO - Successfully processed 028920235.wav
+2025-07-10 23:05:33,980 - INFO - gap单词: PERHAPS - YOU，同化音素: ʃ，最大概率: 0.0008
+2025-07-10 23:05:35,185 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\028970221_alignment.txt
+2025-07-10 23:05:35,185 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\028970221_alignment.png
+2025-07-10 23:05:35,185 - INFO - Successfully processed 028970221.wav
+2025-07-10 23:05:37,261 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\029810135_alignment.txt
+2025-07-10 23:05:37,261 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\029810135_alignment.png
+2025-07-10 23:05:37,261 - INFO - Successfully processed 029810135.wav
+2025-07-10 23:05:38,362 - INFO - gap单词: WOULD - YOU，同化音素: dʒ，最大概率: 0.0022
+2025-07-10 23:05:39,244 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\030210175_alignment.txt
+2025-07-10 23:05:39,245 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\030210175_alignment.png
+2025-07-10 23:05:39,245 - INFO - Successfully processed 030210175.wav
+2025-07-10 23:05:40,411 - INFO - gap单词: MISS - YOU，同化音素: ʃ，最大概率: 0.0062
+2025-07-10 23:05:41,287 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\032080150_alignment.txt
+2025-07-10 23:05:41,287 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\032080150_alignment.png
+2025-07-10 23:05:41,287 - INFO - Successfully processed 032080150.wav
+2025-07-10 23:05:43,189 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\051950154_alignment.txt
+2025-07-10 23:05:43,189 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\051950154_alignment.png
+2025-07-10 23:05:43,189 - INFO - Successfully processed 051950154.wav
+2025-07-10 23:05:44,216 - INFO - gap单词: GUESS - YOU，同化音素: ʃ，最大概率: 0.0080
+2025-07-10 23:05:45,144 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\054060091_alignment.txt
+2025-07-10 23:05:45,145 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\054060091_alignment.png
+2025-07-10 23:05:45,145 - INFO - Successfully processed 054060091.wav
+2025-07-10 23:05:46,909 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\054240079_alignment.txt
+2025-07-10 23:05:46,909 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\054240079_alignment.png
+2025-07-10 23:05:46,912 - INFO - Successfully processed 054240079.wav
+2025-07-10 23:05:47,787 - INFO - gap单词: PLEASE - YOU，同化音素: ʒ，最大概率: 0.0028
+2025-07-10 23:05:48,557 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\069120123_alignment.txt
+2025-07-10 23:05:48,562 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\069120123_alignment.png
+2025-07-10 23:05:48,562 - INFO - Successfully processed 069120123.wav
+2025-07-10 23:05:49,932 - INFO - gap单词: AS - YOU，同化音素: ʒ，最大概率: 0.0009
+2025-07-10 23:05:51,107 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\080630053_alignment.txt
+2025-07-10 23:05:51,108 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\080630053_alignment.png
+2025-07-10 23:05:51,108 - INFO - Successfully processed 080630053.wav
+2025-07-10 23:05:52,085 - INFO - gap单词: NOT - YET，同化音素: tʃ，最大概率: 0.0030
+2025-07-10 23:05:52,926 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\081530165_alignment.txt
+2025-07-10 23:05:52,927 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\081530165_alignment.png
+2025-07-10 23:05:52,927 - INFO - Successfully processed 081530165.wav
+2025-07-10 23:05:53,859 - INFO - gap单词: THAT - YOU，同化音素: tʃ，最大概率: 0.0005
+2025-07-10 23:05:54,782 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\085840086_alignment.txt
+2025-07-10 23:05:54,782 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\085840086_alignment.png
+2025-07-10 23:05:54,782 - INFO - Successfully processed 085840086.wav
+2025-07-10 23:05:55,802 - INFO - gap单词: IS - YOUR，同化音素: ʒ，最大概率: 0.0009
+2025-07-10 23:05:58,708 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\085840092_alignment.txt
+2025-07-10 23:05:58,708 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\085840092_alignment.png
+2025-07-10 23:05:58,709 - INFO - Successfully processed 085840092.wav
+2025-07-10 23:05:59,738 - INFO - gap单词: IS - YOUR，同化音素: ʒ，最大概率: 0.0046
+2025-07-10 23:06:00,685 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\085840117_alignment.txt
+2025-07-10 23:06:00,686 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\085840117_alignment.png
+2025-07-10 23:06:00,686 - INFO - Successfully processed 085840117.wav
+2025-07-10 23:06:01,540 - INFO - gap单词: PUT - YOU，同化音素: tʃ，最大概率: 0.0002
+2025-07-10 23:06:02,369 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\085850101_alignment.txt
+2025-07-10 23:06:02,369 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\085850101_alignment.png
+2025-07-10 23:06:02,369 - INFO - Successfully processed 085850101.wav
+2025-07-10 23:06:03,663 - INFO - gap单词: LOVED - YOU，同化音素: dʒ，最大概率: 0.0005
+2025-07-10 23:06:04,706 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\091070038_alignment.txt
+2025-07-10 23:06:04,706 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\091070038_alignment.png
+2025-07-10 23:06:04,706 - INFO - Successfully processed 091070038.wav
+2025-07-10 23:06:05,558 - INFO - gap单词: PRIZE - YOU，同化音素: ʒ，最大概率: 0.0022
+2025-07-10 23:06:06,422 - INFO - Alignment saved to D:\study\研究生\研究方向\新的文件\
+数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\091070135_alignment.txt
+2025-07-10 23:06:06,422 - INFO - Visualization saved to D:\study\研究生\研究方向\新的文
+件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\Y_LINKING_withSilence_withOpenSmile_noFixedWindow\091070135_alignment.png

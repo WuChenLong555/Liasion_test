@@ -1,0 +1,1791 @@
+{
+  "SA1.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SA1.wav",
+    "original_text": "She had your dark suit in greasy wash water all year.",
+    "original_phones": "ʃ iː h æ d j ʊɹ d ɑːɹ k s uː t ɪ n ɡ ɹ iː z i w ɑː ʃ w ɔː ɾ ɚ ɹ ɔː l j ɪɹ",
+    "decoded_text": "ʃ iː h æ d j ɚ d ɑːɹ k s uː ɾ ɪ n ɡ ɹ iː s i w ɑː ʃ w ɑː ɾ ɚ ɹ ɑː l j ɪɹ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 27,
+      "substitution": 5,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 27,
+          "pos2": 27,
+          "from": "ʊɹ",
+          "to": "ɚ"
+        },
+        {
+          "pos1": 51,
+          "pos2": 51,
+          "from": "t",
+          "to": "ɾ"
+        },
+        {
+          "pos1": 75,
+          "pos2": 75,
+          "from": "z",
+          "to": "s"
+        },
+        {
+          "pos1": 99,
+          "pos2": 99,
+          "from": "ɔː",
+          "to": "ɑː"
+        },
+        {
+          "pos1": 115,
+          "pos2": 115,
+          "from": "ɔː",
+          "to": "ɑː"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 32,
+      "decoded_phones_len": 32
+    },
+    "accuracy": 0.84375,
+    "cost_per_phone": 0.2209708691207961
+  },
+  "SA2.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SA2.wav",
+    "original_text": "Don't ask me to carry an oily rag like that.",
+    "original_phones": "d oʊ n t æ s k m iː t ə k æ ɹ i ɐ n ɔɪ l i ɹ æ ɡ l aɪ k ð æ t",
+    "decoded_text": "d oʊ n æ s m iː d ə k æ ɹ i ɐ n oɪ l i ɹ æ ɡ l aɪ k ð æ t",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 25,
+      "substitution": 2,
+      "deletion": 2,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 39,
+          "pos2": 31,
+          "from": "t",
+          "to": "d"
+        },
+        {
+          "pos1": 71,
+          "pos2": 63,
+          "from": "ɔɪ",
+          "to": "oɪ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 15,
+          "phone": "t"
+        },
+        {
+          "pos1": 27,
+          "phone": "k"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 29,
+      "decoded_phones_len": 27
+    },
+    "accuracy": 0.8620689655172413,
+    "cost_per_phone": 0.1950639396376683
+  },
+  "SI476.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI476.wav",
+    "original_text": "So, if anybody solicits by phone, make sure you mail the dough to the above.",
+    "original_phones": "s oʊ ɪ f ɛ n ɪ b ɑː d i s ə l ɪ s ɪ t s b aɪ f oʊ n m eɪ k ʃ ʊɹ j uː m eɪ l ð ə d oʊ t ə ð ɪ ə b ʌ v",
+    "decoded_text": "s oʊ ɪ f ɛ n i b ʌ d i s ə l ɪ s ɪ t s b aɪ f oʊ n m eɪ k ʃ ɜː j uː m eɪ l ð ə d oʊ t ə ð ɪ ɐ b ʌ v",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 42,
+      "substitution": 4,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 27,
+          "pos2": 27,
+          "from": "ɪ",
+          "to": "i"
+        },
+        {
+          "pos1": 35,
+          "pos2": 35,
+          "from": "ɑː",
+          "to": "ʌ"
+        },
+        {
+          "pos1": 115,
+          "pos2": 115,
+          "from": "ʊɹ",
+          "to": "ɜː"
+        },
+        {
+          "pos1": 171,
+          "pos2": 171,
+          "from": "ə",
+          "to": "ɐ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 46,
+      "decoded_phones_len": 46
+    },
+    "accuracy": 0.9130434782608695,
+    "cost_per_phone": 0.12297509238026914
+  },
+  "SI481.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI481.wav",
+    "original_text": "This, he added, brought about petty jealousies and petty personal grievances.",
+    "original_phones": "ð ɪ s h iː æ d ᵻ d b ɹ ɔː t ɐ b aʊ t p ɛ ɾ i dʒ ɛ l ə s i z æ n d p ɛ ɾ i p ɜː s ə n əl ɡ ɹ iː v ə n s ᵻ z",
+    "decoded_text": "ð ɪ s h iː æ d ᵻ d b ɹ ɑː ɾ ɐ b aʊ t p ɛ ɾ i dʒ ɛ l ə s i z æ n d p ɛ ɾ i p ɜː s ə n əl ɡ ɹ iː v ə n s ɪ z",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 47,
+      "substitution": 3,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 47,
+          "pos2": 47,
+          "from": "ɔː",
+          "to": "ɑː"
+        },
+        {
+          "pos1": 51,
+          "pos2": 51,
+          "from": "t",
+          "to": "ɾ"
+        },
+        {
+          "pos1": 195,
+          "pos2": 195,
+          "from": "ᵻ",
+          "to": "ɪ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 50,
+      "decoded_phones_len": 50
+    },
+    "accuracy": 0.94,
+    "cost_per_phone": 0.08485281374238571
+  },
+  "SI489.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI489.wav",
+    "original_text": "We must be ready for any needed sacrifice.",
+    "original_phones": "w iː m ʌ s t b iː ɹ ɛ d i f ɔː ɹ ɛ n i n iː d ᵻ d s æ k ɹ ᵻ f aɪ s",
+    "decoded_text": "w iː m ʌ s t b i ɹ ɛ d i f ɔːɹ ɹ ɛ n i n iː d ᵻ d s æ k ɹ ɪ f aɪ s",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 28,
+      "substitution": 3,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 31,
+          "pos2": 31,
+          "from": "iː",
+          "to": "i"
+        },
+        {
+          "pos1": 55,
+          "pos2": 55,
+          "from": "ɔː",
+          "to": "ɔːɹ"
+        },
+        {
+          "pos1": 111,
+          "pos2": 111,
+          "from": "ᵻ",
+          "to": "ɪ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 31,
+      "decoded_phones_len": 31
+    },
+    "accuracy": 0.9032258064516129,
+    "cost_per_phone": 0.13685937700384793
+  },
+  "SI504.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI504.wav",
+    "original_text": "Where do you put the lighter fluid, ha, ha?",
+    "original_phones": "w ɛɹ d uː j uː p ʊ t ð ə l aɪ ɾ ɚ f l uː ɪ d h ɑː h ɑː",
+    "decoded_text": "w ɜː d ᵻ j uː p ʊ t ð ə l aɪ ɾ ɚ f l uː ɪ d h ɑː h ɑː",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 22,
+      "substitution": 2,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 7,
+          "pos2": 7,
+          "from": "ɛɹ",
+          "to": "ɜː"
+        },
+        {
+          "pos1": 15,
+          "pos2": 15,
+          "from": "uː",
+          "to": "ᵻ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 24,
+      "decoded_phones_len": 24
+    },
+    "accuracy": 0.9166666666666666,
+    "cost_per_phone": 0.11785113019775793
+  },
+  "SI514.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI514.wav",
+    "original_text": "You're afraid to talk to a guy you idolize.",
+    "original_phones": "j ʊ ɹ ɐ f ɹ eɪ d t ə t ɔː k t ʊ ɐ ɡ aɪ j uː aɪ d əl aɪ z",
+    "decoded_text": "j ɔːɹ ɹ ɐ f ɹ eɪ d t ə t ɑː k t ʊ ɐ ɡ aɪ j uː aɪ d əl l aɪ z",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 23,
+      "substitution": 2,
+      "deletion": 0,
+      "insertion": 1
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 7,
+          "pos2": 7,
+          "from": "ʊ",
+          "to": "ɔːɹ"
+        },
+        {
+          "pos1": 47,
+          "pos2": 47,
+          "from": "ɔː",
+          "to": "ɑː"
+        }
+      ],
+      "deletions": [],
+      "insertions": [
+        {
+          "pos2": 95,
+          "phone": "l"
+        }
+      ]
+    },
+    "lengths": {
+      "standard_phones_len": 25,
+      "decoded_phones_len": 26
+    },
+    "accuracy": 0.92,
+    "cost_per_phone": 0.16317848796612638
+  },
+  "SI537.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI537.wav",
+    "original_text": "It is one of the rare public ventures here on which nearly everyone is agreed.",
+    "original_phones": "ɪ ɾ ɪ z w ʌ n ʌ v ð ə ɹ ɛɹ p ʌ b l ɪ k v ɛ n tʃ ɚ z h ɪ ɹ ɔ n w ɪ tʃ n ɪɹ l i ɛ v ɹ ɪ w ʌ n ɪ z ɐ ɡ ɹ iː d",
+    "decoded_text": "ɪ ɾ ɪ z w ʌ n ʌ v ð ə ɹ ɛɹ p ʌ b l ɪ k v ɛ n tʃ ɚ z h ɪ ɹ ɔ n w ɪ tʃ n ɪɹ l i ɛ v ɹ i w ʌ n ɪ z ɐ ɡ ɹ iː d",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 50,
+      "substitution": 1,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 163,
+          "pos2": 163,
+          "from": "ɪ",
+          "to": "i"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 51,
+      "decoded_phones_len": 51
+    },
+    "accuracy": 0.9803921568627451,
+    "cost_per_phone": 0.0277296776935901
+  },
+  "SI541.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI541.wav",
+    "original_text": "It helps those people who help themselves.",
+    "original_phones": "ɪ t h ɛ l p s ð oʊ z p iː p əl h uː h ɛ l p ð ɛ m s ɛ l v z",
+    "decoded_text": "ɪ ɾ h ɛ l p s ð oʊ z p iː p əl l h uː h ɛ l p ð ə m s ɛ l v z",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 26,
+      "substitution": 2,
+      "deletion": 0,
+      "insertion": 1
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 7,
+          "pos2": 7,
+          "from": "t",
+          "to": "ɾ"
+        },
+        {
+          "pos1": 87,
+          "pos2": 91,
+          "from": "ɛ",
+          "to": "ə"
+        }
+      ],
+      "deletions": [],
+      "insertions": [
+        {
+          "pos2": 59,
+          "phone": "l"
+        }
+      ]
+    },
+    "lengths": {
+      "standard_phones_len": 28,
+      "decoded_phones_len": 29
+    },
+    "accuracy": 0.9285714285714286,
+    "cost_per_phone": 0.14629795472825122
+  },
+  "SI570.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI570.wav",
+    "original_text": "The bristles are soft enough to massage the gums and not scratch the enamel.",
+    "original_phones": "ð ə b ɹ ɪ s əl z ɑːɹ s ɔ f t ɪ n ʌ f t ə m ɐ s ɑː ʒ ð ə ɡ ʌ m z æ n d n ɑː t s k ɹ æ tʃ ð ɪ ɪ n æ m əl",
+    "decoded_text": "ð ə b ɹ ɪ s əl z ɑːɹ s ɑː f t ɪ n ʌ f t ə m ɪ s ɑː dʒ ð ə ɡ ʌ m z æ n d n ɑː t s k ɹ æ tʃ ð ɪ ɪ n æ m əl",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 45,
+      "substitution": 3,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 43,
+          "pos2": 43,
+          "from": "ɔ",
+          "to": "ɑː"
+        },
+        {
+          "pos1": 83,
+          "pos2": 83,
+          "from": "ɐ",
+          "to": "ɪ"
+        },
+        {
+          "pos1": 95,
+          "pos2": 95,
+          "from": "ʒ",
+          "to": "dʒ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 48,
+      "decoded_phones_len": 48
+    },
+    "accuracy": 0.9375,
+    "cost_per_phone": 0.08838834764831845
+  },
+  "SI573.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI573.wav",
+    "original_text": "Teaching guides are included with each record.",
+    "original_phones": "t iː tʃ ɪ ŋ ɡ aɪ d z ɑː ɹ ɪ ŋ k l uː d ᵻ d w ɪ ð iː tʃ ɹ ɛ k ɚ d",
+    "decoded_text": "t iː tʃ ɪ ŋ ɡ aɪ d z ɑːɹ ɹ ɪ ŋ k l uː d ᵻ d w ɪ ð iː tʃ ɹ ɛ k ɚ d",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 28,
+      "substitution": 1,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 39,
+          "pos2": 39,
+          "from": "ɑː",
+          "to": "ɑːɹ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 29,
+      "decoded_phones_len": 29
+    },
+    "accuracy": 0.9655172413793104,
+    "cost_per_phone": 0.048765984909417075
+  },
+  "SI574.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI574.wav",
+    "original_text": "It motivates his behavior.",
+    "original_phones": "ɪ t m oʊ ɾ ᵻ v eɪ t s h ɪ z b ᵻ h eɪ v j ɚ",
+    "decoded_text": "ɪ t m oʊ ɾ ᵻ v eɪ t s h ɪ z b ɪ h eɪ v j ɚ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 19,
+      "substitution": 1,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 59,
+          "pos2": 59,
+          "from": "ᵻ",
+          "to": "ɪ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 20,
+      "decoded_phones_len": 20
+    },
+    "accuracy": 0.95,
+    "cost_per_phone": 0.07071067811865475
+  },
+  "SI601.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI601.wav",
+    "original_text": "But that explanation is only partly true.",
+    "original_phones": "b ʌ t ð æ t ɛ k s p l ɐ n eɪ ʃ ə n ɪ z oʊ n l i p ɑːɹ t l i t ɹ uː",
+    "decoded_text": "b ʌ t ð æ ɾ ɛ k s p l ə n eɪ ʃ ə n ɪ z oʊ n l i p ɑːɹ t l i t ɹ uː",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 29,
+      "substitution": 2,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 23,
+          "pos2": 23,
+          "from": "t",
+          "to": "ɾ"
+        },
+        {
+          "pos1": 47,
+          "pos2": 47,
+          "from": "ɐ",
+          "to": "ə"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 31,
+      "decoded_phones_len": 31
+    },
+    "accuracy": 0.9354838709677419,
+    "cost_per_phone": 0.09123958466923195
+  },
+  "SI632.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI632.wav",
+    "original_text": "The orchestra was obviously on its mettle and it played most responsively.",
+    "original_phones": "ð ɪ ɔːɹ k ᵻ s t ɹ ə w ʌ z ɑː b v iə s l i ɔ n ɪ t s m ɛ ɾ əl æ n d ɪ t p l eɪ d m oʊ s t ɹ ᵻ s p ɑː n s ɪ v l i",
+    "decoded_text": "ð ɪ ɔːɹ k ɪ s t ɹ ɚ w ʌ z a b v i ə s l i ɔ n ɪ t s m ɛ d əl æ n d ɪ t p l eɪ d m oʊ s t ɹ ɪ s p ɑː n s ɪ v l i",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 46,
+      "substitution": 6,
+      "deletion": 0,
+      "insertion": 1
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 19,
+          "pos2": 19,
+          "from": "ᵻ",
+          "to": "ɪ"
+        },
+        {
+          "pos1": 35,
+          "pos2": 35,
+          "from": "ə",
+          "to": "ɚ"
+        },
+        {
+          "pos1": 51,
+          "pos2": 51,
+          "from": "ɑː",
+          "to": "a"
+        },
+        {
+          "pos1": 63,
+          "pos2": 63,
+          "from": "iə",
+          "to": "i"
+        },
+        {
+          "pos1": 107,
+          "pos2": 111,
+          "from": "ɾ",
+          "to": "d"
+        },
+        {
+          "pos1": 171,
+          "pos2": 175,
+          "from": "ᵻ",
+          "to": "ɪ"
+        }
+      ],
+      "deletions": [],
+      "insertions": [
+        {
+          "pos2": 67,
+          "phone": "ə"
+        }
+      ]
+    },
+    "lengths": {
+      "standard_phones_len": 52,
+      "decoded_phones_len": 53
+    },
+    "accuracy": 0.8846153846153846,
+    "cost_per_phone": 0.1867829233322956
+  },
+  "SI652.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI652.wav",
+    "original_text": "Just what is meant by spirit and by matter?",
+    "original_phones": "dʒ ʌ s t w ʌ t ɪ z m ɛ n t b aɪ s p ɪ ɹ ɪ t æ n d b aɪ m æ ɾ ɚ",
+    "decoded_text": "dʒ ʌ s t w ʌ ɾ ɪ z m ɛ n t b aɪ s p ɪ ɹ ɪ ɾ æ n d b aɪ m æ ɾ ɚ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 28,
+      "substitution": 2,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 27,
+          "pos2": 27,
+          "from": "t",
+          "to": "ɾ"
+        },
+        {
+          "pos1": 83,
+          "pos2": 83,
+          "from": "t",
+          "to": "ɾ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 30,
+      "decoded_phones_len": 30
+    },
+    "accuracy": 0.9333333333333333,
+    "cost_per_phone": 0.09428090415820635
+  },
+  "SI655.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI655.wav",
+    "original_text": "Yet the spirit which lives in community is not identical with the community.",
+    "original_phones": "j ɛ t ð ə s p ɪ ɹ ɪ t w ɪ tʃ l ɪ v z ɪ n k ə m j uː n ᵻ ɾ i ɪ z n ɑː t aɪ d ɛ n t ɪ k əl w ɪ ð ð ə k ə m j uː n ᵻ ɾ i",
+    "decoded_text": "j ɛ t ð ə s p ɪ ɹ ɪ t w ɪ tʃ l ɪ v z ɪ n k ə m j uː n ɪ ɾ i ɪ z n ɑː ɾ aɪ d ɛ n ɪ k əl w ɪ ð ð ə k ə m j uː n ɪ ɾ i",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 52,
+      "substitution": 3,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 107,
+          "pos2": 107,
+          "from": "ᵻ",
+          "to": "ɪ"
+        },
+        {
+          "pos1": 135,
+          "pos2": 135,
+          "from": "t",
+          "to": "ɾ"
+        },
+        {
+          "pos1": 215,
+          "pos2": 211,
+          "from": "ᵻ",
+          "to": "ɪ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 155,
+          "phone": "t"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 56,
+      "decoded_phones_len": 55
+    },
+    "accuracy": 0.9285714285714286,
+    "cost_per_phone": 0.10101525445522108
+  },
+  "SI658.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI658.wav",
+    "original_text": "The straight line would symbolize its uniqueness, the circle of universality.",
+    "original_phones": "ð ə s t ɹ eɪ t l aɪ n w ʊ d s ɪ m b əl aɪ z ɪ t s j uː n iː k n ə s ð ə s ɜː k əl ʌ v j uː n ɪ v ɜː s æ l ᵻ ɾ i",
+    "decoded_text": "ð ə s t ɹ eɪ t l aɪ n w ə d s ɪ m b əl l aɪ z ɪ t s j uː n iː k n ə s ð ə s ɜː k əl l ɪ t s j uː n ɪ v ɜː s æ l ə ɾ i",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 47,
+      "substitution": 4,
+      "deletion": 0,
+      "insertion": 3
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 47,
+          "pos2": 47,
+          "from": "ʊ",
+          "to": "ə"
+        },
+        {
+          "pos1": 151,
+          "pos2": 155,
+          "from": "ʌ",
+          "to": "l"
+        },
+        {
+          "pos1": 155,
+          "pos2": 159,
+          "from": "v",
+          "to": "ɪ"
+        },
+        {
+          "pos1": 195,
+          "pos2": 207,
+          "from": "ᵻ",
+          "to": "ə"
+        }
+      ],
+      "deletions": [],
+      "insertions": [
+        {
+          "pos2": 75,
+          "phone": "l"
+        },
+        {
+          "pos2": 163,
+          "phone": "t"
+        },
+        {
+          "pos2": 167,
+          "phone": "s"
+        }
+      ]
+    },
+    "lengths": {
+      "standard_phones_len": 51,
+      "decoded_phones_len": 54
+    },
+    "accuracy": 0.9215686274509803,
+    "cost_per_phone": 0.18332398030762345
+  },
+  "SI663.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI663.wav",
+    "original_text": "Satellites, sputniks, rockets, balloons; what next?",
+    "original_phones": "s æ ɾ ə l aɪ t s s p ʌ t n ɪ k s ɹ ɑː k ɪ t s b ə l uː n z w ʌ t n ɛ k s t",
+    "decoded_text": "s æ ɾ ᵻ l aɪ t s b ʌ t n ɪ k s ɹ ɑː k ɪ t s b ə l uː n z w ʌ t n ɛ k s t",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 33,
+      "substitution": 2,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 15,
+          "pos2": 15,
+          "from": "ə",
+          "to": "ᵻ"
+        },
+        {
+          "pos1": 35,
+          "pos2": 35,
+          "from": "s",
+          "to": "b"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 39,
+          "phone": "p"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 36,
+      "decoded_phones_len": 35
+    },
+    "accuracy": 0.9166666666666666,
+    "cost_per_phone": 0.11785113019775793
+  },
+  "SI679.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI679.wav",
+    "original_text": "He is not talking in the main about probabilities, risks and danger in general.",
+    "original_phones": "h iː ɪ z n ɑː t t ɔː k ɪ ŋ ɪ n ð ə m eɪ n ɐ b aʊ t p ɹ ɑː b ə b ɪ l ᵻ ɾ i z ɹ ɪ s k s æ n d d eɪ n dʒ ɚ ɹ ɪ n dʒ ɛ n ɚ ɹ əl",
+    "decoded_text": "h iː ɪ z n ɑː t t ɑː k ɪ ŋ ɪ n ð ə m eɪ n ɐ b aʊ t p ɹ ɑː b ə b ɪ l ɪ ɾ i z ɹ ɪ s k s æ n d d eɪ n dʒ ɚ ɹ ɪ n dʒ ɛ n ɚ ɹ əl",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 55,
+      "substitution": 2,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 35,
+          "pos2": 35,
+          "from": "ɔː",
+          "to": "ɑː"
+        },
+        {
+          "pos1": 127,
+          "pos2": 127,
+          "from": "ᵻ",
+          "to": "ɪ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 57,
+      "decoded_phones_len": 57
+    },
+    "accuracy": 0.9649122807017544,
+    "cost_per_phone": 0.049621528504319126
+  },
+  "SI697.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI697.wav",
+    "original_text": "But from the start they had two important ingredients: sincerity and realism.",
+    "original_phones": "b ʌ t f ɹ ʌ m ð ə s t ɑːɹ t ð eɪ h æ d t uː ɪ m p ɔːɹ t ə n t ɪ ŋ ɡ ɹ iː d iə n t s s ɪ n s ɛ ɹ ᵻ ɾ i æ n d ɹ iː ə l ɪ z ə m",
+    "decoded_text": "b ʌ t f ɹ ʌ m ð ə s t ɑːɹ t ð eɪ h æ d t uː ɪ m p ɔːɹ t ə n ɪ ŋ ɡ ɹ eɪ d ɪ ə n t s ɪ n s ɛ ɹ ɪ ɾ i æ n d ɹ iː əl l ɪ z ə m",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 52,
+      "substitution": 4,
+      "deletion": 2,
+      "insertion": 1
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 131,
+          "pos2": 127,
+          "from": "iː",
+          "to": "eɪ"
+        },
+        {
+          "pos1": 139,
+          "pos2": 135,
+          "from": "iə",
+          "to": "ɪ"
+        },
+        {
+          "pos1": 179,
+          "pos2": 175,
+          "from": "ᵻ",
+          "to": "ɪ"
+        },
+        {
+          "pos1": 211,
+          "pos2": 207,
+          "from": "ə",
+          "to": "əl"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 111,
+          "phone": "t"
+        },
+        {
+          "pos1": 155,
+          "phone": "s"
+        }
+      ],
+      "insertions": [
+        {
+          "pos2": 139,
+          "phone": "ə"
+        }
+      ]
+    },
+    "lengths": {
+      "standard_phones_len": 58,
+      "decoded_phones_len": 57
+    },
+    "accuracy": 0.896551724137931,
+    "cost_per_phone": 0.17068094718295979
+  },
+  "SI700.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI700.wav",
+    "original_text": "You're so preoccupied that you've let your faith grow dim.",
+    "original_phones": "j ʊɹ s oʊ p ɹ ɪ ɑː k j ʊ p aɪ d ð æ t j uː v l ɛ t j ʊɹ f eɪ θ ɡ ɹ oʊ d ɪ m",
+    "decoded_text": "j ɔːɹ s s oʊ p ɹ iː ɑː k j uː p aɪ d ð æ t j uː v l ɛ t j ɔːɹ f eɪ θ ɡ ɹ oʊ d ɪ m",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 30,
+      "substitution": 4,
+      "deletion": 0,
+      "insertion": 1
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 7,
+          "pos2": 7,
+          "from": "ʊɹ",
+          "to": "ɔːɹ"
+        },
+        {
+          "pos1": 27,
+          "pos2": 31,
+          "from": "ɪ",
+          "to": "iː"
+        },
+        {
+          "pos1": 43,
+          "pos2": 47,
+          "from": "ʊ",
+          "to": "uː"
+        },
+        {
+          "pos1": 99,
+          "pos2": 103,
+          "from": "ʊɹ",
+          "to": "ɔːɹ"
+        }
+      ],
+      "deletions": [],
+      "insertions": [
+        {
+          "pos2": 15,
+          "phone": "s"
+        }
+      ]
+    },
+    "lengths": {
+      "standard_phones_len": 34,
+      "decoded_phones_len": 35
+    },
+    "accuracy": 0.8823529411764706,
+    "cost_per_phone": 0.20203050891044216
+  },
+  "SI703.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI703.wav",
+    "original_text": "It was muscular but it wasn't symmetrical.",
+    "original_phones": "ɪ t w ʌ z m ʌ s k j ʊ l ɚ b ʌ t ɪ t w ʌ z n̩ t s ɪ m ɛ t ɹ ɪ k əl",
+    "decoded_text": "ɪ t w ʌ z m ʌ s k uː l ɚ b ʌ ɾ ɪ t w ʌ z ə n t s ɪ m ɛ t ɹ ɪ k əl",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 28,
+      "substitution": 3,
+      "deletion": 1,
+      "insertion": 1
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 39,
+          "pos2": 39,
+          "from": "j",
+          "to": "uː"
+        },
+        {
+          "pos1": 63,
+          "pos2": 59,
+          "from": "t",
+          "to": "ɾ"
+        },
+        {
+          "pos1": 87,
+          "pos2": 83,
+          "from": "n̩",
+          "to": "ə"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 43,
+          "phone": "ʊ"
+        }
+      ],
+      "insertions": [
+        {
+          "pos2": 87,
+          "phone": "n"
+        }
+      ]
+    },
+    "lengths": {
+      "standard_phones_len": 32,
+      "decoded_phones_len": 32
+    },
+    "accuracy": 0.875,
+    "cost_per_phone": 0.2209708691207961
+  },
+  "SI737.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI737.wav",
+    "original_text": "Have a test-run on the family first, to be sure timing and seasoning are right.",
+    "original_phones": "h æ v ɐ t ɛ s t ɹ ʌ n ɔ n ð ə f æ m ɪ l i f ɜː s t t ə b i ʃ ʊɹ t aɪ m ɪ ŋ æ n d s iː z ə n ɪ ŋ ɑːɹ ɹ aɪ t",
+    "decoded_text": "h æ v eɪ t ɛ s t ɹ ʌ n ɔ n ð ə f æ m l i f ɜː s t t ə b iː ʃ ɜː t aɪ m æ n ɪ n s iː z ə n ɪ ŋ ɑːɹ ɹ aɪ t",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 42,
+      "substitution": 6,
+      "deletion": 2,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 15,
+          "pos2": 15,
+          "from": "ɐ",
+          "to": "eɪ"
+        },
+        {
+          "pos1": 115,
+          "pos2": 111,
+          "from": "i",
+          "to": "iː"
+        },
+        {
+          "pos1": 123,
+          "pos2": 119,
+          "from": "ʊɹ",
+          "to": "ɜː"
+        },
+        {
+          "pos1": 139,
+          "pos2": 135,
+          "from": "ɪ",
+          "to": "æ"
+        },
+        {
+          "pos1": 143,
+          "pos2": 139,
+          "from": "ŋ",
+          "to": "n"
+        },
+        {
+          "pos1": 147,
+          "pos2": 143,
+          "from": "æ",
+          "to": "ɪ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 75,
+          "phone": "ɪ"
+        },
+        {
+          "pos1": 155,
+          "phone": "d"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 50,
+      "decoded_phones_len": 48
+    },
+    "accuracy": 0.84,
+    "cost_per_phone": 0.22627416997969527
+  },
+  "SI753.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI753.wav",
+    "original_text": "Make a paste of brown sugar and mustard and spread lightly over scored surface.",
+    "original_phones": "m eɪ k ɐ p eɪ s t ʌ v b ɹ aʊ n ʃ ʊ ɡ ɚ æ n d m ʌ s t ɚ d æ n d s p ɹ ɛ d l aɪ t l i oʊ v ɚ s k ɔːɹ d s ɜː f ɪ s",
+    "decoded_text": "m eɪ k ɐ p eɪ s t ʌ v b ɹ aʊ n ʃ ɪ ɡ ɚ ɹ æ n d m ʌ s t ɚ d æ n d s p ɹ ɛ d l aɪ l i oʊ v ɚ s k oʊ d s ɜː f ɪ s",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 49,
+      "substitution": 2,
+      "deletion": 1,
+      "insertion": 1
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 63,
+          "pos2": 63,
+          "from": "ʊ",
+          "to": "ɪ"
+        },
+        {
+          "pos1": 183,
+          "pos2": 183,
+          "from": "ɔːɹ",
+          "to": "oʊ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 151,
+          "phone": "t"
+        }
+      ],
+      "insertions": [
+        {
+          "pos2": 75,
+          "phone": "ɹ"
+        }
+      ]
+    },
+    "lengths": {
+      "standard_phones_len": 52,
+      "decoded_phones_len": 52
+    },
+    "accuracy": 0.9423076923076923,
+    "cost_per_phone": 0.10878565864408424
+  },
+  "SI765.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI765.wav",
+    "original_text": "Turn shaker upside down.",
+    "original_phones": "t ɜː n ʃ eɪ k ɚ ɹ ʌ p s aɪ d d aʊ n",
+    "decoded_text": "t ɜː n d ʃ eɪ k ɚ ʌ p s aɪ d d aʊ n",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 15,
+      "substitution": 0,
+      "deletion": 1,
+      "insertion": 1
+    },
+    "details": {
+      "substitutions": [],
+      "deletions": [
+        {
+          "pos1": 31,
+          "phone": "ɹ"
+        }
+      ],
+      "insertions": [
+        {
+          "pos2": 15,
+          "phone": "d"
+        }
+      ]
+    },
+    "lengths": {
+      "standard_phones_len": 16,
+      "decoded_phones_len": 16
+    },
+    "accuracy": 0.9375,
+    "cost_per_phone": 0.1767766952966369
+  },
+  "SI772.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI772.wav",
+    "original_text": "A cardboard pattern cut to fit inside holder will help to prevent warping.",
+    "original_phones": "ɐ k ɑːɹ d b ɔːɹ d p æ t ɚ n k ʌ t t ə f ɪ t ɪ n s aɪ d h oʊ l d ɚ w ɪ l h ɛ l p t ə p ɹ ɪ v ɛ n t w ɔːɹ p ɪ ŋ",
+    "decoded_text": "ɐ k ɑːɹ d b ɔːɹ d p æ ɾ ɚ n k ʌ t t ə f ɪ ɾ ɪ n s aɪ d h oʊ l d ɚ w ɪ l h ɛ l p t ə p ɹ ɪ v ɛ n t w oːɹ p ɪ ŋ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 48,
+      "substitution": 3,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 39,
+          "pos2": 39,
+          "from": "t",
+          "to": "ɾ"
+        },
+        {
+          "pos1": 79,
+          "pos2": 79,
+          "from": "t",
+          "to": "ɾ"
+        },
+        {
+          "pos1": 191,
+          "pos2": 191,
+          "from": "ɔːɹ",
+          "to": "oːɹ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 51,
+      "decoded_phones_len": 51
+    },
+    "accuracy": 0.9411764705882353,
+    "cost_per_phone": 0.0831890330807703
+  },
+  "SI778.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI778.wav",
+    "original_text": "Nor is she a wet boat.",
+    "original_phones": "n ɔː ɹ ɪ z ʃ iː ɐ w ɛ t b oʊ t",
+    "decoded_text": "n ɔːɹ ɹ ɪ z ʃ iː ɐ w ɛ t b oʊ t",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 13,
+      "substitution": 1,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 7,
+          "pos2": 7,
+          "from": "ɔː",
+          "to": "ɔːɹ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 14,
+      "decoded_phones_len": 14
+    },
+    "accuracy": 0.9285714285714286,
+    "cost_per_phone": 0.10101525445522108
+  },
+  "SI786.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI786.wav",
+    "original_text": "Don't lose the chuck key.",
+    "original_phones": "d oʊ n t l uː z ð ə tʃ ʌ k k iː",
+    "decoded_text": "d aʊ n t l uː z ð ə tʃ ɛ k k i",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 11,
+      "substitution": 3,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 7,
+          "pos2": 7,
+          "from": "oʊ",
+          "to": "aʊ"
+        },
+        {
+          "pos1": 43,
+          "pos2": 43,
+          "from": "ʌ",
+          "to": "ɛ"
+        },
+        {
+          "pos1": 55,
+          "pos2": 55,
+          "from": "iː",
+          "to": "i"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 14,
+      "decoded_phones_len": 14
+    },
+    "accuracy": 0.7857142857142857,
+    "cost_per_phone": 0.30304576336566325
+  },
+  "SI789.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI789.wav",
+    "original_text": "But problems cling to pools, as any pool owner knows.",
+    "original_phones": "b ʌ t p ɹ ɑː b l ə m z k l ɪ ŋ t ə p uː l z æ z ɛ n i p uː l oʊ n ɚ n oʊ z",
+    "decoded_text": "b ʌ t p ɹ ɑː b l ə m z k l ɪ ŋ t ə p uː l z æ z ɛ n i p uː l oʊ n ɚ n oʊ z",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 35,
+      "substitution": 0,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 35,
+      "decoded_phones_len": 35
+    },
+    "accuracy": 1.0,
+    "cost_per_phone": 0.0
+  },
+  "SI806.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI806.wav",
+    "original_text": "You need answers to four important questions.",
+    "original_phones": "j uː n iː d æ n s ɚ z t ə f ɔː ɹ ɪ m p ɔːɹ t ə n t k w ɛ s tʃ ə n z",
+    "decoded_text": "j uː n iː d æ n s ɚ z t ə f ɔːɹ ɹ ɪ m p ɔːɹ t ə n t k w ɛ ʃ tʃ ə n z",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 29,
+      "substitution": 2,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 55,
+          "pos2": 55,
+          "from": "ɔː",
+          "to": "ɔːɹ"
+        },
+        {
+          "pos1": 107,
+          "pos2": 107,
+          "from": "s",
+          "to": "ʃ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 31,
+      "decoded_phones_len": 31
+    },
+    "accuracy": 0.9354838709677419,
+    "cost_per_phone": 0.09123958466923195
+  },
+  "SI807.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI807.wav",
+    "original_text": "One of the most desirable features for park are beautiful views or scenery.",
+    "original_phones": "w ʌ n ʌ v ð ə m oʊ s t d ɪ z aɪɚ ɹ ə b əl f iː tʃ ɚ z f ɔːɹ p ɑːɹ k ɑːɹ b j uː ɾ i f əl v j uː z ɔːɹ s iː n ɚ ɹ i",
+    "decoded_text": "w ʌ n ʌ v ð ə m oʊ s d ɪ z aɪ ɹ ə b əl f iː tʃ ɚ z f ɜː ɹ ɐ p ɑːɹ k ɚ b j uː ɾ ɪ f əl v j uː z ɚ s iː n ɹ i",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 42,
+      "substitution": 4,
+      "deletion": 3,
+      "insertion": 2
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 107,
+          "pos2": 99,
+          "from": "ɔːɹ",
+          "to": "ɜː"
+        },
+        {
+          "pos1": 123,
+          "pos2": 123,
+          "from": "ɑːɹ",
+          "to": "ɚ"
+        },
+        {
+          "pos1": 143,
+          "pos2": 143,
+          "from": "i",
+          "to": "ɪ"
+        },
+        {
+          "pos1": 171,
+          "pos2": 171,
+          "from": "ɔːɹ",
+          "to": "ɚ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 43,
+          "phone": "t"
+        },
+        {
+          "pos1": 63,
+          "phone": "ɚ"
+        },
+        {
+          "pos1": 187,
+          "phone": "ɚ"
+        }
+      ],
+      "insertions": [
+        {
+          "pos2": 103,
+          "phone": "ɹ"
+        },
+        {
+          "pos2": 107,
+          "phone": "ɐ"
+        }
+      ]
+    },
+    "lengths": {
+      "standard_phones_len": 49,
+      "decoded_phones_len": 48
+    },
+    "accuracy": 0.8571428571428571,
+    "cost_per_phone": 0.25975351145628284
+  },
+  "SI825.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI825.wav",
+    "original_text": "What it does: aids in preventing foamy bloat.",
+    "original_phones": "w ʌ t ɪ t d ʌ z eɪ d z ɪ n p ɹ ɪ v ɛ n t ɪ ŋ f oʊ m i b l oʊ t",
+    "decoded_text": "w ʌ ɾ ɪ t d ʌ z eɪ d z ɪ n p ɹ ᵻ v ɛ n t ɪ ŋ f oʊ m i b l oʊ t",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 28,
+      "substitution": 2,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 11,
+          "pos2": 11,
+          "from": "t",
+          "to": "ɾ"
+        },
+        {
+          "pos1": 63,
+          "pos2": 63,
+          "from": "ɪ",
+          "to": "ᵻ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 30,
+      "decoded_phones_len": 30
+    },
+    "accuracy": 0.9333333333333333,
+    "cost_per_phone": 0.09428090415820635
+  },
+  "SI828.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI828.wav",
+    "original_text": "Drug's chemical name: dried rumen bacteria.",
+    "original_phones": "d ɹ ʌ ɡ z k ɛ m ɪ k əl n eɪ m d ɹ aɪ d ɹ uː m ə n b æ k t ɪ ɹ i ə",
+    "decoded_text": "d ɹ ʌ ɡ z k ɛ m ɪ k əl n eɪ m d ɹ aɪ d ɹ uː m ɪ n b æ k t ɪ ɹ i ɐ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 29,
+      "substitution": 2,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 87,
+          "pos2": 87,
+          "from": "ə",
+          "to": "ɪ"
+        },
+        {
+          "pos1": 123,
+          "pos2": 123,
+          "from": "ə",
+          "to": "ɐ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 31,
+      "decoded_phones_len": 31
+    },
+    "accuracy": 0.9354838709677419,
+    "cost_per_phone": 0.09123958466923195
+  },
+  "SI842.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI842.wav",
+    "original_text": "Are planning and strategy development emphasized sufficiently in your company?",
+    "original_phones": "ɑːɹ p l æ n ɪ ŋ æ n d s t ɹ æ ɾ ə dʒ i d ɪ v ɛ l ə p m ə n t ɛ m f ɐ s aɪ z d s ə f ɪ ʃ ə n t l i ɪ n j ʊɹ k ʌ m p ə n i",
+    "decoded_text": "ɑːɹ p l æ n ɪ ŋ æ n d s t ɹ æ ɾ ᵻ dʒ i d ɪ v ɛ l ə p m ə n t ɛ m f ə s aɪ z s ə f ɪ ʃ ə n t l i ɪ n j ɔːɹ k ʌ m p ə n i",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 54,
+      "substitution": 3,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 63,
+          "pos2": 63,
+          "from": "ə",
+          "to": "ᵻ"
+        },
+        {
+          "pos1": 131,
+          "pos2": 131,
+          "from": "ɐ",
+          "to": "ə"
+        },
+        {
+          "pos1": 203,
+          "pos2": 199,
+          "from": "ʊɹ",
+          "to": "ɔːɹ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 147,
+          "phone": "d",
+          "text": "爆破音丢失"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 58,
+      "decoded_phones_len": 57
+    },
+    "accuracy": 0.9310344827586207,
+    "cost_per_phone": 0.09753196981883415
+  },
+  "SI873.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI873.wav",
+    "original_text": "Be careful that you keep adequate coverage, but look for places to save money.",
+    "original_phones": "b iː k ɛɹ f əl ð æ t j uː k iː p æ d ɪ k w ə t k ʌ v ɚ ɹ ɪ dʒ b ʌ t l ʊ k f ɔːɹ p l eɪ s ᵻ z t ə s eɪ v m ʌ n i",
+    "decoded_text": "b i k ɛɹ f əl ð æ t j uː k iː p æ d ɪ k w ʌ t k ʌ v ɹ ɪ dʒ b ʌ t l ʊ k f ɚ p l eɪ s ᵻ z t ə s eɪ v m ʌ n i",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 47,
+      "substitution": 3,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 7,
+          "pos2": 7,
+          "from": "iː",
+          "to": "i"
+        },
+        {
+          "pos1": 79,
+          "pos2": 79,
+          "from": "ə",
+          "to": "ʌ"
+        },
+        {
+          "pos1": 143,
+          "pos2": 139,
+          "from": "ɔːɹ",
+          "to": "ɚ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 99,
+          "phone": "ɚ"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 51,
+      "decoded_phones_len": 50
+    },
+    "accuracy": 0.9215686274509803,
+    "cost_per_phone": 0.1109187107743604
+  },
+  "SI875.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI875.wav",
+    "original_text": "Look for these features which may mean you can save: duplicate coverage.",
+    "original_phones": "l ʊ k f ɔːɹ ð iː z f iː tʃ ɚ z w ɪ tʃ m eɪ m iː n j uː k æ n s eɪ v d uː p l ᵻ k eɪ t k ʌ v ɚ ɹ ɪ dʒ",
+    "decoded_text": "l ʊ k f ɜː ð iː z f iː tʃ ɚ z w ɪ tʃ m eɪ m iː n j uː k ə n s eɪ v d uː p l ɪ k ə t k ʌ v ɹ ɪ dʒ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 39,
+      "substitution": 4,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 19,
+          "pos2": 19,
+          "from": "ɔːɹ",
+          "to": "ɜː"
+        },
+        {
+          "pos1": 99,
+          "pos2": 99,
+          "from": "æ",
+          "to": "ə"
+        },
+        {
+          "pos1": 135,
+          "pos2": 135,
+          "from": "ᵻ",
+          "to": "ɪ"
+        },
+        {
+          "pos1": 143,
+          "pos2": 143,
+          "from": "eɪ",
+          "to": "ə"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 163,
+          "phone": "ɚ"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 44,
+      "decoded_phones_len": 43
+    },
+    "accuracy": 0.8863636363636364,
+    "cost_per_phone": 0.16070608663330627
+  },
+  "SI883.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI883.wav",
+    "original_text": "Any retaliatory gas attack would be airborne.",
+    "original_phones": "ɛ n i ɹ ᵻ t æ l ɪ ə t ɔː ɹ i ɡ æ s ɐ t æ k w ʊ d b iː ɛɹ b ɔːɹ n",
+    "decoded_text": "ɛ n i ɹ ɪ t æ l ə t ɔːɹ ɹ i ɡ æ s ə t æ k w ʊ d b i ɛɹ b ɔːɹ n",
+    "IS_LINKING": true,
+    "counts": {
+      "match": 25,
+      "substitution": 4,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 19,
+          "pos2": 19,
+          "from": "ᵻ",
+          "to": "ɪ"
+        },
+        {
+          "pos1": 47,
+          "pos2": 43,
+          "from": "ɔː",
+          "to": "ɔːɹ"
+        },
+        {
+          "pos1": 71,
+          "pos2": 67,
+          "from": "ɐ",
+          "to": "ə"
+        },
+        {
+          "pos1": 103,
+          "pos2": 99,
+          "from": "iː",
+          "to": "i"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 35,
+          "phone": "ɪ"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 30,
+      "decoded_phones_len": 29
+    },
+    "accuracy": 0.8333333333333334,
+    "cost_per_phone": 0.23570226039551584
+  },
+  "SI886.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI886.wav",
+    "original_text": "He snatched at it savagely.",
+    "original_phones": "h iː s n æ tʃ t æ ɾ ɪ t s æ v ɪ dʒ l i",
+    "decoded_text": "h iː s n æ tʃ t æ ɾ ɪ t s æ v ɪ dʒ ᵻ l i",
+    "IS_LINKING": true,
+    "counts": {
+      "match": 18,
+      "substitution": 0,
+      "deletion": 0,
+      "insertion": 1
+    },
+    "details": {
+      "substitutions": [],
+      "deletions": [],
+      "insertions": [
+        {
+          "pos2": 67,
+          "phone": "ᵻ"
+        }
+      ]
+    },
+    "lengths": {
+      "standard_phones_len": 18,
+      "decoded_phones_len": 19
+    },
+    "accuracy": 1.0,
+    "cost_per_phone": 0.0744322927564787
+  },
+  "SI900.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI900.wav",
+    "original_text": "Sprouted grains and seeds are used in salads and dishes such as chop suey.",
+    "original_phones": "s p ɹ aʊ ɾ ᵻ d ɡ ɹ eɪ n z æ n d s iː d z ɑːɹ j uː z d ɪ n s æ l ə d z æ n d d ɪ ʃ ᵻ z s ʌ tʃ  ɐ z tʃ ɑː p s uː i",
+    "decoded_text": "s p ɹ aʊ ɾ ᵻ d ɡ ɹ eɪ n z æ n d s iː d z ɑːɹ j uː z d ɪ n d s æ l ᵻ d z æ n d d ɪ ʃ ᵻ z s ʌ tʃ æ z tʃ ɑː p s uː i",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 49,
+      "substitution": 2,
+      "deletion": 0,
+      "insertion": 1
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 119,
+          "pos2": 123,
+          "from": "ə",
+          "to": "ᵻ"
+        },
+        {
+          "pos1": 175,
+          "pos2": 179,
+          "from": "ɐ",
+          "to": "æ"
+        }
+      ],
+      "deletions": [],
+      "insertions": [
+        {
+          "pos2": 107,
+          "phone": "d"
+        }
+      ]
+    },
+    "lengths": {
+      "standard_phones_len": 51,
+      "decoded_phones_len": 52
+    },
+    "accuracy": 0.9607843137254902,
+    "cost_per_phone": 0.08158924398306319
+  },
+  "SI915.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\PLOSIVE_ELISION\\SI915.wav",
+    "original_text": "Then again, there's always that lovely old pastime of hooking or braiding rugs.",
+    "original_phones": "ð ɛ n ɐ ɡ ɛ n ð ɛɹ z ɔː l w eɪ z ð æ t l ʌ v l i oʊ l d p æ s t aɪ m ʌ v h ʊ k ɪ ŋ ɔːɹ b ɹ eɪ d ɪ ŋ ɹ ʌ ɡ z",
+    "decoded_text": "ð ɛ n ɐ ɡ ɛ n ð ɛ ɪ z ɔː w eɪ z ð æ t l ʌ v l i oʊ l d p æ s t aɪ m ʌ v h ʊ k ɪ ŋ ɔːɹ b ɹ eɪ ɾ ɪ ŋ ɹ ʌ ɡ z",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 47,
+      "substitution": 2,
+      "deletion": 1,
+      "insertion": 1
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 35,
+          "pos2": 35,
+          "from": "ɛɹ",
+          "to": "ɛ"
+        },
+        {
+          "pos1": 175,
+          "pos2": 175,
+          "from": "d",
+          "to": "ɾ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 47,
+          "phone": "l"
+        }
+      ],
+      "insertions": [
+        {
+          "pos2": 39,
+          "phone": "ɪ"
+        }
+      ]
+    },
+    "lengths": {
+      "standard_phones_len": 50,
+      "decoded_phones_len": 50
+    },
+    "accuracy": 0.94,
+    "cost_per_phone": 0.1131370849898476
+  }
+}

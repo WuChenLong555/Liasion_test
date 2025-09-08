@@ -1,0 +1,1986 @@
+{
+  "SI1104.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI1104.wav",
+    "original_text": "This girl soon drops the bourgeoisie psychiatrist, who disapproves of her life.",
+    "original_phones": "ð ɪ s ɡ ɜː l s uː n d ɹ ɑː p s ð ə b ʊɹ ʒ w ɑː z iː s aɪ k aɪə t ɹ ɪ s t h uː d ɪ s ɐ p ɹ uː v z ʌ v h ɜː l aɪ f",
+    "decoded_text": "ð ɪ s ɡ ɜː l s uː n d ɹ ɑː p s ə b ɜː ʒ w ʌ z ɐ s ə k aɪ t ɹ ɪ s t h uː d ɪ s ɐ p ɹ uː v z ʌ v h ɚ l aɪ f",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 44,
+      "substitution": 5,
+      "deletion": 2,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 71,
+          "pos2": 67,
+          "from": "ʊɹ",
+          "to": "ɜː"
+        },
+        {
+          "pos1": 83,
+          "pos2": 79,
+          "from": "ɑː",
+          "to": "ʌ"
+        },
+        {
+          "pos1": 91,
+          "pos2": 87,
+          "from": "iː",
+          "to": "ɐ"
+        },
+        {
+          "pos1": 99,
+          "pos2": 95,
+          "from": "aɪ",
+          "to": "ə"
+        },
+        {
+          "pos1": 191,
+          "pos2": 183,
+          "from": "ɜː",
+          "to": "ɚ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 59,
+          "phone": "ð"
+        },
+        {
+          "pos1": 111,
+          "phone": "ə"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 51,
+      "decoded_phones_len": 49
+    },
+    "accuracy": 0.8627450980392157,
+    "cost_per_phone": 0.19410774385513072
+  },
+  "SI1139.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI1139.wav",
+    "original_text": "In time she presents her aristocratic husband with a coal-black child.",
+    "original_phones": "ɪ n t aɪ m ʃ iː p ɹ ɪ z ɛ n t s h ɜː ɹ ɚ ɹ ɪ s t ə k ɹ æ ɾ ɪ k h ʌ s b ə n d w ɪ ð ɐ k oʊ l b l æ k tʃ aɪ l d",
+    "decoded_text": "ɪ n t aɪ m ʃ iː p ɹ ᵻ z ɛ n t s h ɚ ɐ ɹ ɪ s t ə k ɹ æ ɾ ɪ k h ʌ z b ə n d w ɪ ð ɐ k oʊ l b l æ k tʃ aɪ l d",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 47,
+      "substitution": 4,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 39,
+          "pos2": 39,
+          "from": "ɪ",
+          "to": "ᵻ"
+        },
+        {
+          "pos1": 67,
+          "pos2": 67,
+          "from": "ɜː",
+          "to": "ɚ"
+        },
+        {
+          "pos1": 71,
+          "pos2": 71,
+          "from": "ɹ",
+          "to": "ɐ"
+        },
+        {
+          "pos1": 131,
+          "pos2": 127,
+          "from": "s",
+          "to": "z"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 75,
+          "phone": "ɚ"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 52,
+      "decoded_phones_len": 51
+    },
+    "accuracy": 0.9038461538461539,
+    "cost_per_phone": 0.1359820733051053
+  },
+  "SI1142.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI1142.wav",
+    "original_text": "Research into several cultures has proven her position to be a mistaken one.",
+    "original_phones": "ɹ ᵻ s ɜː tʃ ɪ n t ʊ s ɛ v ɹ əl k ʌ l tʃ ɚ z h ɐ z p ɹ uː v ə n h ɜː p ə z ɪ ʃ ə n t ə b i ɐ m ɪ s t eɪ k ə n w ʌ n",
+    "decoded_text": "ɹ iː s ɜː tʃ ɪ n t ʊ s ɛ v ɹ əl k ʌ l tʃ ɚ z h ɐ z p ɹ uː v ə n h ɚ p ə z ɪ ʃ ə n t ə b iː ɐ m ɪ s t eɪ k ə n w ʌ n",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 51,
+      "substitution": 3,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 7,
+          "pos2": 7,
+          "from": "ᵻ",
+          "to": "iː"
+        },
+        {
+          "pos1": 123,
+          "pos2": 123,
+          "from": "ɜː",
+          "to": "ɚ"
+        },
+        {
+          "pos1": 167,
+          "pos2": 167,
+          "from": "i",
+          "to": "iː"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 54,
+      "decoded_phones_len": 54
+    },
+    "accuracy": 0.9444444444444444,
+    "cost_per_phone": 0.07856742013183862
+  },
+  "SI1200.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI1200.wav",
+    "original_text": "Let him become honest, and they discard him.",
+    "original_phones": "l ɛ t h ɪ m b ɪ k ʌ m ɑː n ɪ s t æ n d ð eɪ d ɪ s k ɑːɹ d h ɪ m",
+    "decoded_text": "l ɛ ɾ h ɪ m b ɪ k ʌ m ɑː n ɪ s t æ n d ð eɪ d ɪ s k ɑːɹ d h ɪ m",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 29,
+      "substitution": 1,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 11,
+          "pos2": 11,
+          "from": "t",
+          "to": "ɾ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 30,
+      "decoded_phones_len": 30
+    },
+    "accuracy": 0.9666666666666667,
+    "cost_per_phone": 0.047140452079103175
+  },
+  "SI1201.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI1201.wav",
+    "original_text": "We hope that he will execute it in a manner that will entitle him to credit.",
+    "original_phones": "w iː h oʊ p ð æ t h iː w ɪ l ɛ k s ᵻ k j uː t ɪ ɾ ɪ n ɐ m æ n ɚ ð æ t w ɪ l ɛ n t aɪ ɾ əl h ɪ m t ə k ɹ ɛ d ɪ t",
+    "decoded_text": "w iː h oʊ p ð ə t h iː w ɪ ɛ k s ɪ k uː ɾ ᵻ d ɪ n ɐ m æ n ɚ ð æ t w ɪ l ɛ n t aɪ ɾ əl l h ɪ m t ə k ɹ ɛ d ɪ t",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 46,
+      "substitution": 5,
+      "deletion": 2,
+      "insertion": 1
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 27,
+          "pos2": 27,
+          "from": "æ",
+          "to": "ə"
+        },
+        {
+          "pos1": 67,
+          "pos2": 63,
+          "from": "ᵻ",
+          "to": "ɪ"
+        },
+        {
+          "pos1": 83,
+          "pos2": 75,
+          "from": "t",
+          "to": "ɾ"
+        },
+        {
+          "pos1": 87,
+          "pos2": 79,
+          "from": "ɪ",
+          "to": "ᵻ"
+        },
+        {
+          "pos1": 91,
+          "pos2": 83,
+          "from": "ɾ",
+          "to": "d"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 51,
+          "phone": "l"
+        },
+        {
+          "pos1": 75,
+          "phone": "j"
+        }
+      ],
+      "insertions": [
+        {
+          "pos2": 163,
+          "phone": "l"
+        }
+      ]
+    },
+    "lengths": {
+      "standard_phones_len": 53,
+      "decoded_phones_len": 52
+    },
+    "accuracy": 0.8679245283018868,
+    "cost_per_phone": 0.21346619809405212
+  },
+  "SI1203.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI1203.wav",
+    "original_text": "Instead of that he was engulfed by bedlam.",
+    "original_phones": "ɪ n s t ɛ d ʌ v ð æ t h iː w ʌ z ɛ ŋ ɡ ʌ l f t b aɪ b ɛ d l æ m",
+    "decoded_text": "ɪ n s t ɛ d ʌ v ð æ t h iː w ʌ z ɪ ŋ ɡ ɑː l f t b aɪ b ɛ d l ə m",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 28,
+      "substitution": 3,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 67,
+          "pos2": 67,
+          "from": "ɛ",
+          "to": "ɪ"
+        },
+        {
+          "pos1": 79,
+          "pos2": 79,
+          "from": "ʌ",
+          "to": "ɑː"
+        },
+        {
+          "pos1": 119,
+          "pos2": 119,
+          "from": "æ",
+          "to": "ə"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 31,
+      "decoded_phones_len": 31
+    },
+    "accuracy": 0.9032258064516129,
+    "cost_per_phone": 0.13685937700384793
+  },
+  "SI1395.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI1395.wav",
+    "original_text": "The elementary-school child grows gradually in his ability to work in groups.",
+    "original_phones": "ð ɪ ɛ l ɪ m ɛ n t ɚ ɹ i s k uː l tʃ aɪ l d ɡ ɹ oʊ z ɡ ɹ æ dʒ uː əl i ɪ n h ɪ z ɐ b ɪ l ə ɾ i t ə w ɜː k ɪ n ɡ ɹ uː p s",
+    "decoded_text": "ð ɪ ɛ l ə m ɛ n ɚ ɹ i s k uː l tʃ aɪ l d ɡ ɹ oʊ z ɡ ɹ æ dʒ w ʊ l i ɪ n h ɪ z ɐ b ɪ l ɪ ɾ i t ə w ɜː k ɪ n ɡ ɹ uː p s",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 50,
+      "substitution": 4,
+      "deletion": 1,
+      "insertion": 1
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 19,
+          "pos2": 19,
+          "from": "ɪ",
+          "to": "ə"
+        },
+        {
+          "pos1": 115,
+          "pos2": 111,
+          "from": "uː",
+          "to": "w"
+        },
+        {
+          "pos1": 119,
+          "pos2": 115,
+          "from": "əl",
+          "to": "ʊ"
+        },
+        {
+          "pos1": 163,
+          "pos2": 163,
+          "from": "ə",
+          "to": "ɪ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 35,
+          "phone": "t"
+        }
+      ],
+      "insertions": [
+        {
+          "pos2": 119,
+          "phone": "l"
+        }
+      ]
+    },
+    "lengths": {
+      "standard_phones_len": 55,
+      "decoded_phones_len": 55
+    },
+    "accuracy": 0.9090909090909091,
+    "cost_per_phone": 0.15427784316797402
+  },
+  "SI1516.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI1516.wav",
+    "original_text": "The word also made him feel hate, sincere hate, for those so labeled.",
+    "original_phones": "ð ə w ɜː d ɔː l s oʊ m eɪ d h ɪ m f iː l h eɪ t s ɪ n s ɪɹ h eɪ t f ɔːɹ ð oʊ z s oʊ l eɪ b əl d",
+    "decoded_text": "ð ə w ɜː d ɔː l s oʊ m eɪ d h ɪ m f iː l h eɪ t s ɪ n s ɪ h eɪ t f ɔːɹ ð oʊ z s oʊ l eɪ b əl d",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 40,
+      "substitution": 1,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 103,
+          "pos2": 103,
+          "from": "ɪɹ",
+          "to": "ɪ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 41,
+      "decoded_phones_len": 41
+    },
+    "accuracy": 0.975609756097561,
+    "cost_per_phone": 0.034493013716416956
+  },
+  "SI1546.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI1546.wav",
+    "original_text": "In the pity for them his loneliness was gone.",
+    "original_phones": "ɪ n ð ə p ɪ ɾ i f ɔːɹ ð ɛ m h ɪ z l oʊ n l i n ə s w ʌ z ɡ ɔ n",
+    "decoded_text": "ɪ n ð ə p ɪ ɾ i f ɜː ð ɛ m h ɪ z l oʊ n l i n ə s w ʌ z ɡ ɑː n",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 28,
+      "substitution": 2,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 39,
+          "pos2": 39,
+          "from": "ɔːɹ",
+          "to": "ɜː"
+        },
+        {
+          "pos1": 115,
+          "pos2": 115,
+          "from": "ɔ",
+          "to": "ɑː"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 30,
+      "decoded_phones_len": 30
+    },
+    "accuracy": 0.9333333333333333,
+    "cost_per_phone": 0.09428090415820635
+  },
+  "SI1603.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI1603.wav",
+    "original_text": "Intelligence jabbed at him accusingly.",
+    "original_phones": "ɪ n t ɛ l ɪ dʒ ə n s dʒ æ b d æ t h ɪ m ɐ k j uː z ɪ ŋ l i",
+    "decoded_text": "ɪ n t ɛ l ɪ dʒ ə n s dʒ æ b d æ t h ɪ m ɐ k uː z ɪ ŋ l i",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 27,
+      "substitution": 0,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [],
+      "deletions": [
+        {
+          "pos1": 87,
+          "phone": "j"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 28,
+      "decoded_phones_len": 27
+    },
+    "accuracy": 0.9642857142857143,
+    "cost_per_phone": 0.05050762722761054
+  },
+  "SI1606.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI1606.wav",
+    "original_text": "\"Infectious hepatitis!\", he shouted heartily.",
+    "original_phones": "ɪ n f ɛ k ʃ ə s h ɛ p ɐ t aɪ ɾ ɪ s h iː ʃ aʊ ɾ ᵻ d h ɑːɹ ɾ i l i",
+    "decoded_text": "ɪ n f ɛ k ʃ ə s h ɛ p ə t aɪ ɾ ə s h iː ʃ aʊ ɾ ᵻ d h ɑːɹ ɾ ᵻ l i",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 27,
+      "substitution": 3,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 47,
+          "pos2": 47,
+          "from": "ɐ",
+          "to": "ə"
+        },
+        {
+          "pos1": 63,
+          "pos2": 63,
+          "from": "ɪ",
+          "to": "ə"
+        },
+        {
+          "pos1": 111,
+          "pos2": 111,
+          "from": "i",
+          "to": "ᵻ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 30,
+      "decoded_phones_len": 30
+    },
+    "accuracy": 0.9,
+    "cost_per_phone": 0.14142135623730953
+  },
+  "SI1668.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI1668.wav",
+    "original_text": "Oh, no, not again, he said aloud.",
+    "original_phones": "oʊ n oʊ n ɑː t ɐ ɡ ɛ n h iː s ɛ d ɐ l aʊ d",
+    "decoded_text": "oʊ n oʊ n ɑː ɾ ɐ ɡ ɛ n h iː s ɛ d ɐ l aʊ d",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 18,
+      "substitution": 1,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 23,
+          "pos2": 23,
+          "from": "t",
+          "to": "ɾ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 19,
+      "decoded_phones_len": 19
+    },
+    "accuracy": 0.9473684210526315,
+    "cost_per_phone": 0.0744322927564787
+  },
+  "SI1692.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI1692.wav",
+    "original_text": "Except for those minutes in her room, he had lost touch with her as a reality.",
+    "original_phones": "ɛ k s ɛ p t f ɔːɹ ð oʊ z m ɪ n ɪ t s ɪ n h ɜː ɹ uː m h iː h æ d l ɔ s t t ʌ tʃ w ɪ ð h ɜː ɹ æ z ɐ ɹ ɪ æ l ᵻ ɾ i",
+    "decoded_text": "ɛ k s ɛ p t f ɚ ð oʊ z m ɪ n ɪ t s ɪ n h ɚ ɹ uː m h iː h æ d l ɑː s t t ʌ tʃ w ɪ θ h ɚ ɹ æ z ɐ ɹ i æ l ə ɾ i",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 45,
+      "substitution": 7,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 31,
+          "pos2": 31,
+          "from": "ɔːɹ",
+          "to": "ɚ"
+        },
+        {
+          "pos1": 83,
+          "pos2": 83,
+          "from": "ɜː",
+          "to": "ɚ"
+        },
+        {
+          "pos1": 123,
+          "pos2": 123,
+          "from": "ɔ",
+          "to": "ɑː"
+        },
+        {
+          "pos1": 155,
+          "pos2": 155,
+          "from": "ð",
+          "to": "θ"
+        },
+        {
+          "pos1": 163,
+          "pos2": 163,
+          "from": "ɜː",
+          "to": "ɚ"
+        },
+        {
+          "pos1": 187,
+          "pos2": 187,
+          "from": "ɪ",
+          "to": "i"
+        },
+        {
+          "pos1": 199,
+          "pos2": 199,
+          "from": "ᵻ",
+          "to": "ə"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 52,
+      "decoded_phones_len": 52
+    },
+    "accuracy": 0.8653846153846154,
+    "cost_per_phone": 0.19037490262714746
+  },
+  "SI1769.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI1769.wav",
+    "original_text": "Suppose you tell me the real reason, he drawled.",
+    "original_phones": "s ə p oʊ z j uː t ɛ l m iː ð ə ɹ iː ə l ɹ iː z ə n h iː d ɹ ɔː l d",
+    "decoded_text": "s ə p oʊ ʒ uː t ɛ l m i ð ə ɹ iː l ɹ iː z ə n h iː d ɹ ɔː l d",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 26,
+      "substitution": 2,
+      "deletion": 2,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 19,
+          "pos2": 19,
+          "from": "z",
+          "to": "ʒ"
+        },
+        {
+          "pos1": 47,
+          "pos2": 43,
+          "from": "iː",
+          "to": "i"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 23,
+          "phone": "j"
+        },
+        {
+          "pos1": 67,
+          "phone": "ə"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 30,
+      "decoded_phones_len": 28
+    },
+    "accuracy": 0.8666666666666667,
+    "cost_per_phone": 0.1885618083164127
+  },
+  "SI1797.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI1797.wav",
+    "original_text": "C'mon, he whispered; four levels about three feet down, so don't fall.",
+    "original_phones": "k ə m ɑː n h iː w ɪ s p ɚ d f ɔːɹ l ɛ v əl z ɐ b aʊ t θ ɹ iː f iː t d aʊ n s oʊ d oʊ n t f ɔː l",
+    "decoded_text": "k ə m ɑː n h i w ɪ s p ɚ d f l oːɹ l ɛ v əl z ɐ b aʊ t θ ɹ iː f iː t d aʊ n s oʊ d oʊ n t f ɑː l",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 39,
+      "substitution": 3,
+      "deletion": 0,
+      "insertion": 1
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 27,
+          "pos2": 27,
+          "from": "iː",
+          "to": "i"
+        },
+        {
+          "pos1": 59,
+          "pos2": 59,
+          "from": "ɔːɹ",
+          "to": "l"
+        },
+        {
+          "pos1": 163,
+          "pos2": 167,
+          "from": "ɔː",
+          "to": "ɑː"
+        }
+      ],
+      "deletions": [],
+      "insertions": [
+        {
+          "pos2": 63,
+          "phone": "oːɹ"
+        }
+      ]
+    },
+    "lengths": {
+      "standard_phones_len": 42,
+      "decoded_phones_len": 43
+    },
+    "accuracy": 0.9285714285714286,
+    "cost_per_phone": 0.13155474998819489
+  },
+  "SI1831.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI1831.wav",
+    "original_text": "Behind him, his mates stirred without waking.",
+    "original_phones": "b ᵻ h aɪ n d h ɪ m h ɪ z m eɪ t s s t ɜː d w ɪ ð aʊ t w eɪ k ɪ ŋ",
+    "decoded_text": "b ɪ h aɪ n d h ɪ m h ɪ z m eɪ t s t ɜː d w ɪ ð aʊ t w eɪ k ɪ ŋ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 28,
+      "substitution": 1,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 7,
+          "pos2": 7,
+          "from": "ᵻ",
+          "to": "ɪ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 67,
+          "phone": "s"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 30,
+      "decoded_phones_len": 29
+    },
+    "accuracy": 0.9333333333333333,
+    "cost_per_phone": 0.09428090415820635
+  },
+  "SI1872.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI1872.wav",
+    "original_text": "He kissed her also, and with deep tenderness.",
+    "original_phones": "h iː k ɪ s t h ɜː ɹ ɔː l s oʊ æ n d w ɪ ð d iː p t ɛ n d ɚ n ə s",
+    "decoded_text": "h iː k ɪ s t h ɚ ɔː l s oʊ æ n w ɪ ð d iː p t ɛ n d ɚ n ə s",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 27,
+      "substitution": 1,
+      "deletion": 2,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 31,
+          "pos2": 31,
+          "from": "ɜː",
+          "to": "ɚ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 35,
+          "phone": "ɹ"
+        },
+        {
+          "pos1": 63,
+          "phone": "d"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 30,
+      "decoded_phones_len": 28
+    },
+    "accuracy": 0.9,
+    "cost_per_phone": 0.14142135623730953
+  },
+  "SI1948.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI1948.wav",
+    "original_text": "He moistened his lips uneasily.",
+    "original_phones": "h iː m ɔɪ s ə n d h ɪ z l ɪ p s ʌ n iː z i l i",
+    "decoded_text": "h iː m oɪ s ə n d h ɪ z l ɪ p s ʌ n iː z ᵻ l i",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 20,
+      "substitution": 2,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 15,
+          "pos2": 15,
+          "from": "ɔɪ",
+          "to": "oɪ"
+        },
+        {
+          "pos1": 79,
+          "pos2": 79,
+          "from": "i",
+          "to": "ᵻ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 22,
+      "decoded_phones_len": 22
+    },
+    "accuracy": 0.9090909090909091,
+    "cost_per_phone": 0.128564869306645
+  },
+  "SI1958.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI1958.wav",
+    "original_text": "His first glimpse of the ranch house across the brushy swells told him nothing.",
+    "original_phones": "h ɪ z f ɜː s t ɡ l ɪ m p s ʌ v ð ə ɹ æ n tʃ h aʊ s ə k ɹ ɑː s ð ə b ɹ ʌ ʃ i s w ɛ l z t oʊ l d h ɪ m n ʌ θ ɪ ŋ",
+    "decoded_text": "h ɪ z f ɜː s t ɡ l ɪ m p s ʌ v ð ə ɹ æ n tʃ h aʊ s ɐ k ɹ ɑː s ð ə b ɹ ʌ ʃ i s w ɛ l z t oʊ l d h ɪ m n ʌ θ ɪ ŋ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 52,
+      "substitution": 1,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 99,
+          "pos2": 99,
+          "from": "ə",
+          "to": "ɐ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 53,
+      "decoded_phones_len": 53
+    },
+    "accuracy": 0.9811320754716981,
+    "cost_per_phone": 0.026683274761756512
+  },
+  "SI1960.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI1960.wav",
+    "original_text": "A slug had torn half of his stirrup-guard away.",
+    "original_phones": "ɐ s l ʌ ɡ h æ d t ɔːɹ n h æ f ʌ v h ɪ z s t ɪ ɹ ʌ p ɡ ɑːɹ d ɐ w eɪ",
+    "decoded_text": "ɐ s l ʌ ɡ h æ d t ɔːɹ n h æ f ʌ v h ɪ z s t ɚ ɹ ə p ɡ ɑːɹ d ɐ w eɪ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 29,
+      "substitution": 2,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 87,
+          "pos2": 87,
+          "from": "ɪ",
+          "to": "ɚ"
+        },
+        {
+          "pos1": 95,
+          "pos2": 95,
+          "from": "ʌ",
+          "to": "ə"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 31,
+      "decoded_phones_len": 31
+    },
+    "accuracy": 0.9354838709677419,
+    "cost_per_phone": 0.09123958466923195
+  },
+  "SI1987.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI1987.wav",
+    "original_text": "Anyway, it was evident what he had in mind.",
+    "original_phones": "ɛ n ɪ w eɪ ɪ t w ʌ z ɛ v ɪ d ə n t w ʌ t h iː h æ d ɪ n m aɪ n d",
+    "decoded_text": "ɛ n i w eɪ ɪ t w ʌ z ɛ v ɪ d ə n t w ʌ ɾ h iː h æ d ɪ m aɪ n",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 27,
+      "substitution": 2,
+      "deletion": 2,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 11,
+          "pos2": 11,
+          "from": "ɪ",
+          "to": "i"
+        },
+        {
+          "pos1": 79,
+          "pos2": 79,
+          "from": "t",
+          "to": "ɾ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 107,
+          "phone": "n"
+        },
+        {
+          "pos1": 123,
+          "phone": "d"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 31,
+      "decoded_phones_len": 29
+    },
+    "accuracy": 0.8709677419354839,
+    "cost_per_phone": 0.1824791693384639
+  },
+  "SI2021.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI2021.wav",
+    "original_text": "Then he would realize they were really things that only he himself could think.",
+    "original_phones": "ð ɛ n h iː w ʊ d ɹ iː ə l aɪ z ð eɪ w ɜː ɹ iə l i θ ɪ ŋ z ð æ t oʊ n l i h iː h ɪ m s ɛ l f k ʊ d θ ɪ ŋ k",
+    "decoded_text": "ð ɛ n h iː w ʊ d ɹ ɪ l aɪ z ð eɪ w ɚ ɹ ɪ l i θ ɪ ŋ z ð æ t oʊ n l i h iː h ɪ m s ɛ l f k ə d θ ɪ ŋ k",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 44,
+      "substitution": 4,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 39,
+          "pos2": 39,
+          "from": "iː",
+          "to": "ɪ"
+        },
+        {
+          "pos1": 71,
+          "pos2": 67,
+          "from": "ɜː",
+          "to": "ɚ"
+        },
+        {
+          "pos1": 79,
+          "pos2": 75,
+          "from": "iə",
+          "to": "ɪ"
+        },
+        {
+          "pos1": 175,
+          "pos2": 171,
+          "from": "ʊ",
+          "to": "ə"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 43,
+          "phone": "ə"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 49,
+      "decoded_phones_len": 48
+    },
+    "accuracy": 0.8979591836734694,
+    "cost_per_phone": 0.14430750636460155
+  },
+  "SI2025.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI2025.wav",
+    "original_text": "He didn't tell her the truth he now freely admitted to himself.",
+    "original_phones": "h iː d ɪ d n t t ɛ l h ɜː ð ə t ɹ uː θ h iː n aʊ f ɹ iː l i ɐ d m ɪ ɾ ᵻ d t ə h ɪ m s ɛ l f",
+    "decoded_text": "h iː d ɪ d ə n t t ɛ l h ɚ ð ə t ɹ uː θ h iː n aʊ f ɹ iː l i ɐ d m ɪ ɾ ᵻ d t ʊ h ɪ m s ɛ l f",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 41,
+      "substitution": 2,
+      "deletion": 0,
+      "insertion": 1
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 47,
+          "pos2": 51,
+          "from": "ɜː",
+          "to": "ɚ"
+        },
+        {
+          "pos1": 143,
+          "pos2": 147,
+          "from": "ə",
+          "to": "ʊ"
+        }
+      ],
+      "deletions": [],
+      "insertions": [
+        {
+          "pos2": 23,
+          "phone": "ə"
+        }
+      ]
+    },
+    "lengths": {
+      "standard_phones_len": 43,
+      "decoded_phones_len": 44
+    },
+    "accuracy": 0.9534883720930233,
+    "cost_per_phone": 0.09642365197998376
+  },
+  "SI2032.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI2032.wav",
+    "original_text": "He took a big swig of his drink.",
+    "original_phones": "h iː t ʊ k ɐ b ɪ ɡ s w ɪ ɡ ʌ v h ɪ z d ɹ ɪ ŋ k",
+    "decoded_text": "h iː t ʊ k ɐ b ɪ ɡ s w ɪ ɡ ʌ v ɪ z d ɹ ɪ ŋ k",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 22,
+      "substitution": 0,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [],
+      "deletions": [
+        {
+          "pos1": 63,
+          "phone": "h",
+          "text": "失去 h 是合理的"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 23,
+      "decoded_phones_len": 22
+    },
+    "accuracy": 0.9565217391304348,
+    "cost_per_phone": 0.06148754619013457
+  },
+  "SI2049.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI2049.wav",
+    "original_text": "Shall we teach him some?",
+    "original_phones": "ʃ æ l w iː t iː tʃ h ɪ m s ʌ m",
+    "decoded_text": "ʃ æ l w iː t iː tʃ ɪ m s ʌ m",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 13,
+      "substitution": 0,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [],
+      "deletions": [
+        {
+          "pos1": 35,
+          "phone": "h",
+          "text": "失去 h 是合理的"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 14,
+      "decoded_phones_len": 13
+    },
+    "accuracy": 0.9285714285714286,
+    "cost_per_phone": 0.10101525445522108
+  },
+  "SI2056.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI2056.wav",
+    "original_text": "All that time rifle barrels were pointing unwaveringly at his head and body.",
+    "original_phones": "ɔː l ð æ t t aɪ m ɹ aɪ f əl b æ ɹ əl z w ɜː p ɔɪ n t ɪ ŋ ʌ n w eɪ v ɚ ɹ ɪ ŋ l i æ t h ɪ z h ɛ d æ n d b ɑː d i",
+    "decoded_text": "ɑː l ð æ t t aɪ m ɹ aɪ f əl b æ ɹ əl z w ɚ p oɪ n ɾ ɪ ŋ ʌ n w eɪ v ɚ ɹ ɪ ŋ l i æ ɾ h ɪ z h ɛ d æ n d b ɑː d i",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 46,
+      "substitution": 5,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 3,
+          "pos2": 3,
+          "from": "ɔː",
+          "to": "ɑː"
+        },
+        {
+          "pos1": 75,
+          "pos2": 75,
+          "from": "ɜː",
+          "to": "ɚ"
+        },
+        {
+          "pos1": 83,
+          "pos2": 83,
+          "from": "ɔɪ",
+          "to": "oɪ"
+        },
+        {
+          "pos1": 91,
+          "pos2": 91,
+          "from": "t",
+          "to": "ɾ"
+        },
+        {
+          "pos1": 151,
+          "pos2": 151,
+          "from": "t",
+          "to": "ɾ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 51,
+      "decoded_phones_len": 51
+    },
+    "accuracy": 0.9019607843137255,
+    "cost_per_phone": 0.1386483884679505
+  },
+  "SI2135.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI2135.wav",
+    "original_text": "You feel him every mile further away.",
+    "original_phones": "j uː f iː l h ɪ m ɛ v ɹ i m aɪ l f ɜː ð ɚ ɹ ɐ w eɪ",
+    "decoded_text": "j uː f iː l h ɪ m ɛ v ɹ i m aɪ l f ɜː ð ɚ ɹ ɐ w eɪ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 23,
+      "substitution": 0,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 23,
+      "decoded_phones_len": 23
+    },
+    "accuracy": 1.0,
+    "cost_per_phone": 0.0
+  },
+  "SI2146.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI2146.wav",
+    "original_text": "But it was a hopeful sign, he told himself.",
+    "original_phones": "b ʌ t ɪ t w ʌ z ɐ h oʊ p f əl s aɪ n h iː t oʊ l d h ɪ m s ɛ l f",
+    "decoded_text": "b ʌ ɾ ɪ w ʌ z ɐ h oʊ p f əl s aɪ n h iː t oʊ l d ɪ m s ɛ l f",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 27,
+      "substitution": 1,
+      "deletion": 2,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 11,
+          "pos2": 11,
+          "from": "t",
+          "to": "ɾ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 19,
+          "phone": "t",
+          "text": "失去 t 是合理的"
+        },
+        {
+          "pos1": 95,
+          "phone": "h",
+          "text": "失去 h 是合理的"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 30,
+      "decoded_phones_len": 28
+    },
+    "accuracy": 0.9,
+    "cost_per_phone": 0.14142135623730953
+  },
+  "SI2175.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI2175.wav",
+    "original_text": "Shivering, he put on his clothes.",
+    "original_phones": "ʃ ɪ v ɚ ɹ ɪ ŋ h iː p ʊ t ɔ n h ɪ z k l oʊ ð z",
+    "decoded_text": "ʃ ɪ v ɚ ɹ ɪ ŋ h iː p ʊ t ɑː n h ɪ z k l oʊ z",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 20,
+      "substitution": 1,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 51,
+          "pos2": 51,
+          "from": "ɔ",
+          "to": "ɑː"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 83,
+          "phone": "ð",
+          "text": "失去 ð 是合理的,复数的发音"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 22,
+      "decoded_phones_len": 21
+    },
+    "accuracy": 0.9090909090909091,
+    "cost_per_phone": 0.128564869306645
+  },
+  "SI2223.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI2223.wav",
+    "original_text": "In these damp circumstances, he was an odds-on bet to develop pneumonia.",
+    "original_phones": "ɪ n ð iː z d æ m p s ɜː k ə m s t æ n s ᵻ z h iː w ʌ z ɐ n ɑː d z ɔ n b ɛ t t ə d ɪ v ɛ l ə p n uː m oʊ n iə",
+    "decoded_text": "ɪ n ð iː z d æ m p s ɜː k ə m s t æ n s ᵻ z h iː w ʌ z ɐ n ɑː d z ɑː n b ɛ t t ə d ɪ v ɛ l ə p n ɪ m oʊ n ɐ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 48,
+      "substitution": 3,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 127,
+          "pos2": 127,
+          "from": "ɔ",
+          "to": "ɑː"
+        },
+        {
+          "pos1": 187,
+          "pos2": 187,
+          "from": "uː",
+          "to": "ɪ"
+        },
+        {
+          "pos1": 203,
+          "pos2": 203,
+          "from": "iə",
+          "to": "ɐ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 51,
+      "decoded_phones_len": 51
+    },
+    "accuracy": 0.9411764705882353,
+    "cost_per_phone": 0.0831890330807703
+  },
+  "SI2291.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI2291.wav",
+    "original_text": "That is only partly non-nonsense, he began.",
+    "original_phones": "ð æ t ɪ z oʊ n l i p ɑːɹ t l i n ɑː n n ɑː n s ə n s h iː b ɪ ɡ æ n",
+    "decoded_text": "ð æ ɾ ɪ z oʊ l i p ɑːɹ t l i n ɑː n ɑː n s ɛ n s h iː b ɪ ɡ æ n",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 27,
+      "substitution": 2,
+      "deletion": 2,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 11,
+          "pos2": 11,
+          "from": "t",
+          "to": "ɾ"
+        },
+        {
+          "pos1": 87,
+          "pos2": 79,
+          "from": "ə",
+          "to": "ɛ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 27,
+          "phone": "n"
+        },
+        {
+          "pos1": 71,
+          "phone": "n"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 31,
+      "decoded_phones_len": 29
+    },
+    "accuracy": 0.8709677419354839,
+    "cost_per_phone": 0.1824791693384639
+  },
+  "SI481.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI481.wav",
+    "original_text": "This, he added, brought about petty jealousies and petty personal grievances.",
+    "original_phones": "ð ɪ s h iː æ d ᵻ d b ɹ ɔː t ɐ b aʊ t p ɛ ɾ i dʒ ɛ l ə s i z æ n d p ɛ ɾ i p ɜː s ə n əl ɡ ɹ iː v ə n s ᵻ z",
+    "decoded_text": "ð ɪ s h iː æ d ᵻ d b ɹ ɑː ɾ ɐ b aʊ t p ɛ ɾ i dʒ ɛ l ə s i z æ n d p ɛ ɾ i p ɜː s ə n əl ɡ ɹ iː v ə n s ɪ z",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 47,
+      "substitution": 3,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 47,
+          "pos2": 47,
+          "from": "ɔː",
+          "to": "ɑː"
+        },
+        {
+          "pos1": 51,
+          "pos2": 51,
+          "from": "t",
+          "to": "ɾ"
+        },
+        {
+          "pos1": 195,
+          "pos2": 195,
+          "from": "ᵻ",
+          "to": "ɪ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 50,
+      "decoded_phones_len": 50
+    },
+    "accuracy": 0.94,
+    "cost_per_phone": 0.08485281374238571
+  },
+  "SI537.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI537.wav",
+    "original_text": "It is one of the rare public ventures here on which nearly everyone is agreed.",
+    "original_phones": "ɪ ɾ ɪ z w ʌ n ʌ v ð ə ɹ ɛɹ p ʌ b l ɪ k v ɛ n tʃ ɚ z h ɪ ɹ ɔ n w ɪ tʃ n ɪɹ l i ɛ v ɹ ɪ w ʌ n ɪ z ɐ ɡ ɹ iː d",
+    "decoded_text": "ɪ ɾ ɪ z w ʌ n ʌ v ð ə ɹ ɛɹ p ʌ b l ɪ k v ɛ n tʃ ɚ z h ɪ ɹ ɔ n w ɪ tʃ n ɪɹ l i ɛ v ɹ i w ʌ n ɪ z ɐ ɡ ɹ iː d",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 50,
+      "substitution": 1,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 163,
+          "pos2": 163,
+          "from": "ɪ",
+          "to": "i"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 51,
+      "decoded_phones_len": 51
+    },
+    "accuracy": 0.9803921568627451,
+    "cost_per_phone": 0.0277296776935901
+  },
+  "SI574.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SI574.wav",
+    "original_text": "It motivates his behavior.",
+    "original_phones": "ɪ t m oʊ ɾ ᵻ v eɪ t s h ɪ z b ᵻ h eɪ v j ɚ",
+    "decoded_text": "ɪ t m oʊ ɾ ᵻ v eɪ t s h ɪ z b ɪ h eɪ v j ɚ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 19,
+      "substitution": 1,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 59,
+          "pos2": 59,
+          "from": "ᵻ",
+          "to": "ɪ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 20,
+      "decoded_phones_len": 20
+    },
+    "accuracy": 0.95,
+    "cost_per_phone": 0.07071067811865475
+  },
+  "SX106.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SX106.wav",
+    "original_text": "A huge tapestry hung in her hallway.",
+    "original_phones": "ɐ h j uː dʒ t æ p ᵻ s t ɹ i h ʌ ŋ ɪ n h ɜː h ɔː l w eɪ",
+    "decoded_text": "ɐ h j uː dʒ t æ p ə s t ɹ i h ʌ ŋ ɪ n ɚ h ɔː l w eɪ",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 22,
+      "substitution": 2,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 35,
+          "pos2": 35,
+          "from": "ᵻ",
+          "to": "ə"
+        },
+        {
+          "pos1": 75,
+          "pos2": 75,
+          "from": "h",
+          "to": "ɚ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 79,
+          "phone": "ɜː"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 25,
+      "decoded_phones_len": 24
+    },
+    "accuracy": 0.88,
+    "cost_per_phone": 0.16970562748477142
+  },
+  "SX155.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SX155.wav",
+    "original_text": "The water contained too much chlorine and stung his eyes.",
+    "original_phones": "ð ə w ɔː ɾ ɚ k ə n t eɪ n d t uː m ʌ tʃ k l ɔː ɹ iː n æ n d s t ʌ ŋ h ɪ z aɪ z",
+    "decoded_text": "ð ə w ɑː ɾ ɚ k ə n t eɪ n d t uː m ʌ tʃ ɡ l ɜː ɹ ɪ ŋ æ n d s t ʌ ŋ h ɪ z aɪ z",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 31,
+      "substitution": 5,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 15,
+          "pos2": 15,
+          "from": "ɔː",
+          "to": "ɑː"
+        },
+        {
+          "pos1": 75,
+          "pos2": 75,
+          "from": "k",
+          "to": "ɡ"
+        },
+        {
+          "pos1": 83,
+          "pos2": 83,
+          "from": "ɔː",
+          "to": "ɜː"
+        },
+        {
+          "pos1": 91,
+          "pos2": 91,
+          "from": "iː",
+          "to": "ɪ"
+        },
+        {
+          "pos1": 95,
+          "pos2": 95,
+          "from": "n",
+          "to": "ŋ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 36,
+      "decoded_phones_len": 36
+    },
+    "accuracy": 0.8611111111111112,
+    "cost_per_phone": 0.19641855032959654
+  },
+  "SX159.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SX159.wav",
+    "original_text": "The government sought authorization of his citizenship.",
+    "original_phones": "ð ə ɡ ʌ v ɚ n m ə n t s ɔː t ɔː θ ɚ ɹ ᵻ z eɪ ʃ ə n ʌ v h ɪ z s ɪ ɾ ɪ z ə n ʃ ɪ p",
+    "decoded_text": "ð ə ɡ ʌ v ɚ m ə n t t s ɑː t ɑː θ ɚ ɹ ɪ z eɪ ʃ ə n ʌ v h ɪ z s ɪ ɾ ɪ s ə n ʃ ɪ p",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 34,
+      "substitution": 4,
+      "deletion": 1,
+      "insertion": 1
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 51,
+          "pos2": 51,
+          "from": "ɔː",
+          "to": "ɑː"
+        },
+        {
+          "pos1": 59,
+          "pos2": 59,
+          "from": "ɔː",
+          "to": "ɑː"
+        },
+        {
+          "pos1": 75,
+          "pos2": 75,
+          "from": "ᵻ",
+          "to": "ɪ"
+        },
+        {
+          "pos1": 135,
+          "pos2": 135,
+          "from": "z",
+          "to": "s"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 27,
+          "phone": "n"
+        }
+      ],
+      "insertions": [
+        {
+          "pos2": 43,
+          "phone": "t"
+        }
+      ]
+    },
+    "lengths": {
+      "standard_phones_len": 39,
+      "decoded_phones_len": 39
+    },
+    "accuracy": 0.8717948717948718,
+    "cost_per_phone": 0.2175713172881685
+  },
+  "SX162.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SX162.wav",
+    "original_text": "Her auburn hair reminded him of autumn leaves.",
+    "original_phones": "h ɜː ɹ ɔː b ɜː n h ɛɹ ɹ ᵻ m aɪ n d ᵻ d h ɪ m ʌ v ɔː ɾ ʌ m l iː v z",
+    "decoded_text": "h ɜː ɹ ɑː b ɚ n h ɛ ɹ ᵻ m aɪ n d ᵻ d h ɪ m ʌ v ɑː ɾ ə m l iː v z",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 25,
+      "substitution": 5,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 15,
+          "pos2": 15,
+          "from": "ɔː",
+          "to": "ɑː"
+        },
+        {
+          "pos1": 23,
+          "pos2": 23,
+          "from": "ɜː",
+          "to": "ɚ"
+        },
+        {
+          "pos1": 35,
+          "pos2": 35,
+          "from": "ɛɹ",
+          "to": "ɛ"
+        },
+        {
+          "pos1": 91,
+          "pos2": 91,
+          "from": "ɔː",
+          "to": "ɑː"
+        },
+        {
+          "pos1": 99,
+          "pos2": 99,
+          "from": "ʌ",
+          "to": "ə"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 30,
+      "decoded_phones_len": 30
+    },
+    "accuracy": 0.8333333333333334,
+    "cost_per_phone": 0.23570226039551584
+  },
+  "SX232.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SX232.wav",
+    "original_text": "His failure to open the store by eight cost him his job.",
+    "original_phones": "h ɪ z f eɪ l ɪɹ t ʊ oʊ p ə n ð ə s t ɔːɹ b aɪ eɪ t k ɔ s t h ɪ m h ɪ z dʒ ɑː b",
+    "decoded_text": "h ɪ z f eɪ l j ɚ t ə oʊ p ə n ð ə s t oʊ b aɪ eɪ t k ɑː s t h ɪ m h ɪ z dʒ ɑː b",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 31,
+      "substitution": 4,
+      "deletion": 0,
+      "insertion": 1
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 27,
+          "pos2": 27,
+          "from": "ɪɹ",
+          "to": "j"
+        },
+        {
+          "pos1": 35,
+          "pos2": 39,
+          "from": "ʊ",
+          "to": "ə"
+        },
+        {
+          "pos1": 71,
+          "pos2": 75,
+          "from": "ɔːɹ",
+          "to": "oʊ"
+        },
+        {
+          "pos1": 95,
+          "pos2": 99,
+          "from": "ɔ",
+          "to": "ɑː"
+        }
+      ],
+      "deletions": [],
+      "insertions": [
+        {
+          "pos2": 31,
+          "phone": "ɚ"
+        }
+      ]
+    },
+    "lengths": {
+      "standard_phones_len": 35,
+      "decoded_phones_len": 36
+    },
+    "accuracy": 0.8857142857142857,
+    "cost_per_phone": 0.19641855032959654
+  },
+  "SX335.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SX335.wav",
+    "original_text": "Gus saw pine trees and redwoods on his walk through Sequoia National Forest.",
+    "original_phones": "ɡ ʌ s s ɔː p aɪ n t ɹ iː z æ n d ɹ ɛ d w ʊ d z ɔ n h ɪ z w ɔː k θ ɹ uː s ɛ k w ɔɪ ə n æ ʃ ə n əl f ɔː ɹ ɪ s t",
+    "decoded_text": "ɡ ʌ s s ɑː p aɪ n t ɹ iː z æ n d ɹ ɛ d w ʊ d z ɔ n h ɪ z w ɑː k θ ɹ uː s ə k w aɪ ɐ n æ ʃ ə n əl f ɔːɹ ɹ ɪ s t",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 45,
+      "substitution": 6,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 19,
+          "pos2": 19,
+          "from": "ɔː",
+          "to": "ɑː"
+        },
+        {
+          "pos1": 115,
+          "pos2": 115,
+          "from": "ɔː",
+          "to": "ɑː"
+        },
+        {
+          "pos1": 139,
+          "pos2": 139,
+          "from": "ɛ",
+          "to": "ə"
+        },
+        {
+          "pos1": 151,
+          "pos2": 151,
+          "from": "ɔɪ",
+          "to": "aɪ"
+        },
+        {
+          "pos1": 155,
+          "pos2": 155,
+          "from": "ə",
+          "to": "ɐ"
+        },
+        {
+          "pos1": 187,
+          "pos2": 187,
+          "from": "ɔː",
+          "to": "ɔːɹ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 51,
+      "decoded_phones_len": 51
+    },
+    "accuracy": 0.8823529411764706,
+    "cost_per_phone": 0.1663780661615406
+  },
+  "SX342.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SX342.wav",
+    "original_text": "Take charge of choosing her bride's maids' gowns.",
+    "original_phones": "t eɪ k tʃ ɑːɹ dʒ ʌ v tʃ uː z ɪ ŋ h ɜː b ɹ aɪ d z m eɪ d z ɡ aʊ n z",
+    "decoded_text": "t eɪ k tʃ ɑːɹ dʒ ʌ v tʃ uː z ɪ ŋ h ɚ b ɹ aɪ d z m eɪ d z ɡ aʊ n z",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 27,
+      "substitution": 1,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 59,
+          "pos2": 59,
+          "from": "ɜː",
+          "to": "ɚ"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 28,
+      "decoded_phones_len": 28
+    },
+    "accuracy": 0.9642857142857143,
+    "cost_per_phone": 0.05050762722761054
+  },
+  "SX354.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SX354.wav",
+    "original_text": "A lawyer was appointed to execute her will.",
+    "original_phones": "ɐ l ɔɪ ɚ w ʌ z ɐ p ɔɪ n t ᵻ d t ʊ ɛ k s ᵻ k j uː t h ɜː w ɪ l",
+    "decoded_text": "ɐ l oɪ w ʌ z ɐ p aɪ n t ᵻ d t ə ɛ k s ɪ k uː t h ɚ w ɪ l",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 22,
+      "substitution": 5,
+      "deletion": 2,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 11,
+          "pos2": 11,
+          "from": "ɔɪ",
+          "to": "oɪ"
+        },
+        {
+          "pos1": 39,
+          "pos2": 35,
+          "from": "ɔɪ",
+          "to": "aɪ"
+        },
+        {
+          "pos1": 63,
+          "pos2": 59,
+          "from": "ʊ",
+          "to": "ə"
+        },
+        {
+          "pos1": 79,
+          "pos2": 75,
+          "from": "ᵻ",
+          "to": "ɪ"
+        },
+        {
+          "pos1": 103,
+          "pos2": 95,
+          "from": "ɜː",
+          "to": "ɚ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 15,
+          "phone": "ɚ"
+        },
+        {
+          "pos1": 87,
+          "phone": "j"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 29,
+      "decoded_phones_len": 27
+    },
+    "accuracy": 0.7586206896551724,
+    "cost_per_phone": 0.34136189436591957
+  },
+  "SX377.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SX377.wav",
+    "original_text": "She always jokes about too much garlic in his food.",
+    "original_phones": "ʃ iː ɔː l w eɪ z dʒ oʊ k s ɐ b aʊ t t uː m ʌ tʃ ɡ ɑːɹ l ɪ k ɪ n h ɪ z f uː d",
+    "decoded_text": "ʃ iː aʊ w eɪ z dʒ oʊ k s ɐ b aʊ t t uː m ʌ tʃ ɡ ɑːɹ l ɪ k ɪ n h ɪ z f uː d",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 31,
+      "substitution": 1,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 11,
+          "pos2": 11,
+          "from": "ɔː",
+          "to": "aʊ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 15,
+          "phone": "l"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 33,
+      "decoded_phones_len": 32
+    },
+    "accuracy": 0.9393939393939394,
+    "cost_per_phone": 0.08570991287109668
+  },
+  "SX395.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SX395.wav",
+    "original_text": "I took her word for it, but is she really going with you?",
+    "original_phones": "aɪ t ʊ k h ɜː w ɜː d f ɔː ɹ ɪ t b ʌ t ɪ z ʃ iː ɹ iə l i ɡ oʊ ɪ ŋ w ɪ ð j uː",
+    "decoded_text": "aɪ t ʊ k h ɚ w ɜː d f ɔːɹ ɹ ɪ t b ʌ ɾ ɪ ʃ iː ɹ ɪ l i ɡ oʊ ɪ ŋ w ɪ θ j uː",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 28,
+      "substitution": 5,
+      "deletion": 1,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 23,
+          "pos2": 23,
+          "from": "ɜː",
+          "to": "ɚ"
+        },
+        {
+          "pos1": 43,
+          "pos2": 43,
+          "from": "ɔː",
+          "to": "ɔːɹ"
+        },
+        {
+          "pos1": 67,
+          "pos2": 67,
+          "from": "t",
+          "to": "ɾ"
+        },
+        {
+          "pos1": 91,
+          "pos2": 87,
+          "from": "iə",
+          "to": "ɪ"
+        },
+        {
+          "pos1": 127,
+          "pos2": 123,
+          "from": "ð",
+          "to": "θ"
+        }
+      ],
+      "deletions": [
+        {
+          "pos1": 75,
+          "phone": "z"
+        }
+      ],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 34,
+      "decoded_phones_len": 33
+    },
+    "accuracy": 0.8235294117647058,
+    "cost_per_phone": 0.2495670992423109
+  },
+  "SX412.wav": {
+    "wav_path": "D:\\study\\研究生\\研究方向\\新的文件\\数据集\\TIMIT 方言录音数据集\\data\\lisa\\data\\timit\\raw\\liaison_results\\train\\H_DROPPING\\SX412.wav",
+    "original_text": "Gwen planted green beans in her vegetable garden.",
+    "original_phones": "ɡ w ɛ n p l æ n t ᵻ d ɡ ɹ iː n b iː n z ɪ n h ɜː v ɛ dʒ ɪ ɾ ə b əl ɡ ɑːɹ d ə n",
+    "decoded_text": "ɡ w ɛ n p l æ n t ᵻ d ɡ ɹ iː n b iː n z ɪ n h ɚ v ɛ dʒ ɪ t ə b əl ɡ ɑːɹ d ə n",
+    "IS_LINKING": null,
+    "counts": {
+      "match": 34,
+      "substitution": 2,
+      "deletion": 0,
+      "insertion": 0
+    },
+    "details": {
+      "substitutions": [
+        {
+          "pos1": 91,
+          "pos2": 91,
+          "from": "ɜː",
+          "to": "ɚ"
+        },
+        {
+          "pos1": 111,
+          "pos2": 111,
+          "from": "ɾ",
+          "to": "t"
+        }
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "lengths": {
+      "standard_phones_len": 36,
+      "decoded_phones_len": 36
+    },
+    "accuracy": 0.9444444444444444,
+    "cost_per_phone": 0.07856742013183862
+  }
+}
