@@ -199,9 +199,7 @@ class BatchAligner:
                                 new_word_phones_split.append(seg_list[0].split('-'))
                                 new_word_phones_split.append(seg_list[1].split('-'))
                                 j += 1
-
                                 i += 2
-
                                 continue
                 # 默认单个单词
                 new_word_phones_split.append(word_phones_split[j])

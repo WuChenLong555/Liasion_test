@@ -1,6 +1,4 @@
 [
-  {"audSpec_Rfilt_sma_percentile1.0":"1-4,17-19"
-  },
   {
     "feature": "audSpec_Rfilt_sma[1]_percentile1.0",
     "correlation": 0.845165,

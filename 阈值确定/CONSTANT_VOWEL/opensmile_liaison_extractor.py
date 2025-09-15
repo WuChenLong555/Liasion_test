@@ -171,17 +171,10 @@ class OpenSMILELiaisonExtractor:
             
             # 使用OpenSMILE提取特征
             opensmile_features = self._extract_opensmile_features(window, sample_rate)
-            
-            # 计算gap和duration_ratio特征
-            gap_features = self._calculate_gap_features(
-                phoneme1_start, phoneme2_start, 
-                phoneme1_duration, phoneme2_duration
-            )
-            
+
             # 合并所有特征
             all_features = {}
             all_features.update(opensmile_features)
-            all_features.update(gap_features)
             
             return all_features
             
@@ -234,34 +227,7 @@ class OpenSMILELiaisonExtractor:
             logging.error(f"Error in OpenSMILE feature extraction: {str(e)}")
             return {}
     
-    def _calculate_gap_features(self, phoneme1_start: float, phoneme2_start: float,
-                              phoneme1_duration: float = None, 
-                              phoneme2_duration: float = None) -> dict:
-        """
-        计算gap和duration_ratio特征
-        
-        Args:
-            phoneme1_start: 第一个音素开始时间
-            phoneme2_start: 第二个音素开始时间
-            phoneme1_duration: 第一个音素持续时间
-            phoneme2_duration: 第二个音素持续时间
-            
-        Returns:
-            gap相关特征字典
-        """
-        features = {}
-        
-        # 计算gap
-        gap = phoneme2_start - phoneme1_start
-        features['gap'] = float(gap)
-        
-        # 计算duration_ratio
-        if phoneme1_duration is not None and phoneme2_duration is not None:
-            duration_ratio = phoneme1_duration / phoneme2_duration if phoneme2_duration > 0 else 0
-            features['phoneme_duration_ratio'] = float(duration_ratio)
-        
-        return features
-    
+   
     def extract_batch_features(self, waveform: torch.Tensor, sample_rate: int,
                              gap_info_list: List[dict]) -> List[dict]:
         """

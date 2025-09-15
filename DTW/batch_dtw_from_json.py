@@ -19,6 +19,7 @@ from phone_alignment_dtw_packages_copy import analyze_phone_sequences_dtw, Phone
 split_mapping = {
     "aɪə": ["aɪ", "ə"],
     "aɪɚ": ["aɪ", "ɚ"],
+    "iə":["i", "ə"],
 }
 
 def normalize_is_linking(item: Dict[str, Any]) -> Any:
