@@ -85,7 +85,7 @@ class BatchAligner:
                     'audspecRasta_lengthL1norm_sma_percentile1': 0.91,  # 大于0.91
                 },
                 'W_LINKING': {
-                    'gap_threshold': 0.16,  # J连音gap较小
+                    'gap_threshold': 0.16,  # J连音gap较小只用gap就够了
                     'audspecRasta_lengthL1norm_sma_percentile1': 0.8,  # 大于0.8
                 },
                 'PLOSIVE_ELISION': {  # audspecRasta_lengthL1norm_sma_peakMeanMeanDist=0 小于0
@@ -99,7 +99,7 @@ class BatchAligner:
                     'audspec_lengthL1norm_sma_peakMeanRel ': 0.5,  # 小于0.5
                 },
                 'Y_LINKING': {  # Y连读gap阈值
-                    'rule_liaison_assimilation_probability': 0.1  # 大于0.1 #rule_liaison_assimilation_probability(row, max_prob = 0.1,
+                    'rule_liaison_assimilation_probability': 0.09  # 大于0.1 #rule_liaison_assimilation_probability(row, max_prob = 0.1,
                 }
             }
             self.judgment_engine = LiaisonJudgmentEngine()

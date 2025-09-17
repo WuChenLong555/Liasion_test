@@ -27,6 +27,8 @@ class IPAPhoneSets:
     # 所有元音（包括单元音和双元音）
     ALL_VOWELS = VOWELS | DIPHTHONGS | RHOTIC_VOWELS
 
+    
+
 class LiaisonType:
     """连读类型"""
     VOWEL_VOWEL = "VOWEL_VOWEL"      # 元音+元音连读
@@ -39,6 +41,7 @@ class LiaisonType:
     SAME_CONSONANT = "SAME_CONSONANT"  # 相同辅音连读
     SH_LINKING = "SH_LINKING"      # SH连读
     Y_LINKING = "Y_LINKING"        # Y连读
+     
 
 class LiaisonRules:
     """连读规则处理类"""

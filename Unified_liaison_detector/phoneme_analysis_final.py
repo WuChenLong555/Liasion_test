@@ -268,9 +268,9 @@ class Wav2VecPhonemeAnalyzer:
              # 计算替换音素的平均概率作为置信度
             timeframe_log_probs = log_probs[start_frame:end_frame]
             if timeframe_log_probs.shape[0] > 0:
-            # 计算该时间段内替换音素的平均概率
+            # 计算该时间段内替换音素的最大概率
                 substitution_probs = torch.exp(timeframe_log_probs[:, most_common_token])
-                confidence = float(torch.mean(substitution_probs))
+                confidence = float(torch.max(substitution_probs))
             else:
                 confidence = 0.0
            
@@ -404,8 +404,8 @@ class Wav2VecPhonemeAnalyzer:
                     continue
 
                 # 计算时间信息
-                time_start = phone_span.start * frame_duration
-                time_end = phone_span.end * frame_duration
+                time_start = phone_span.start 
+                time_end = phone_span.end
 
                 # 获取目标音素
                 target_phoneme = self.processor.tokenizer.convert_ids_to_tokens(phone_span.token)
@@ -426,6 +426,7 @@ class Wav2VecPhonemeAnalyzer:
                     target_phoneme,
                     target_phoneme_next,
                     word2=words[word_idx])
+                
                 if error_type == 'deletion':  
                     if liaison_type in {"SH_LINKING","SAME_CONSONANT"}:
                         if target_phoneme_next_span.score > 0.6:
@@ -493,7 +494,7 @@ class Wav2VecPhonemeAnalyzer:
                         )
                         errors.append(error)
 
-                    elif liaison_type == "NASALIZATION" and target_phoneme_next in{'k','g'} and actual_phoneme =='ŋ':
+                    if liaison_type == "NASALIZATION" and target_phoneme_next in{'k','g'} and actual_phoneme =='ŋ':
                         phone_span.score = confidence + phone_span.score
                         error = PhonemeError(
                         type='match',
@@ -506,7 +507,59 @@ class Wav2VecPhonemeAnalyzer:
                         )
                         errors.append(error)
                         continue
-                    
+                    # Y_LINKING 评分优化：
+                    # 1) 对于首音素 t/d/s/z，将其分数加上对应同化后音素(ʃ/ʒ/tʃ/dʒ)在该时间段内的平均置信度
+                    # 2) 若当前目标音素为 j 且其分数低于 0.6，则将 j 的分数设为前一个同化音素的分数
+                    if liaison_type == "Y_LINKING":
+                        assimilation_map = {
+                        's': 'ʃ',
+                        'z': 'ʒ',
+                        't': 'tʃ',
+                        'd': 'dʒ',
+                        }
+                        # 情况1：首音素加上同化后音素的概率（使用最大帧概率）
+                        if target_phoneme in assimilation_map:
+                            mapped_phoneme = assimilation_map[target_phoneme]
+                            try:
+                                mapped_token = self.processor.tokenizer.convert_tokens_to_ids(mapped_phoneme)
+                                timeframe_log_probs = log_probs[phone_span.start:phone_span.end]
+                                if timeframe_log_probs.shape[0] > 0:
+                                    mapped_confidence = float(torch.max(torch.exp(timeframe_log_probs[:, mapped_token])))
+                                else:
+                                    mapped_confidence = 0.0
+                                phone_span.score = phone_span.score + mapped_confidence
+                                if phone_span.score > 0.6:
+                                    type = 'match'
+                                else:
+                                    type = 'substitution'
+                                error = PhonemeError(
+                                type=type,
+                                position=phone_idx,
+                                expected_phoneme=target_phoneme,
+                                actual_phoneme=actual_phoneme,
+                                confidence=confidence,
+                                time_start=time_start,
+                                time_end=time_end
+                                )
+                                errors.append(error)
+                            except Exception:
+                            # 若映射音素不存在于词表或转换失败，则跳过加分
+                                pass
+                         # 情况2：j 低分时，用前一个同化音素的分数替代
+                        if target_phoneme_next == 'j' and target_phoneme_next_span.score <= 0.6:
+                            target_phoneme_next_span.score = phone_span.score 
+                            error = PhonemeError(
+                                type='match',
+                                position=phone_idx + 1,
+                                expected_phoneme=target_phoneme_next,
+                                actual_phoneme='j',
+                                confidence=target_phoneme_next_span.score,
+                                time_start=time_start,
+                                time_end=time_end
+                            )
+                            errors.append(error)
+                            continue
+                                   
                     error = PhonemeError(
                         type='substitution',
                         position=phone_idx,
