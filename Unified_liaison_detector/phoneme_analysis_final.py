@@ -22,13 +22,13 @@ import matplotlib
 
 matplotlib.use('Agg')
 from collections import Counter
-from liaison_rules import LiaisonRules
+from liaison_rules import LiaisonRules,IPAPhoneSets
 from pathlib import Path
 
 @dataclass
 class PhonemeError:
     """音素错误信息"""
-    type: str  # 'deletion', 'substitution', 'insertion'
+    type: str  # 'deletion_match','deletion', 'substitution_match','substitution', 'insertion'
     position: int
     expected_phoneme: Optional[str]
     actual_phoneme: Optional[str]
@@ -56,6 +56,8 @@ class Wav2VecPhonemeAnalyzer:
         self.model = Wav2Vec2ForCTC.from_pretrained(model_name).to(self.device)
         self.model.eval()
         self.liaison_rules = LiaisonRules()
+        self.ipa_phone_sets = IPAPhoneSets()
+        self.functions_word = self.ipa_phone_sets.FUNCTION_WORDS
         print(f"模型加载完成，使用设备: {self.device}")
     
     def token_spans_to_word_spans(self,token_spans, text, phones_str):
@@ -234,10 +236,13 @@ class Wav2VecPhonemeAnalyzer:
         timeframe_log_probs = log_probs[start_frame:end_frame]  # 直接选择时间维度
         # 对每一帧找最大概率的token
         tokens = []
+        probs = []
         for frame_log_probs in timeframe_log_probs:
             max_token = torch.argmax(frame_log_probs).item()
             tokens.append(max_token)
-        return tokens
+            # 使用exp将log概率转换为实际概率
+            probs.append(float(torch.exp(torch.max(frame_log_probs))))
+        return tokens,probs
     
     def analyze_phoneme_in_timeframe(self, start_frame: int, end_frame: int, target_token: int, log_probs: torch.Tensor) -> Tuple[str, str, float]:
         """分析指定时间段内的音素错误
@@ -247,10 +252,11 @@ class Wav2VecPhonemeAnalyzer:
             actual_phoneme: 实际音素
             confidence: 置信度
         """
-        tokens = self.get_tokens_in_timeframe(start_frame, end_frame, log_probs)
+        tokens,probs = self.get_tokens_in_timeframe(start_frame, end_frame, log_probs)
         
         # 过滤掉pad token (token_id = 0)
         non_pad_tokens = [token for token in tokens if token != 0]
+        non_pad_probs = [prob for token,prob in zip(tokens,probs) if token != 0]
         
         if not non_pad_tokens:
             # 如果都是pad，说明是删除
@@ -265,35 +271,18 @@ class Wav2VecPhonemeAnalyzer:
             token_counts = Counter(different_tokens)
             most_common_token = token_counts.most_common(1)[0][0]
             actual_phoneme = self.processor.tokenizer.convert_ids_to_tokens(most_common_token)
-             # 计算替换音素的平均概率作为置信度
-            timeframe_log_probs = log_probs[start_frame:end_frame]
-            if timeframe_log_probs.shape[0] > 0:
-            # 计算该时间段内替换音素的最大概率
-                substitution_probs = torch.exp(timeframe_log_probs[:, most_common_token])
-                confidence = float(torch.max(substitution_probs))
+
+            most_common_token_probs = [prob for token, prob in zip(non_pad_tokens, non_pad_probs) if token == most_common_token]
+            
+            if most_common_token_probs:
+                # 使用频率最高的音素对应的平均概率作为置信度
+                confidence = float(sum(most_common_token_probs) / len(most_common_token_probs))
             else:
                 confidence = 0.0
-           
             return 'substitution', actual_phoneme, confidence
         else:
             # 没有不同token，说明匹配
             return 'match', self.processor.tokenizer.convert_ids_to_tokens(target_token), 1.0
-    
-    def get_confidence_in_timeframe(self, start_frame: int, end_frame: int, log_probs: torch.Tensor) -> float:
-        """在指定时间段内获取置信度"""
-        # log_probs现在是2维的[sequence_length, vocab_size]
-        
-        # 添加边界检查
-        # start_frame = max(0, start_frame)
-        end_frame = min(log_probs.shape[0], end_frame)  # 修改为shape[0]
-        if start_frame >= end_frame:
-            return 0.0
-        
-        timeframe_log_probs = log_probs[start_frame:end_frame]  # 直接选择时间维度
-        avg_log_probs = torch.mean(timeframe_log_probs, dim=0)
-        probs = torch.exp(avg_log_probs)
-        max_prob = torch.max(probs)
-        return float(max_prob)
     
     def analyze_phoneme_errors(self, target_phonemes: List[str], token_spans: List, 
                              log_probs: torch.Tensor, frame_duration: float) -> List[PhonemeError]:
@@ -328,8 +317,7 @@ class Wav2VecPhonemeAnalyzer:
             )
             
             if error_type == 'deletion':
-                
-                
+     
                 # 删除错误
                 error = PhonemeError(
                     type='deletion',
@@ -396,12 +384,14 @@ class Wav2VecPhonemeAnalyzer:
         words = text.split()
         errors = []
         for word_idx, word_span in enumerate(word_spans):
+            
             for phone_idx, phone_span in enumerate(word_span):
                 if phone_span.token == 0:  # 跳过blank token
                     continue
                 # 如果token得分大于0.6，不需要进行判断
                 if phone_span.score > 0.6:
                     continue
+                
 
                 # 计算时间信息
                 time_start = phone_span.start 
@@ -432,11 +422,11 @@ class Wav2VecPhonemeAnalyzer:
                         if target_phoneme_next_span.score > 0.6:
                             phone_span.score = target_phoneme_next_span.score
                             error = PhonemeError(
-                                type='match',
+                                type='deletion_assimilation',
                                 position=phone_idx,
                                 expected_phoneme=target_phoneme,
                                 actual_phoneme=None,
-                                confidence=0.0,
+                                confidence=0.9,
                                 time_start=time_start,
                                 time_end=time_end
                             )
@@ -446,17 +436,59 @@ class Wav2VecPhonemeAnalyzer:
                     if liaison_type in {"PLOSIVE_ELISIONy","H_DROPPING",}:
                         phone_span.score = 0.9
                         error = PhonemeError(
-                                type='match',
+                                type='deletion_elision',
                                 position=phone_idx,
                                 expected_phoneme=target_phoneme,
                                 actual_phoneme=None,
-                                confidence=0.0,
+                                confidence=0.9,
                                 time_start=time_start,
                                 time_end=time_end
                         )
                         errors.append(error)
                         continue
-                        
+                    # 处理"to"的删除错误,to包括删除和替换,可以解决wanna.弱读的删除
+                    # 合理的删除
+                    if words[word_idx] =="to" and target_phoneme =='t':
+                        phone_span.score = 0.9
+                        error = PhonemeError(
+                                type='deletion_elision',
+                                position=phone_idx,
+                                expected_phoneme=target_phoneme,
+                                actual_phoneme=None,
+                                confidence=0.9,
+                                time_start=time_start,
+                                time_end=time_end
+                        )
+                        errors.append(error)
+                        continue
+                    #介词of省略最后一个音素v
+                    if target_phoneme == 'v' and words[word_idx] == "of":
+                        phone_span.score = 0.9
+                        error = PhonemeError(
+                                type='deletion_elision',
+                                position=phone_idx,
+                                expected_phoneme=target_phoneme,
+                                actual_phoneme=None,
+                                confidence=0.9,
+                                time_start=time_start,
+                                time_end=time_end
+                        )
+                        errors.append(error)
+                        continue
+                    if target_phoneme == 'ð' and words[word_idx] == "them":
+                        phone_span.score = 0.9
+                        error = PhonemeError(
+                                type='deletion_elision',
+                                position=phone_idx,
+                                expected_phoneme=target_phoneme,
+                                actual_phoneme=None,
+                                confidence=0.9,
+                                time_start=time_start,
+                                time_end=time_end
+                        )
+                        errors.append(error)
+                        continue
+       
                     error = PhonemeError(
                         type='deletion',
                         position=phone_idx,
@@ -471,11 +503,11 @@ class Wav2VecPhonemeAnalyzer:
                     if liaison_type == "SH_LINKING" and actual_phoneme =='ʃ':
                         phone_span.score = confidence + phone_span.score
                         error = PhonemeError(
-                        type='substitution',
+                        type='substitution_assimilation',
                         position=phone_idx,
                         expected_phoneme=target_phoneme,
                         actual_phoneme=actual_phoneme,
-                        confidence=confidence,
+                        confidence=confidence + phone_span.score,
                         time_start=time_start,
                         time_end=time_end
                         )
@@ -484,11 +516,11 @@ class Wav2VecPhonemeAnalyzer:
                     if liaison_type == "NASALIZATION" and target_phoneme_next in{'p','b'} and actual_phoneme =='m':
                         phone_span.score = confidence + phone_span.score
                         error = PhonemeError(
-                        type='match',
+                        type='substitution_assimilation',
                         position=phone_idx,
                         expected_phoneme=target_phoneme,
                         actual_phoneme=actual_phoneme,
-                        confidence=confidence,
+                        confidence=confidence + phone_span.score,
                         time_start=time_start,
                         time_end=time_end
                         )
@@ -497,19 +529,19 @@ class Wav2VecPhonemeAnalyzer:
                     if liaison_type == "NASALIZATION" and target_phoneme_next in{'k','g'} and actual_phoneme =='ŋ':
                         phone_span.score = confidence + phone_span.score
                         error = PhonemeError(
-                        type='match',
+                        type='substitution_assimilation',
                         position=phone_idx,
                         expected_phoneme=target_phoneme,
                         actual_phoneme=actual_phoneme,
-                        confidence=confidence,
+                        confidence=confidence + phone_span.score,
                         time_start=time_start,
                         time_end=time_end
                         )
                         errors.append(error)
                         continue
                     # Y_LINKING 评分优化：
-                    # 1) 对于首音素 t/d/s/z，将其分数加上对应同化后音素(ʃ/ʒ/tʃ/dʒ)在该时间段内的平均置信度
-                    # 2) 若当前目标音素为 j 且其分数低于 0.6，则将 j 的分数设为前一个同化音素的分数
+                    # 1) 对于首音素 t/d/s/z，将其分数加上对应同化后音素(ʃ/ʒ/tʃ/dʒ)在该时间段内的最大概率
+                    # 2) 若下一个音素为 j 且其分数低于 0.6，则将 j 的分数设为前一个同化音素的分数
                     if liaison_type == "Y_LINKING":
                         assimilation_map = {
                         's': 'ʃ',
@@ -528,8 +560,8 @@ class Wav2VecPhonemeAnalyzer:
                                 else:
                                     mapped_confidence = 0.0
                                 phone_span.score = phone_span.score + mapped_confidence
-                                if phone_span.score > 0.6:
-                                    type = 'match'
+                                if phone_span.score > 0.5:
+                                    type = 'substitution_assimilation'
                                 else:
                                     type = 'substitution'
                                 error = PhonemeError(
@@ -537,7 +569,7 @@ class Wav2VecPhonemeAnalyzer:
                                 position=phone_idx,
                                 expected_phoneme=target_phoneme,
                                 actual_phoneme=actual_phoneme,
-                                confidence=confidence,
+                                confidence=phone_span.score + mapped_confidence,
                                 time_start=time_start,
                                 time_end=time_end
                                 )
@@ -545,11 +577,13 @@ class Wav2VecPhonemeAnalyzer:
                             except Exception:
                             # 若映射音素不存在于词表或转换失败，则跳过加分
                                 pass
-                         # 情况2：j 低分时，用前一个同化音素的分数替代
+                        
+                        # 情况2：j 低分时，用前一个同化音素的分数替代
                         if target_phoneme_next == 'j' and target_phoneme_next_span.score <= 0.6:
-                            target_phoneme_next_span.score = phone_span.score 
+                            # 限制 j 音素的分数不低于前一个音素的分数,方便后续直接跳过j的处理,因为如果发音问题不大的话,一定会跳过j的处理.否则就是有问题的发音.
+                            target_phoneme_next_span.score = min(phone_span.score + 0.2, 1.0)
                             error = PhonemeError(
-                                type='match',
+                                type='substitution_assimilation',
                                 position=phone_idx + 1,
                                 expected_phoneme=target_phoneme_next,
                                 actual_phoneme='j',
@@ -559,7 +593,78 @@ class Wav2VecPhonemeAnalyzer:
                             )
                             errors.append(error)
                             continue
-                                   
+                        #关于your 和you're的弱读的处理,读ɔːɹ也对.
+                        if target_phoneme_next == 'ʊɹ' and words[word_idx] in {"your","you're"} and actual_phoneme in {'ɚ','ɔːɹ'}:
+                            phone_span.score = phone_span.score + confidence
+                            error = PhonemeError(
+                                type='substitution_weak',
+                                position=phone_idx,
+                                expected_phoneme=target_phoneme,
+                                actual_phoneme=actual_phoneme,
+                                confidence=confidence,
+                                time_start=time_start,
+                                time_end=time_end
+                                )
+                            errors.append(error)
+                            continue
+                        #对for弱读的处理
+                        if target_phoneme == 'ɔːɹ' and words[word_idx]  == "for" and actual_phoneme in {'ɚ','ɜː'}:
+                            phone_span.score = phone_span.score + confidence
+                            error = PhonemeError(
+                                type='substitution_weak',
+                                position=phone_idx,
+                                expected_phoneme=target_phoneme,
+                                actual_phoneme=actual_phoneme,
+                                confidence=phone_span.score + confidence,
+                                time_start=time_start,
+                                time_end=time_end
+                                )
+                            errors.append(error)
+                            continue
+
+                        #如果当前音素是元音,且是功能词,且真实的发音是的schew,则是发生了弱读;弱读的替换
+                        if actual_phoneme == 'ə' and text[word_idx] in self.functions_word and target_phoneme in self.ipa_phone_sets.ALL_VOWELS: 
+                            phone_span.score = phone_span.score + confidence
+                            error = PhonemeError(
+                                type='substitution_weak',
+                                position=phone_idx,
+                                expected_phoneme=target_phoneme,
+                                actual_phoneme=actual_phoneme,
+                                confidence=confidence,
+                                time_start=time_start,
+                                time_end=time_end
+                                )
+                            errors.append(error)
+                            continue
+                        #对flap T的处理
+                        if actual_phoneme in {'ɾ','d'} and target_phoneme == 't' and target_phoneme_next in self.ipa_phone_sets.ALL_VOWELS:
+                            phone_span.score = phone_span.score + confidence
+                            error = PhonemeError(
+                                type='substitution_flapT',
+                                position=phone_idx,
+                                expected_phoneme=target_phoneme,
+                                actual_phoneme=actual_phoneme,
+                                confidence=confidence,
+                                time_start=time_start,
+                                time_end=time_end
+                                )
+                            errors.append(error)
+                            continue
+                        #重读的卷舌音ɜː弱读为轻的卷舌音ɚ
+                        if actual_phoneme == 'ɚ' and target_phoneme == 'ɜː':
+                            phone_span.score = phone_span.score + confidence
+                            error = PhonemeError(
+                                type='substitution_weak',
+                                position=phone_idx,
+                                expected_phoneme=target_phoneme,
+                                actual_phoneme=actual_phoneme,
+                                confidence=confidence,
+                                time_start=time_start,
+                                time_end=time_end
+                                )
+                            errors.append(error)
+                            continue
+
                     error = PhonemeError(
                         type='substitution',
                         position=phone_idx,
@@ -572,10 +677,7 @@ class Wav2VecPhonemeAnalyzer:
                     errors.append(error)
         # 暂时不需要进行插入检测
         return errors
-                
-      
-            
-    
+
     def calculate_statistics(self, target_phonemes: List[str], predicted_phonemes: List[str], 
                            errors: List[PhonemeError]) -> Dict:
         """计算统计信息"""

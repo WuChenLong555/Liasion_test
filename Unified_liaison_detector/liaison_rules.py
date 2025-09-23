@@ -21,6 +21,7 @@ class IPAPhoneSets:
     NASALS = {'m', 'n', 'ŋ'}  # 鼻音
     LIQUIDS = {'l', 'r', 'ɹ'}  # 流音
     GLIDES = {'j', 'w'}  # 滑音
+
     
     # 所有辅音
     CONSONANTS = PLOSIVES | FRICATIVES | AFFRICATES | NASALS | LIQUIDS | GLIDES
@@ -35,6 +36,12 @@ class IPAPhoneSets:
     ALVEOPALATAL = {'ʃ', 'ʒ','tʃ', 'dʒ'}  # 齿龈硬腭音
     VELAR = {'k', 'ɡ', 'ŋ'}  # 软腭音
     UNDULATORY = {'ɚ', 'ɜ', 'ɜː'}  # 卷舌音
+    Prepositions = {"in", "on", "at", "to", "of", "from", "as"}
+    Auxiliaries = {"will", "shall", "must", "can", "am", "is", "are", "was", "were", "don't","have", "has"}
+    Pronouns = {"them"}#主要是击穿,h开头的已经按照h击穿连读进行处理了
+    Conjunctins = {"and", "or", "but", "yet"}
+    # 功能词
+    FUNCTION_WORDS = Prepositions | Auxiliaries | Pronouns | Conjunctins
     
 
 class LiaisonType:

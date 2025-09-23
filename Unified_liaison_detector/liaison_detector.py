@@ -63,7 +63,7 @@ class LiaisonThresholds:
                 'gap_to_nonliaison_mean_threshold':0.2,
             },
             'H_DROPPING': {#h_dropping_probability = 0.8,gap_CV = 3
-                'h_dropping_probability_threshold': 0.8,      # H音脱落通常gap较大
+                'h_dropping_probability_threshold': 0.8,      # H音脱落通常h音的置信度较低,小于0.8
                 'gap_CV_threshold': 0.3,  # 音素置信度阈值
             },
             'R_LINKING': {

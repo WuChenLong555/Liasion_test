@@ -156,7 +156,7 @@ class OpenSMILELiaisonExtractor:
             # 计算窗口范围（与主代码相同的逻辑）
             frame_size = int(0.02 * sample_rate)  # 20ms一帧
             start_time = phoneme1_start - 2 * window_size  # 窗口开始时间提前2个窗口大小
-            end_time = phoneme2_start + 3 * window_size  # 窗口结束时间延后2个窗口大小
+            end_time = phoneme2_start # 窗口结束时间没有后延
             
             # 确保窗口不超出音频范围
             start_idx = int(max(0, start_time * sample_rate))

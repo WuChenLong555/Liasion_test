@@ -8,7 +8,7 @@ from regex import P
 import test
 sys.path.append('..')  # 确保可以导入datasets_liaison
 from liaison_rules import LiaisonRules, LiaisonType
-
+from phonemizer.separator import Separator
 def get_word_phonemes(text):
     # 整句转音素，按单词分组
     # 这行代码的作用是：先用 strip() 去除文本开头和结尾的空白字符，然后用 split() 按照空白（如空格）将文本分割成单词列表。
@@ -55,16 +55,148 @@ def classify_liaison_types_by_word(text):
             types.add(t)
     return types
 
-def test_long_vowel_phoneme():
-    # 示例输入，包含长元音音素（如/i:/, /a:/等）
-    input_phonemes = "THE NEED FOR A FIX.FEAR MUST HAVE TURNED MY HEAD.VERY IMPORTANT VICTORY WE ARE ON THE RIGHT WAY. AND THE ANSWER IS YES,answer,we are family,ONLY THE BOATS ARE ARMED LIGHTLY，could you do me a favor"
-    
-    types = classify_liaison_types_by_word(input_phonemes)
-    return types
 
+# 分类测试函数
+def test_by_category():
+    """按照注释分类进行测试"""
+
+    # 按照注释分类测试文本
+    categories = {
+        "弱读测试": [
+            "Linguistics experts consider them crucial in early language acquisition stages."
+        ],
+        "缩写测试": [
+            "what's the time",
+            "he hasn't left", 
+            "He isn't leaving.",
+            "He doesn't like it.",
+            "The boss is mad.",
+            "he'll be back"
+        ],
+        "英语功能词弱读测试": [
+            "than",#本身就是弱读,ɐ等同于ə
+            "I am bigger than you",
+            "I will go to the store",
+            "I can help you with that"
+        ],
+        "H音素测试": [
+            "Where did he go?",
+            "Have you seen him today",
+            "I saw them at the park", 
+            "I watched her do it",
+            "I watched them last night"
+        ],
+        "R连读测试": [
+            "were",
+            "were under advisement",
+            "I'm going to the store",
+            "for the record",
+            "for it",
+            "for him",
+            "for her",
+            "for us", 
+            "for a",
+            "her",
+            "her",
+            "here",
+            "here is",
+            "for",
+            "for instance",
+            "for example",
+            "pair",
+            "a pair of shoes",
+            "your",
+            "your eyes",
+            "player",
+            "That player_always gives his best effort.",
+            "answer",
+            "Her answer_about the missing keys was vague",
+            "her",
+            "her eyes",
+            "mother",
+            "mother-in-law",
+            "are",
+            "are a bird",
+            "better",
+            "ACTUALLY IS GOING TO BE BETTER OFF"
+        ],
+        "重读轻读对比测试": [
+            "bird,her,worry",
+            "after,mother,mother-in-law,temper",
+            "a lot of"
+        ],
+        "过去式ed发音测试": [
+            "wanted deleted handed surrounded",  # t/d后+ed
+            "roped liked missed wished",         # 清音后+ed  
+            "lagged lived judged"                # 浊音后+ed
+        ],
+        "复数形式测试": [
+            "ropes cats docks reefs",             # 清音后+s
+            "robs dogs",                         # 浊音后+z
+            "horses churches judges"             # es发音
+        ],
+        "重音位置测试": [
+            "airplane armchair bedtime birthplace",  # 重音在第一个音节
+            "commercial"                             # 重音在第二个音节
+        ],
+        "Y连读测试": [
+            "don't you child",
+            "Don't you see I hate you",
+            "I like you",
+            "would you challenge"
+        ],
+        "the连读测试": [
+            "the apple",
+            "the eternal"
+        ],
+        "缩读测试": [
+            "gonna",
+            "going to",
+            "wanna", 
+            "want to",
+            "dunno",
+            "don't know"
+        ]
+    }
+    
+    print("=" * 60)
+    print("按注释分类进行音素转换测试")
+    print("=" * 60)
+    
+    for category_name, texts in categories.items():
+        print(f"\n{category_name}:")
+        print("-" * 40)
+        
+        # 对每个类别中的文本进行音素转换
+        phones_batch = phonemize(
+            texts,
+            language='en-us',
+            backend='espeak',
+            separator=Separator(phone='-', word=' '),
+            strip=True,
+            words_mismatch="warn",
+            with_stress="true"
+        )
+        
+        for i, (text, phonemes) in enumerate(zip(texts, phones_batch)):
+            print(f"{i+1}. 文本: {text}")
+            print(f"   音素: {phonemes}")
+            print()
+
+# 在文件末尾添加调用
 if __name__ == "__main__":
-    types = test_long_vowel_phoneme()
-    print(types)
+    # 原有的测试
+    # types = test_long_vowel_phoneme()
+    # print(types)
+    
+    # 新增的分类测试
+    test_by_category()
+    
+    # 示例输入，包含长元音音素（如/i:/, /a:/等）
+    # input_phonemes = "THE NEED FOR A FIX.FEAR MUST HAVE TURNED MY HEAD.VERY IMPORTANT VICTORY WE ARE ON THE RIGHT WAY. AND THE ANSWER IS YES,answer,we are family,ONLY THE BOATS ARE ARMED LIGHTLY，could you do me a favor"
+    
+    # types = classify_liaison_types_by_word(input_phonemes)
+    # return types
 
 # 说明：
 # phonemizer 的 phonemize 函数默认会输出单个音素序列（以空格分隔），
@@ -89,7 +221,6 @@ phones = phonemize(
     language='en-us',
     backend='espeak',
     separator=Separator(phone='-', word=' '),  # 自定义分隔符
-    
     strip=True
 )
 print(phones)
@@ -124,8 +255,11 @@ texts = [
     "He isn’t leaving.",
     "He doesn't like it.",
     "The boss is mad.",
+    "he'll be back",
     # 英语功能词弱读的测试，
     # will, would, should, could, must, may, might, can, shall, is, are, was, were, have, has, had
+    "than",
+    "I am bigger than you",
     "I will go to the store",
     "I can help you with that",
     # 测试he，him，them,her的h音素,发现这个工具不会省略h音素，需要认为添加
@@ -199,6 +333,13 @@ texts = [
     # the + 元音的连读
     "the apple",
     "the eternal",
+    # 测试缩读
+    "gonna",
+    "going to",
+    "wanna",
+    "want to",
+    "dunno",
+    "don't know",
 
     
     "Iris thinks the zoo has eleven Spanish zebras.",

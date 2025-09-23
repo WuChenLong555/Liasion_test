@@ -75,7 +75,7 @@ class BatchAligner:
                 },
                 'H_DROPPING': {  # h_dropping_probability = 0.8,gap_CV = 3
                     'h_dropping_probability': 0.8,  # H音脱落通常gap较大
-                    'gap_CV': 0.3,  # 音素置信度阈值
+                    'gap_CV': 3,  # 帧的距离
                 },
                 'R_LINKING': {
                     'gap_threshold': 0.05,  # R连音gap阈值 recall 1 precision 0.90 cor :-0.6023
@@ -263,7 +263,6 @@ class BatchAligner:
                     last_two_phonemes_gap = (word_spans[word_idx][-1].start - word_spans[word_idx][-2].start) * frame_duration
                     rythem_gap = gap / last_two_phonemes_gap
                     rythem_gap_sub = gap - last_two_phonemes_gap
-
                 else:
                     # 使用最后一个音素自身时长作节奏基准（end - start）
                     last_end = word_spans[word_idx][-1].end * frame_duration
@@ -281,13 +280,30 @@ class BatchAligner:
                 # 记录严格非连读样本（用于 LIQUID_VOWEL 基线）
                 if LiasionType is None:
                     non_liaison_gaps.append(gap)
+                    continue
+                
+                if LiasionType == "H_DROPPING":
+                    gap_CV = word_spans[word_idx + 1][1].start - word_spans[word_idx][-1].end
+                    h_dropping_probability = word_spans[word_idx + 1][1].score
                     gap_info = {
                     "LiasionType": LiasionType,
+                    "gap_CV": gap_CV,
+                    "h_dropping_probability": h_dropping_probability,
                     "word1": word_text,
                     "word2": words[word_idx + 1],
-                     }
-
+                    "first_word_index": word_idx,
+                    "second_word_index": word_idx + 1,
+                    "is_liaison": False,
+                    "text": ""
+                    # "features": liaison_features
+                    }
                 
+
+                    # gap_info = {
+                    # "LiasionType": LiasionType,
+                    # "word1": word_text,
+                    # "word2": words[word_idx + 1],
+                    #  }
                 #根据LiasionType进行连读特征提取和连读判断
                 if LiasionType is not None and LiasionType != "LIQUID_VOWEL":
                     #得到通用的的特征序列
@@ -305,7 +321,8 @@ class BatchAligner:
                     # "features": liaison_features
                     }
 
-                    # 若为爆破音相关类型，仅提取所需 OpenSMILE 单一特征
+                    # 若为爆破音相关类型，仅提取所需 OpenSMILE 单一特征,
+                    # 这里需要统一的是爆破音加元音一般都是辅音和元音连读而不是省略.
                     if str(LiasionType) in ("PLOSIVE_ELISION", "PLOSIVE_VOWEL"):
                         try:
                             # 计算相邻音素起点与时长（秒）
@@ -419,8 +436,12 @@ class BatchAligner:
 if __name__ == "__main__":
     try:
         # 示例：两步式调用。r请根据自己的数据路径修改。
-        example_wav = r"D:\study\研究生\研究方向\新的文件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\CONSONANT_VOWEL\000010069.wav"
-        example_lab = r"D:\study\研究生\研究方向\新的文件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\CONSONANT_VOWEL\000010069.lab"
+        # 摩擦音+元音的连读测试和爆破音的测试
+        # example_wav = r"D:\study\研究生\研究方向\新的文件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\CONSONANT_VOWEL\000010069.wav"
+        # example_lab = r"D:\study\研究生\研究方向\新的文件\数据集\filtered_prosodylab_corpus 2.0\alignments_liaison_types\CONSONANT_VOWEL\000010069.lab"
+        #h_dropping 和 R-LINKING的测试 和 FRACATIVE+vowel的测试以及PLOSIVE_ELISION的测试
+        example_wav = r"D:\study\研究生\研究方向\新的文件\数据集\TIMIT 方言录音数据集\data\lisa\data\timit\raw\liaison_results\train\H_DROPPING\SI1139.wav"
+        example_lab = r"D:\study\研究生\研究方向\新的文件\数据集\TIMIT 方言录音数据集\data\lisa\data\timit\raw\liaison_results\train\H_DROPPING\SI1139_h_droppingTest.lab"
         
         if example_wav and Path(example_wav).exists() and example_lab and Path(example_lab).exists():
             aligner = BatchAligner()
@@ -439,13 +460,7 @@ if __name__ == "__main__":
             word_spans = aligner.token_spans_to_word_spans(token_spans,text, aligner.text_to_phones_wav2vec2(text))
             # 4) 进行连读判断
             alignment_data = aligner.process_alignments(word_spans, frame_duration, text, waveform)
-            print(alignment_data)
-
-            
-
-            
-           
-            
+            print(alignment_data)       
             # # 获取评分摘要
             # score_summary = phoneme_scorer.get_score_summary(score_results)
             
